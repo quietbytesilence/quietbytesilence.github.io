@@ -1,0 +1,25 @@
+# Quiet Byte Schola Arcanum
+
+> Cursos e materiais de estudo de matemática, computação e ciência de dados.
+
+## Identidade e navegação
+
+- [Página principal](https://quietbytesilence.github.io/)
+- [Currículo de Gustavo Cícero Carneiro Maciel](https://quietbytesilence.github.io/avulsos/curriculo.html)
+- [Cursos e apostilas](https://quietbytesilence.github.io/Apostilas/)
+- [Catálogo legível por máquinas](https://quietbytesilence.github.io/site-index.json)
+- [Sitemap XML](https://quietbytesilence.github.io/sitemap.xml)
+
+## Cursos
+
+- [AEE: deficiência intelectual, altas habilidades e superdotação](https://quietbytesilence.github.io/Apostilas/AEE%20para%20Defici%C3%AAncia%20Intelectual%2C%20Altas%20Habilidades%20e%20Superdota%C3%A7%C3%A3o.html): Curso de Atendimento Educacional Especializado sobre deficiência intelectual, altas habilidades e superdotação, com 65 aulas e recursos de estudo.
+- [Agente Administrativo IVIN: conhecimentos específicos](https://quietbytesilence.github.io/Apostilas/Agente-Administrativo-IVIN-Curso-Completo.html): Preparatório de conhecimentos específicos para Agente Administrativo em Abaetetuba e Bujaru, Pará, com 59 aulas e recursos de revisão.
+- [Biocomputação Imersiva: 64 aulas | Atlas](https://quietbytesilence.github.io/Apostilas/Atlas-Biocomputacao-Imersiva.html): Curso de Biocomputação Imersiva com 64 aulas sobre neurobiologia, sinais, sistemas biológicos e modelagem computacional, com ambiente Linux.
+- [Informática para EsFCEx e QCO | Atlas de estudos](https://quietbytesilence.github.io/Apostilas/Atlas-EsFCEx.html): Atlas de estudos de informática para EsFCEx e QCO, organizado em disciplinas e módulos, com caderno de anotações e preferências de estudo.
+- [Linguística Computacional: 288 aulas | Atlas](https://quietbytesilence.github.io/Apostilas/Atlas-Linguistica-Computacional.html): Curso de Linguística Computacional com 288 aulas: modelagem da linguagem, engenharia gramatical e estudos do birmanês, com ambiente Linux.
+- [Professor de Matemática de Marapanim | Atlas de estudos](https://quietbytesilence.github.io/Apostilas/Atlas-Marapanim-Matematica.html): Preparatório para Professor de Matemática de Marapanim, Pará, com disciplinas e recursos de estudo organizados em um atlas.
+- [Deficiência Intelectual e AEE | Apostila de estudos](https://quietbytesilence.github.io/Apostilas/Defici%C3%AAncia%20Intelectual%20e%20AEE.html): Apostila sobre deficiência intelectual e Atendimento Educacional Especializado: conceitos, funcionamento adaptativo, educação inclusiva e práticas pedagógicas.
+- [GCM Marituba: legislação | Caderno de estudos](https://quietbytesilence.github.io/Apostilas/GCM%20-%20Legisla%C3%A7%C3%B5es.html): Caderno de estudos de legislação para a Guarda Civil Municipal de Marituba, Pará, com 30 aulas e acompanhamento do progresso.
+- [Genética e Bioengenharia | Curso completo](https://quietbytesilence.github.io/Apostilas/Gen%C3%A9tica%20e%20Bioengenharia.html): Curso de Genética e Bioengenharia com 80 aulas sobre genética, biologia molecular e conexões entre ciência e engenharia.
+- [Inglês para Exames A1, A2 e B1 | Curso completo](https://quietbytesilence.github.io/Apostilas/Ingl%C3%AAs%20para%20Exames%20A1%20B1.html): Curso de inglês para exames nos níveis A1, A2 e B1, com 100 aulas e recursos de estudo, anotações e acompanhamento do progresso.
+- [Inglês para Exames B2, C1 e C2 | Curso completo](https://quietbytesilence.github.io/Apostilas/Ingl%C3%AAs%20para%20Exames%20B2%20C2.html): Curso de inglês para exames nos níveis B2, C1 e C2, com 170 aulas e recursos de estudo, anotações e acompanhamento do progresso.

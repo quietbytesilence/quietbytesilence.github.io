@@ -1,0 +1,4668 @@
+{
+  "name": "Quiet Byte Schola Arcanum",
+  "url": "https://quietbytesilence.github.io/",
+  "profile": "https://quietbytesilence.github.io/avulsos/curriculo.html",
+  "inLanguage": "pt-BR",
+  "pages": [
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/AEE%20para%20Defici%C3%AAncia%20Intelectual%2C%20Altas%20Habilidades%20e%20Superdota%C3%A7%C3%A3o.html",
+      "path": "Apostilas/AEE para Deficiência Intelectual, Altas Habilidades e Superdotação.html",
+      "title": "AEE: deficiência intelectual, altas habilidades e superdotação",
+      "description": "Curso de Atendimento Educacional Especializado sobre deficiência intelectual, altas habilidades e superdotação, com 65 aulas e recursos de estudo.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação do curso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Aula 1 - Educação inclusiva e o papel do AEE"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 2 — Educação Especial: da segregação à inclusão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 3 - História da Educação Especial no Brasil"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 4 - Declaração de Salamanca e o paradigma inclusivo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 5 - Marcos legais brasileiros da Educação Especial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 6 - Organização, finalidade e funcionamento do AEE"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 7 - Sala de recursos multifuncionais e outros espaços de atendimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 8 - Avaliação pedagógica e elaboração do plano de AEE"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 9 - Evolução histórica e terminológica da deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 10 - Conceituação contemporânea de deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 11 — Funcionamento intelectual e comportamento adaptativo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 12 - Classificação, funcionalidade e necessidades de apoio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 13 - Sistemas contemporâneos de apoio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Aula 14 - Prevalência, etiologia e fatores de risco"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 15 — Causalidade multifatorial e interação entre fatores biológicos e ambientais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 16 - Processo diagnóstico e avaliação multidimensional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 17 — Equipe multiprofissional e interface com a avaliação educacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 18 - Síndrome de Down e implicações educacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 19 - Síndrome do X Frágil e implicações educacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 20 - Síndromes genéticas associadas à deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 21 - Erros inatos do metabolismo e desenvolvimento cognitivo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 22 — Relação entre etiologia, perfil funcional e necessidades educacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 23 — Aprendizagem e desenvolvimento na deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Aula 24 — Plasticidade cognitiva e potencial de aprendizagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 25 — Mediação pedagógica e zona de desenvolvimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 26 — Instrução explícita, análise de tarefas e ensino estruturado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 27 — Memória, atenção, linguagem e funções executivas na aprendizagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 28 — Estratégias pedagógicas para estudantes com deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 29 — Diferenciação curricular e adaptações pedagógicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 30 — Comunicação, autonomia e habilidades funcionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Aula 31 — Tecnologia assistiva e recursos pedagógicos no AEE para DI"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Aula 32 — Avaliação da aprendizagem, monitoramento e replanejamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Aula 33 - Conceitos contemporâneos de altas habilidades/superdotação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Aula 34 - Evolução histórica das concepções de superdotação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Aula 35 - Definições educacionais brasileiras de AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Aula 36 — Áreas e formas de manifestação das altas habilidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Aula 37 - Modelo dos Três Anéis de Renzulli"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Aula 38 - Outros modelos contemporâneos de dotação e talento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Aula 39 — Características cognitivas, criativas e comportamentais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Aula 40 — Aspectos socioemocionais e desenvolvimento assíncrono"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Aula 41 — Mitos, estereótipos e baixo rendimento em estudantes com AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Aula 42 - Dupla excepcionalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Aula 43 - Identificação multidimensional de estudantes com AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Aula 44 — Observação, indicação, portfólios e avaliação pedagógica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Aula 45 — Avaliação psicológica e limites do uso isolado do QI"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Aula 46 - Prevalência, subidentificação e vieses de identificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Aula 47 - Políticas públicas brasileiras para AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Aula 48 - NAAH/S e redes de apoio ao desenvolvimento de talentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Aula 49 — Planejamento educacional para estudantes com AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Aula 50 — Enriquecimento curricular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Aula 51 - Aceleração escolar: possibilidades, critérios e cuidados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Aula 52 — Agrupamentos flexíveis e aprendizagem entre pares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Aula 53 — Mentoria, projetos investigativos e produção criativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Aula 54 — Diferenciação curricular para altas habilidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Aula 55 — Práticas pedagógicas desafiadoras e aprendizagem baseada em problemas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Aula 56 — Avaliação do progresso e desenvolvimento de talentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Aula 57 — Diferenças e aproximações entre o AEE para DI e para AH/SD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Aula 58 — Articulação entre professor do AEE e professor da sala comum"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Aula 59 — Família, estudante e equipe multiprofissional no planejamento educacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Aula 60 — Construção de planos individualizados baseados em necessidades e potencialidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Aula 61 — Análise de casos em deficiência intelectual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Aula 62 — Análise de casos em altas habilidades/superdotação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Aula 63 — Análise de casos de dupla excepcionalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Aula 64 — Barreiras, participação, equidade e cultura escolar inclusiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Aula 65 - Perspectivas futuras para o AEE e a Educação Especial"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Agente-Administrativo-IVIN-Curso-Completo.html",
+      "path": "Apostilas/Agente-Administrativo-IVIN-Curso-Completo.html",
+      "title": "Agente Administrativo IVIN: conhecimentos específicos",
+      "description": "Preparatório de conhecimentos específicos para Agente Administrativo em Abaetetuba e Bujaru, Pará, com 59 aulas e recursos de revisão.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação do curso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Módulo I — Fundamentos da Administração e Gestão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 01 — Fundamentos da Administração e Organização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 02 — Empresa Moderna e Empresa Humana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 03 — Estrutura Organizacional, Hierarquia e Organograma"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 04 — Gestão de Processos Administrativos e Fluxogramas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 05 — Planejamento Estratégico, Tático e Operacional: Planos, Programas e Projetos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 06 — Habilidades, Competências e Estilos Gerenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 07 — Liderança e Poder nas Organizações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 08 — Motivação e Relações Humanas e Interpessoais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 09 — Comunicação Organizacional e Relações Públicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 10 — Fundamentos da Gestão da Qualidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 11 — Ferramentas e Técnicas da Gestão da Qualidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 12 — Administração de Recursos Humanos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Módulo II — Administração de Recursos e Rotinas Organizacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 13 — Administração de Materiais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 14 — Gestão de Estoques e Almoxarifado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 15 — Administração Financeira"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 16 — Administração da Produção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 17 — Higiene e Segurança do Trabalho"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 18 — Assiduidade, Disciplina e Responsabilidade na Execução dos Trabalhos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 19 — Meios de Transporte e Logística Administrativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 20 — Elaboração e Manutenção de Bancos de Dados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 21 — Meios de Comunicação e Utilização do Correio Eletrônico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Módulo III — Atendimento ao Público e Serviços de Escritório"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 22 — Atendimento ao Público e Qualidade do Atendimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 23 — Comunicação Telefônica e Serviços de Telefonia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 24 — Noções de Software de Controle de Ligações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 25 — Uso de Equipamentos de Escritório, Fax e Máquinas Reprográficas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 26 — Organização de Agenda, Abreviações e Siglas dos Estados da Federação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 27 — Comunicação Interna e Externa nas Rotinas Administrativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Módulo IV — Redação Oficial e Documentos Administrativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Aula 28 — Fundamentos da Redação Oficial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Aula 29 — Formas de Tratamento, Pronomes de Tratamento e Vocativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Aula 30 — Ofícios, Memorandos e Padrão Ofício"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Aula 31 — Cartas e Circulares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Aula 32 — Elaboração e Estrutura das Atas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Aula 33 — Requerimentos Administrativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Aula 34 — Certidões, Atestados e Declarações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Aula 35 — Procuração: Conceitos, Elementos e Modalidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Aula 36 — Portarias, Editais e Decretos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Aula 37 — Tipos de Correspondência Oficial, Recebimento e Remessa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Módulo V — Arquivologia, Protocolo e Gestão Documental"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Aula 38 — Princípios de Arquivologia e Classificação dos Arquivos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Aula 39 — Gestão Documental, Ciclo de Vida e Temporalidade dos Documentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Aula 40 — Noções de Protocolo, Tramitação e Procedimentos Administrativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Aula 41 — Métodos de Arquivamento e Índice Onomástico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Módulo VI — Administração Pública, Direito Administrativo e Constitucional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Aula 42 — Princípios que Regem a Administração Pública"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Aula 43 — Serviços Públicos: Conceitos, Elementos, Princípios e Classificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Aula 44 — Atos Administrativos: Conceitos, Elementos, Atributos e Classificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Aula 45 — Contratos Administrativos: Fundamentos e Características"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Aula 46 — Estrutura Administrativa Municipal e Poderes Executivo e Legislativo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Aula 47 — Leis Ordinárias e Leis Complementares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Aula 48 — Constituição Federal: artigos 6º a 11"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Aula 49 — Constituição Federal: artigos 39 a 41"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Aula 50 — Impostos e Taxas: Conceitos e Distinções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Aula 51 — Ética no Serviço Público"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Módulo VII — Orçamento Público e Responsabilidade Fiscal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Aula 52 — Planejamento e Orçamento Público"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Aula 53 — Lei de Responsabilidade Fiscal: Fundamentos e Organização da LC nº 101/2000"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Aula 54 — Lei de Responsabilidade Fiscal: Limites, Controle, Transparência e Responsabilização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Módulo VIII — Licitações e Contratos Administrativos: Lei nº 14.133/2021"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Aula 55 — Lei nº 14.133/2021: Disposições Gerais, Princípios e Agentes Públicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Aula 56 — Planejamento da Contratação, Modalidades de Licitação, Critérios de Julgamento e Fases do Procedimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Aula 57 — Contratação Direta: Dispensa e Inexigibilidade de Licitação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Aula 58 — Contratos Administrativos: Formalização, Execução, Fiscalização e Alterações Contratuais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Aula 59 — Infrações, Sanções, Extinção dos Contratos, Nulidades e Controle das Contratações"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Atlas-Biocomputacao-Imersiva.html",
+      "path": "Apostilas/Atlas-Biocomputacao-Imersiva.html",
+      "title": "Biocomputação Imersiva: 64 aulas | Atlas",
+      "description": "Curso de Biocomputação Imersiva com 64 aulas sobre neurobiologia, sinais, sistemas biológicos e modelagem computacional, com ambiente Linux.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Organização do sistema nervoso e tipos celulares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Membrana celular, gradientes iônicos e potencial de repouso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Canais iônicos e potencial de ação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Sinapses químicas, elétricas e neurotransmissores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Plasticidade sináptica, homeostase e aprendizagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Redes corticais, excitabilidade e dinâmica coletiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Neurônios derivados de células-tronco: conceitos e limitações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Leitura orientada: fundamentos biológicos da computação neural"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Circuitos RC e equação de membrana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Equações diferenciais e estabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Modelo leaky integrate-and-fire"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Modelos de Hodgkin–Huxley e condutâncias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Processos estocásticos e trens de spikes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Codificação neural por taxa e temporal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Redes de neurônios pulsantes e sincronização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Projeto 1: simular e comparar modelos neuronais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Ambiente Python reprodutível, Git e testes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "NumPy, SciPy, pandas e visualização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Brian2: neurônio, sinapses e monitores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "HDF5 e formatos de dados eletrofisiológicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Amostragem, filtragem e artefatos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Detecção de spikes e fundamentos de spike sorting"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Raster plots, PSTH, correlação e bursts"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Projeto 2: pipeline de análise de sinais simulados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Hebb, STDP e regras locais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Plasticidade homeostática e estabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aprendizagem por reforço: conceitos e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Reservoir computing e readouts"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aprendizagem em circuitos fechados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Desenho de métricas de adaptação e aprendizagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Controles negativos, ablação e confundidores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Projeto 3: rede pulsante adaptativa com controles"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Fundamentos de eletrofisiologia extracelular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Microelectrode arrays: leitura conceitual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Amplificação, aquisição e ruído"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Estimulação elétrica: conceitos, limites e segurança"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Sincronização, timestamps e latência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Arquiteturas de software de tempo real"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Mapeamento entre atividade neural e ambiente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Projeto 4: simulador de circuito fechado com telemetria"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "História da computação biológica e neuromórfica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "DishBrain: pergunta, método e resultados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "DishBrain: controles e interpretação crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "CL1 e arquitetura da interface bioeletrônica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "CL API: documentação, abstrações e eventos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "CL SDK Simulator: instalação e exploração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Registro e análise de dados em HDF5"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Projeto 5: protótipo usando simulador da CL API"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Perguntas, hipóteses e variáveis operacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Desenhos experimentais e pseudorreplicação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Estatística inferencial, tamanho de efeito e incerteza"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Séries temporais e validação cruzada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Reprodutibilidade e ciência aberta"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Revisão de literatura e leitura crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Ética com células humanas e supervisão institucional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Projeto 6: pré-registro de experimento computacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Sistemas bio-híbridos: arquitetura e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Interfaces cérebro-máquina e controle robótico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Eficiência energética: métricas comparáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Consciência e status moral: limites de inferência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Construção de portfólio técnico e documentação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Reprodução parcial de análise publicada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Proposta de pesquisa e carta de interesse"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Defesa do projeto final e plano de candidatura"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Atlas-EsFCEx.html",
+      "path": "Apostilas/Atlas-EsFCEx.html",
+      "title": "Informática para EsFCEx e QCO | Atlas de estudos",
+      "description": "Atlas de estudos de informática para EsFCEx e QCO, organizado em disciplinas e módulos, com caderno de anotações e preferências de estudo."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Atlas-Linguistica-Computacional.html",
+      "path": "Apostilas/Atlas-Linguistica-Computacional.html",
+      "title": "Linguística Computacional: 288 aulas | Atlas",
+      "description": "Curso de Linguística Computacional com 288 aulas: modelagem da linguagem, engenharia gramatical e estudos do birmanês, com ambiente Linux.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "A linguagem humana como objeto de investigação científica: descrição, explicação e formalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Níveis de análise linguística e suas interfaces: fonologia, morfologia, sintaxe, semântica e pragmática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Evidência linguística: dados observáveis, julgamentos de aceitabilidade e hipóteses concorrentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Unidades e representação linguística: segmentos, grafemas, morfemas, palavras e construções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Fonética articulatória e leitura seletiva do Alfabeto Fonético Internacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Fonemas, alofones, pares mínimos e distribuição complementar"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Estrutura silábica, fonotática, prosódia e fronteiras linguísticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Morfofonologia e alternâncias condicionadas por contexto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Sistemas de escrita, Unicode, normalização e segmentação: distinções entre grafia e língua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Léxico, categorias lexicais e critérios distribucionais de classificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Glosas interlineares, convenções de Leipzig e representação de exemplos multilíngues"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Laboratório de investigação linguística: dedução de regularidades a partir de dados controlados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "A palavra como unidade problemática: palavra fonológica, gramatical e ortográfica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Morfemas, morfes, alomorfes e análise de distribuição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Raízes, radicais, bases e temas: delimitação e representação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Afixação, cliticização e testes de distinção entre afixos e clíticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Flexão, derivação e critérios de distinção entre processos morfológicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Paradigmas, categorias morfológicas, exponência e realização de traços"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Alomorfia, supleção, sincretismo e exponência zero"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Morfologia não concatenativa: reduplicação, alternância interna e padrões descontínuos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Composição, formação lexical, incorporação e lexicalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Produtividade, restrições morfotáticas e lacunas de paradigma"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Modelos de análise morfológica: item e arranjo, item e processo, palavra e paradigma"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Laboratório de morfologia comparativa: segmentar, formular regras e testar contraexemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Estrutura sintática: linearidade, hierarquia e relações de dependência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Constituintes e testes sintáticos: substituição, coordenação, distribuição e suas limitações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Núcleos, complementos, especificadores e adjuntos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Sintagmas nominais, verbais, adjetivais e adposicionais: categorias dependentes da língua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Árvores de constituintes e notação de colchetes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Grafos de dependência, direção das relações e representação de núcleos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Predicados, argumentos, adjuntos e papéis semânticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Transitividade, valência e estruturas argumentais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Ordem dos constituintes, linearização e descontinuidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Recursividade, encaixamento e dependências a longa distância"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Ambiguidade estrutural e análise de hipóteses sintáticas alternativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Laboratório de sintaxe comparativa: construção e confronto de árvores e dependências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Interface morfologia–sintaxe e representação de traços gramaticais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Número, gênero, classe nominal e sistemas de classificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Pessoa, referência nominal, pronomes e omissão de argumentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Caso, marcação de dependentes e marcação de núcleos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Concordância, indexação e restrições de compatibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Alinhamento morfossintático: nominativo-acusativo, ergativo-absolutivo e outros padrões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Tempo, aspecto, modalidade e evidencialidade como categorias gramaticais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Negação, polaridade e escopo sintático"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Interrogativas, foco, tópico e estrutura informacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Alterações de valência: causativas, aplicativas, passivas e construções relacionadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Coordenação, subordinação, relativas e estratégias de combinação oracional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Laboratório de morfossintaxe: regras, traços, restrições e exceções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Tipologia linguística: diversidade, universais e generalizações empíricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Conceitos comparativos e categorias descritivas específicas de cada língua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Tipologia morfológica: isolamento, aglutinação, fusão e síntese como dimensões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Tipologia da ordem de palavras e correlações entre propriedades estruturais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Tipologia de sintagmas nominais: determinantes, modificadores e classificadores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Tipologia da predicação, alinhamento e marcação de argumentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Tipologia de tempo, aspecto, modalidade, negação e interrogativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Tipologia de oração complexa, relativização e referência cruzada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Variação genealógica, geográfica, histórica e efeitos de contato linguístico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Amostragem tipológica: independência, viés de documentação e dados ausentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Exploração crítica de WALS, Grambank e Glottolog"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Laboratório de tipologia: matriz comparativa de fenômenos e hipóteses falsificáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Semântica lexical, polissemia e distinção entre forma, significado e referência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Semântica composicional, predicados, argumentos e escopo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Pragmática, contexto, inferências e limites da geração puramente gramatical"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Linguística descritiva e documentação: gramáticas, dicionários e evidências primárias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Linguística de corpus: unidades, gêneros, registros e representatividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Coleta responsável, licenciamento, consentimento e soberania dos dados linguísticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Construção de corpus: codificação, normalização, metadados, deduplicação e rastreabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Tokenização e segmentação de palavras em escritas com fronteiras não triviais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 69,
+          "name": "Concordâncias, consultas de corpus, frequências e descoberta de padrões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 70,
+          "name": "Anotação morfológica e sintática: esquemas, Universal Dependencies e CoNLL-U"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 71,
+          "name": "Amostragem, concordância entre anotadores e análise de erros linguísticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 72,
+          "name": "Laboratório de corpus: inventário de construções, anotação piloto e hipóteses concorrentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 73,
+          "name": "Conjuntos, subconjuntos, operações, cardinalidade e produtos cartesianos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 74,
+          "name": "Relações binárias, equivalências, ordens parciais e classes de equivalência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 75,
+          "name": "Funções totais, parciais, multivaloradas, composição e inversas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 76,
+          "name": "Lógica proposicional, tabelas-verdade, equivalência e satisfatibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 77,
+          "name": "Lógica de primeira ordem: predicados, variáveis, quantificadores e interpretação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 78,
+          "name": "Inferência, consequência lógica, regras de dedução e contraexemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 79,
+          "name": "Demonstrações diretas, contradição, contraposição e existência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 80,
+          "name": "Indução matemática e indução estrutural sobre cadeias e árvores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 81,
+          "name": "Combinatória: contagem, permutações, combinações e crescimento de espaços de busca"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 82,
+          "name": "Álgebras, monoides, concatenação e operações sobre linguagens"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 83,
+          "name": "Recursão, definições indutivas, invariantes e pontos fixos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 84,
+          "name": "Laboratório de matemática discreta: formalizar restrições e demonstrar propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 85,
+          "name": "Grafos dirigidos e não dirigidos, multigrafos, rótulos, pesos e representações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 86,
+          "name": "Subgrafos, isomorfismo, grau, caminhos, ciclos e conectividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 87,
+          "name": "Árvores enraizadas, florestas, ancestralidade, ordenação e travessias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 88,
+          "name": "DAGs, ordenação topológica, compartilhamento estrutural e ciclos de dependência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 89,
+          "name": "Busca em largura e profundidade: invariantes, implementação e custo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 90,
+          "name": "Grafos ponderados, caminhos mínimos, Dijkstra e programação dinâmica em DAGs"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 91,
+          "name": "Árvores geradoras, arborescências dirigidas e Chu–Liu/Edmonds no parsing de dependências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 92,
+          "name": "Árvores de constituintes versus grafos de dependência: raízes, cabeças e rótulos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 93,
+          "name": "Projetividade, não projetividade, cruzamentos e restrições estruturais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 94,
+          "name": "Grafos de traços, reentrância, hipergrafos e florestas compactadas de análises"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 95,
+          "name": "Matrizes de adjacência, incidência e operações algébricas em grafos linguísticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 96,
+          "name": "Laboratório de grafos: construir, validar, percorrer e visualizar árvores e redes de análises"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 97,
+          "name": "Python para engenharia linguística: ambiente virtual, módulos, tipos, funções puras e CLI"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 98,
+          "name": "Unicode, bytes, strings, offsets e expressões regulares em Python: limites e testes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 99,
+          "name": "Estruturas de dados: listas, dicionários, conjuntos, filas, pilhas, heaps e tries"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 100,
+          "name": "Classes, dataclasses, protocolos, tipos algébricos simulados e estruturas imutáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 101,
+          "name": "Recursão, iteradores, geradores, memoização e processamento incremental"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 102,
+          "name": "Modelagem de dados: esquemas JSON, CSV, TSV, CoNLL-U e SQLite para léxicos e corpora"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 103,
+          "name": "Design modular: interfaces, adaptadores, composição, injeção de dependências e contratos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 104,
+          "name": "Tratamento de erros, logs, estados de abstenção, diagnóstico e rastreabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 105,
+          "name": "Testes unitários, integração, propriedades, fuzzing controlado e regressão com pytest"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 106,
+          "name": "Git, branches, tags, ambientes fixados, dependências, licenças e integração contínua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 107,
+          "name": "Profiling de CPU/memória, benchmarks, serialização, cache e execução local reprodutível"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 108,
+          "name": "Laboratório Python: pacote linguístico modular com CLI, tipos, testes e documentação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 109,
+          "name": "Modelo de custo, tamanho da entrada, operações elementares e limites assintóticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 110,
+          "name": "Notação O, Ω, Θ, o e ω: demonstrações e comparação de crescimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 111,
+          "name": "Recorrências, árvore de recursão, teorema mestre e hipóteses de aplicação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 112,
+          "name": "Algoritmos de busca, ordenação, hashing e custo amortizado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 113,
+          "name": "Divisão e conquista, algoritmos gulosos e condições de otimalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 114,
+          "name": "Programação dinâmica: subproblemas, recorrências, tabelas e reconstrução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 115,
+          "name": "Backtracking, branch and bound, busca em feixe e trade-offs de completude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 116,
+          "name": "Correção parcial e total, invariantes de laço e funções de terminação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 117,
+          "name": "Classes P, NP, NP-difícil e NP-completo: problemas de decisão e reduções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 118,
+          "name": "Complexidade parametrizada e limites de parsing em função da entrada e da gramática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 119,
+          "name": "Análise empírica, escalabilidade, casos adversariais, memória e limites de recursos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 120,
+          "name": "Laboratório de complexidade: provar correção, analisar custo e comparar implementações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 121,
+          "name": "Do fenômeno empírico ao modelo: perguntas, observáveis, idealizações e escopo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 122,
+          "name": "Universos, alfabetos, cadeias, tipos, traços, estados e representações de dados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 123,
+          "name": "Construção de léxico formal: relações entre formas, lemas, categorias e funções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 124,
+          "name": "Modelagem relacional de morfologia: análise e geração como relações multivaloradas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 125,
+          "name": "Estrutura sintática como árvores rotuladas, grafos e restrições de boa formação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 126,
+          "name": "Modelagem de composição, ordem linear, escopo e interpretação semântica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 127,
+          "name": "Restrições declarativas, sistemas de reescrita, variáveis e satisfação de restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 128,
+          "name": "Estruturas de traços, hierarquias de tipos, reticulados e subsunção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 129,
+          "name": "Unificação: consistência, falhas, reentrância e complexidade sob hipóteses explícitas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 130,
+          "name": "Modelos ponderados, semianéis, pontuação e separação entre validade e preferência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 131,
+          "name": "Abstração, especificação, refinamento, implementação e verificação de contratos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 132,
+          "name": "Laboratório de modelagem: especificação matemática de léxico, análise, geração e validação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 133,
+          "name": "Alfabetos, cadeias, linguagens, operações e sistemas de produção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 134,
+          "name": "Gramáticas formais: G = (N, Σ, P, S), derivações e linguagem gerada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 135,
+          "name": "Hierarquia de Chomsky e distinção entre expressividade formal e hipótese linguística"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 136,
+          "name": "Gramáticas regulares, expressões regulares formais e fechamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 137,
+          "name": "Gramáticas livres de contexto, árvores de derivação e ambiguidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 138,
+          "name": "Transformações de CFG: símbolos inúteis, produções vazias e unitárias, formas normais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 139,
+          "name": "Autômatos com pilha, configurações e equivalência com CFG"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 140,
+          "name": "Lemas de bombeamento, demonstrações de não regularidade e limites de não-contextualidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 141,
+          "name": "Máquinas de Turing, computabilidade, linguagens decidíveis e reconhecíveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 142,
+          "name": "Problema da parada, reduções e limites de verificação de gramáticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 143,
+          "name": "Gramáticas sensíveis ao contexto e formalismos moderadamente sensíveis ao contexto: TAG e LCFRS"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 144,
+          "name": "Laboratório de teoria da computação: classificar modelos e justificar limites de expressividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 145,
+          "name": "Autômatos finitos determinísticos: definição, execução e reconhecimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 146,
+          "name": "Autômatos não determinísticos, transições vazias e construção por subconjuntos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 147,
+          "name": "Equivalência de estados, minimização e teorema de Myhill–Nerode"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 148,
+          "name": "Expressões regulares e autômatos: construções de equivalência e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 149,
+          "name": "Transdutores de estados finitos: relações entre cadeias e análise versus geração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 150,
+          "name": "Operações sobre transdutores: composição, inversão, união e aplicação de regras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 151,
+          "name": "Morfotática de estados finitos: léxicos, classes de continuação e restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 152,
+          "name": "Regras de reescrita contextual e modelagem de alternâncias morfofonológicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 153,
+          "name": "Morfologia computacional de dois níveis e distinção entre regras sequenciais e simultâneas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 154,
+          "name": "Transdutores ponderados, semianéis, caminhos ótimos e desambiguação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 155,
+          "name": "Compilação de léxicos e regras com HFST, Foma, Pynini, Lexc e Twolc: alternativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 156,
+          "name": "Laboratório de estados finitos: analisador e gerador reversível com testes e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 157,
+          "name": "Compiladores e interpretadores como modelos de processamento simbólico: analogias e diferenças"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 158,
+          "name": "Análise léxica, tokenização, léxico e ambiguidades de segmentação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 159,
+          "name": "Gramáticas livres de contexto em notação BNF e EBNF: representação e transformação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 160,
+          "name": "Análise descendente e ascendente, descida recursiva e recursão à esquerda"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 161,
+          "name": "Análise preditiva LL, conjuntos FIRST e FOLLOW e condições de aplicabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 162,
+          "name": "Análise LR e conflitos de deslocamento e redução: limites para línguas naturais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 163,
+          "name": "Forma normal de Chomsky e algoritmo CYK com programação dinâmica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 164,
+          "name": "Algoritmo de Earley, estados de análise e tratamento de recursão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 165,
+          "name": "Chart parsing, florestas sintáticas e compartilhamento de análises ambíguas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 166,
+          "name": "Parsing de dependência baseado em transições e grafos: arc-standard, arc-eager e MST"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 167,
+          "name": "Gramáticas de atributos, parsing ponderado, inside/outside e interfaces semânticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 168,
+          "name": "Laboratório de parsing: comparar CYK, Earley, dependências e custo em dados controlados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 169,
+          "name": "Probabilidade, espaços amostrais, eventos, condicionamento e independência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 170,
+          "name": "Teorema de Bayes, verossimilhança, priors e interpretação de incerteza"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 171,
+          "name": "Variáveis aleatórias, distribuições discretas, esperança, variância e covariância"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 172,
+          "name": "Estimação, máxima verossimilhança, suavização e eventos raros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 173,
+          "name": "Entropia, entropia cruzada, perplexidade, divergência KL e informação mútua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 174,
+          "name": "Amostragem, representatividade, estratificação e dependência entre observações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 175,
+          "name": "Intervalos de confiança, bootstrap, testes de permutação e pressupostos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 176,
+          "name": "Testes de hipóteses, efeitos, poder estatístico e comparações múltiplas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 177,
+          "name": "Regressão logística, regularização e calibração de probabilidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 178,
+          "name": "Concordância entre anotadores, kappa e distinção entre consenso e validade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 179,
+          "name": "Avaliação experimental: métricas, incerteza, comparação pareada e análise de erros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 180,
+          "name": "Laboratório estatístico: avaliar dois modelos em dados pequenos sem pseudorreplicação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 181,
+          "name": "Linguística computacional versus PLN: modelos explicativos, tarefas e sistemas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 182,
+          "name": "Pipeline textual: normalização, tokenização, segmentação, lematização e anotação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 183,
+          "name": "Busca lexical, dicionários, tries, segmentação por máxima correspondência e lattice"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 184,
+          "name": "N-gramas, modelos de linguagem, suavização e limitações em corpus escasso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 185,
+          "name": "Classificação de texto e sequências: Naive Bayes, regressão e avaliação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 186,
+          "name": "Modelos ocultos de Markov: estados, emissões e algoritmo de Viterbi"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 187,
+          "name": "Forward–backward, estimação por EM e hipóteses de identificabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 188,
+          "name": "CRFs, modelagem discriminativa de sequências e anotação morfológica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 189,
+          "name": "Extração de traços, tagging morfossintático, chunking e desambiguação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 190,
+          "name": "Representações vetoriais, álgebra linear aplicada, SVD e embeddings distribucionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 191,
+          "name": "Parsing probabilístico, PCFG, Viterbi-CYK e comparação com gramáticas declarativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 192,
+          "name": "Laboratório PLN: baseline de segmentação e tagging com avaliação separada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 193,
+          "name": "Álgebra linear para PLN neural: vetores, matrizes, tensores e produto escalar"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 194,
+          "name": "Cálculo diferencial, gradientes, regra da cadeia, otimização e regularização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 195,
+          "name": "Redes neurais, embeddings, perdas e treinamento supervisionado de sequências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 196,
+          "name": "RNN, LSTM e modelos de sequência: capacidades, custos e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 197,
+          "name": "Atenção e Transformers: representação, máscaras, complexidade e contexto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 198,
+          "name": "Subpalavras, BPE, unigram e SentencePiece: distinção de palavra linguística"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 199,
+          "name": "Transferência multilíngue, adaptação de domínio, fine-tuning e avaliação low-resource"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 200,
+          "name": "Aprendizado semissupervisionado, weak supervision, active learning e dados sintéticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 201,
+          "name": "Indução gramatical simbólica e probabilística: busca, MDL e generalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 202,
+          "name": "LLMs para sugerir regras e código: compilação, validação e rejeição de hipóteses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 203,
+          "name": "Arquiteturas híbridas simbólico-neurais, restrições, abstenção e riscos de contaminação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 204,
+          "name": "Laboratório de indução: comparar regras manuais e propostas automatizadas sob testes independentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 205,
+          "name": "Engenharia gramatical: especificação, modularidade, léxico e ciclo de desenvolvimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 206,
+          "name": "Estruturas de traços, tipos, subsunção e restrições de compatibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 207,
+          "name": "Unificação de estruturas de traços: algoritmo, falhas e compartilhamento de informação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 208,
+          "name": "Gramáticas com traços e implementação de restrições morfossintáticas em Python e NLTK"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 209,
+          "name": "Gramáticas de cláusulas definidas e programação lógica como alternativa simbólica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 210,
+          "name": "HPSG: estruturas tipadas, restrições e princípios de organização gramatical"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 211,
+          "name": "LFG: estruturas constituintes e funcionais e representação de relações gramaticais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 212,
+          "name": "Grammatical Framework: sintaxe abstrata, sintaxe concreta e linearização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 213,
+          "name": "DELPH-IN e Grammar Matrix: desenvolvimento incremental de gramáticas de precisão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 214,
+          "name": "Geração de linguagem natural baseada em regras, análise reversível e interfaces semânticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 215,
+          "name": "Indução de gramáticas, busca simbólica e métodos estatísticos auxiliares: hipóteses e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 216,
+          "name": "Laboratório de engenharia gramatical: comparar formalismos e produzir minigramática com análise e geração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 217,
+          "name": "Birmanês: delimitação da variedade, registros, fontes, história e recursos disponíveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 218,
+          "name": "Fonologia, sílaba, tom, prosódia e relação com ortografia: evidências documentadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 219,
+          "name": "Escrita birmanesa, composição de sinais, Unicode, Zawgyi e fronteiras gráficas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 220,
+          "name": "Morfologia, clíticos, partículas, categorias lexicais e diagnóstico distribucional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 221,
+          "name": "Sintagmas nominais, demonstrativos, modificadores, numerais e classificadores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 222,
+          "name": "Predicação, ordem de constituintes, argumentos, omissão e marcação de caso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 223,
+          "name": "Partículas e construções verbais: tempo, aspecto, modalidade e evidencialidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 224,
+          "name": "Negação, polaridade, escopo, interrogativas e partículas finais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 225,
+          "name": "Tópico, foco, estrutura informacional, registro e escolhas discursivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 226,
+          "name": "Coordenação, subordinação, relativas, nominalizações e combinação oracional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 227,
+          "name": "Inventário de construções birmanesas: glosas, contrastes, análises concorrentes e lacunas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 228,
+          "name": "Laboratório descritivo: dossiê de um fenômeno birmanês com dados rastreáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 229,
+          "name": "Mapeamento de datasets birmaneses: DatarrX, MERAL, Asian Language Treebank e recursos públicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 230,
+          "name": "Fichas de corpus, proveniência, licenças, variedades, domínios e restrições de redistribuição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 231,
+          "name": "Pipeline Unicode: detecção de codificações legadas, conversão auditável e preservação do original"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 232,
+          "name": "Segmentação em grafemas, sílabas, palavras, morfemas e sentenças: critérios e alinhamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 233,
+          "name": "Representação de segmentações alternativas em lattice e grafos de posições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 234,
+          "name": "Construção de léxico birmanês com formas, glosas, evidência, traços e exceções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 235,
+          "name": "Esquemas de anotação POS e morfológica: categorias locais e mapeamentos para UD"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 236,
+          "name": "Dependências birmanesas, diretrizes de anotação, CoNLL-U e validação estrutural"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 237,
+          "name": "Anotação piloto, revisão, concordância e conflitos entre análises"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 238,
+          "name": "Corpora sintéticos e reais: rastrear origem, duplicatas, traduções e contaminação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 239,
+          "name": "Partições por fonte e documento, conjunto ouro, testes adversariais e casos pendentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 240,
+          "name": "Laboratório de corpus birmanês: pipeline, ficha de dados, lexicon e amostra anotada auditável"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 241,
+          "name": "Revisão de engenharia gramatical: CompLin, DACILAT, LinGO, GiellaLT, GF e Chalmers"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 242,
+          "name": "Métodos de revisão de literatura: buscas, inclusão, exclusão e matriz de evidências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 243,
+          "name": "Japonês e birmanês: comparação tipológica controlada de segmentação, partículas e ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 244,
+          "name": "Kyoto University NLP: JUMAN, Juman++, KNP, KyotoCorpus e KWDLC como ecossistema"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 245,
+          "name": "Inspeção de repositórios: versões, licenças, formatos, dados, dependências e testes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 246,
+          "name": "Segmentação japonesa: lattice, léxico, custos e decodificação; condições de adaptação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 247,
+          "name": "Parsing japonês: dependências, estruturas de caso e alternativas de desambiguação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 248,
+          "name": "Jacy e gramáticas japonesas HPSG/LFG: léxico, restrições, unificação e geração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 249,
+          "name": "Reprodução local de um método japonês com dados autorizados e registro de falhas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 250,
+          "name": "Comparação com Nheengatu, Grammar Matrix, GiellaLT e GF: componentes reutilizáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 251,
+          "name": "Transferência metodológica: correspondências, divergências, hipóteses e riscos de copiar regras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 252,
+          "name": "Laboratório de transferência: especificação de componente análogo para birmanês sem importar categorias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 253,
+          "name": "Delimitação de MVP científico: fenômeno, requisitos, não objetivos e critérios de aceitação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 254,
+          "name": "Arquitetura em camadas: corpus, normalização, segmentação, léxico, gramática e avaliação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 255,
+          "name": "Especificação formal de tipos, relações, operações, invariantes e formatos de entrada e saída"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 256,
+          "name": "Implementação auditável do normalizador birmanês e alinhamento com o texto original"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 257,
+          "name": "Implementação de segmentador baseado em léxico e grafos com múltiplas hipóteses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 258,
+          "name": "Implementação de léxico e morfologia: regras, transdutores e tratamento de desconhecidos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 259,
+          "name": "Implementação de gramática sintática para construções delimitadas: CFG ou traços"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 260,
+          "name": "Integração de análise de dependências, unificação, restrições e diagnóstico de falhas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 261,
+          "name": "Geração por regras e round-trip: equivalências, sobregeração e limites semânticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 262,
+          "name": "Ranking de análises, desambiguação opcional, abstenção e explicabilidade por regra"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 263,
+          "name": "CLI, API local opcional, testes, versionamento, documentação e exportação CoNLL-U"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 264,
+          "name": "Laboratório de implementação: protótipo birmanês ou demonstrador artificial explicitamente rotulado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 265,
+          "name": "Formulação de hipóteses, variáveis, fatores de confusão e desenho experimental"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 266,
+          "name": "Escolha de baselines: regras simples, métodos disponíveis e comparações justas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 267,
+          "name": "Testes de aceitação linguística, pares mínimos, casos positivos, negativos e indeterminados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 268,
+          "name": "Métricas de segmentação, lematização, POS, traços e correspondência estrutural"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 269,
+          "name": "UAS, LAS, F1 de constituintes e dependências: denominadores e limites"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 270,
+          "name": "Cobertura, sobregeração, ambiguidade, geração, round-trip e rejeição de negativos validados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 271,
+          "name": "Validação humana: protocolo, consentimento, amostragem e tratamento de discordância"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 272,
+          "name": "Avaliação de generalização entre registros, domínios, fontes e fenômenos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 273,
+          "name": "Ablation study, análise de sensibilidade, erros por construção e robustez"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 274,
+          "name": "Complexidade experimental, latência, memória, escalabilidade e reprodutibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 275,
+          "name": "Intervalos de incerteza, comparação pareada, significância e limites de interpretação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 276,
+          "name": "Laboratório de avaliação: suite independente, relatório de erros e plano de melhorias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 277,
+          "name": "Delimitação da lacuna científica em engenharia gramatical para birmanês"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 278,
+          "name": "Pergunta de pesquisa, objetivos, hipóteses falsificáveis e operacionalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 279,
+          "name": "Revisão sistematizada e mapa do estado da arte: critérios, síntese e atualização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 280,
+          "name": "Proposta de modelo matemático: notação, pressupostos, propriedades e alternativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 281,
+          "name": "Planejamento de implementação: requisitos, tarefas, riscos, custos e dependências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 282,
+          "name": "Planejamento de corpus e validação: licenças, governança, ética e colaboração eventual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 283,
+          "name": "Protocolo experimental pré-especificado, baselines, partições e métricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 284,
+          "name": "Documentação de experimentos, ambiente local, artefatos, versões e sementes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 285,
+          "name": "Escrita científica: introdução, trabalhos relacionados, método, resultados e discussão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 286,
+          "name": "Repositório científico reproduzível, README, licença, citações, dados e artefato de software"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 287,
+          "name": "Revisão crítica do projeto: ameaças à validade, contribuição, limitações e próximos passos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 288,
+          "name": "Projeto integrador: proposta científica, especificação matemática, protótipo e protocolo de avaliação"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Atlas-Marapanim-Matematica.html",
+      "path": "Apostilas/Atlas-Marapanim-Matematica.html",
+      "title": "Professor de Matemática de Marapanim | Atlas de estudos",
+      "description": "Preparatório para Professor de Matemática de Marapanim, Pará, com disciplinas e recursos de estudo organizados em um atlas."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Defici%C3%AAncia%20Intelectual%20e%20AEE.html",
+      "path": "Apostilas/Deficiência Intelectual e AEE.html",
+      "title": "Deficiência Intelectual e AEE | Apostila de estudos",
+      "description": "Apostila sobre deficiência intelectual e Atendimento Educacional Especializado: conceitos, funcionamento adaptativo, educação inclusiva e práticas pedagógicas."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/GCM%20-%20Legisla%C3%A7%C3%B5es.html",
+      "path": "Apostilas/GCM - Legislações.html",
+      "title": "GCM Marituba: legislação | Caderno de estudos",
+      "description": "Caderno de estudos de legislação para a Guarda Civil Municipal de Marituba, Pará, com 30 aulas e acompanhamento do progresso.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação e visão geral"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Aula 01 - Disposições Preliminares, Cargos Públicos e Provimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 02 - Nomeação, Posse, Exercício e Estágio Probatório"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 03 - Vacância, remoção, redistribuição e substituição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 04 - Vencimento, remuneração e vantagens"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 05 - Gratificações, adicionais e indenizações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 06 - Férias, licenças e afastamentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 07 - Tempo de serviço e direitos estatutários"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 08 — Deveres, proibições e responsabilidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 09 — Penalidades disciplinares e seus critérios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 10 — Sindicância e processo administrativo disciplinar"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 11 — Revisão geral: prazos, exceções e questões CETAP"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 12 — Criação, natureza jurídica e finalidade da Guarda Municipal de Marituba"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 13 — Competências, atribuições e limites de atuação da Guarda Municipal de Marituba"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Aula 14 — Requisitos de ingresso e alterações legislativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 15 — Estrutura organizacional, comando e hierarquia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 16 — Controle interno, externo e fiscalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 17 — Disposições específicas, transitórias e questões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 18 — Estrutura da carreira e quadro de cargos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 19 — Classes, níveis, enquadramento e progressão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 20 — Desenvolvimento e avaliação funcional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 21 — Remuneração e vantagens específicas da carreira"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 22 — Direitos, responsabilidades e demais regras do PCCR"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 23 — Alterações legislativas, anexos e revisão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Aula 24 — Disposições preliminares e princípios de atuação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 25 — Competências gerais e específicas das guardas municipais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 26 — Criação, efetivo, carreira e requisitos de ingresso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 27 — Capacitação, formação e controle das guardas municipais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 28 — Prerrogativas, vedações e disposições finais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 29 — Quadro comparativo entre as quatro legislações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 30 — Simulado Final de Legislação"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Gen%C3%A9tica%20e%20Bioengenharia.html",
+      "path": "Apostilas/Genética e Bioengenharia.html",
+      "title": "Genética e Bioengenharia | Curso completo",
+      "description": "Curso de Genética e Bioengenharia com 80 aulas sobre genética, biologia molecular e conexões entre ciência e engenharia.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação do curso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Aula 1 - O que é genética?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 2 - Escalas da organização biológica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 3 - Informação, matéria e energia nos sistemas vivos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 4 — O conceito de sistema biológico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 5 - Organização celular: procariontes e eucariontes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 6 — Estrutura geral de uma célula eucariótica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 7 - Células como sistemas dinâmicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 8 - Genótipo, fenótipo e ambiente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 9 - Átomos, ligações químicas e moléculas biológicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 10 - Água, pH e interações moleculares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 11 - Proteínas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 12 - Estrutura tridimensional das proteínas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 13 - Enzimas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Aula 14 — Carboidratos e lipídios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 15 - Nucleotídeos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 16 — ATP e transferência de energia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 17 - Descoberta do DNA como material genético"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 18 - Estrutura molecular do DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 19 - Pareamento de bases e estabilidade do DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 20 — Organização dos cromossomos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 21 - Genoma"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 22 - Genes e regiões não codificantes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 23 — Genomas procarióticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Aula 24 - Genomas eucarióticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 25 - Princípios da replicação do DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 26 — A maquinaria de replicação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 27 - Fita líder e fita retardada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 28 - Origens de replicação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 29 - Telômeros e telomerase"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 30 - Danos no DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Aula 31 - Sistemas de reparo do DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Aula 32 - Instabilidade genômica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Aula 33 - O fluxo da informação genética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Aula 34 - Estrutura e tipos de RNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Aula 35 - Transcrição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Aula 36 — Promotores e início da transcrição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Aula 37 - Processamento do RNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Aula 38 - Splicing"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Aula 39 — Splicing alternativo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Aula 40 — Estabilidade e degradação do RNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Aula 41 — O código genético"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Aula 42 — Ribossomos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Aula 43 — tRNA e reconhecimento molecular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Aula 44 — Tradução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Aula 45 - Modificações pós-traducionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Aula 46 - Endereçamento de proteínas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Aula 47 — Proteostase"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Aula 48 — Do gene ao fenótipo molecular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Aula 49 — Por que as células regulam genes?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Aula 50 — Operons bacterianos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Aula 51 — Fatores de transcrição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Aula 52 — Enhancers e silencers"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Aula 53 — Cromatina e acessibilidade ao DNA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Aula 54 — Epigenética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Aula 55 — RNAs regulatórios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Aula 56 — Redes de regulação gênica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Aula 57 — Mutação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Aula 58 — Consequências moleculares das mutações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Aula 59 — Mutação somática e germinativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Aula 60 — Cromossomos e divisão celular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Aula 61 — Mitose"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Aula 62 — Meiose"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Aula 63 — Mendel e os princípios da hereditariedade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Aula 64 — Além de Mendel"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Aula 65 — Interações gênicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Aula 66 — Pleiotropia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Aula 67 — Genética quantitativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 69,
+          "name": "Aula 68 — Genes, ambiente e fenótipo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 70,
+          "name": "Aula 69 — Sinalização celular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 71,
+          "name": "Aula 70 — Transdução de sinal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 72,
+          "name": "Aula 71 — Feedback em sistemas biológicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 73,
+          "name": "Aula 72 — Redes celulares como sistemas de controle"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 74,
+          "name": "Aula 73 — Ciclo celular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 75,
+          "name": "Aula 74 — Diferenciação celular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 76,
+          "name": "Aula 75 — Células-tronco"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 77,
+          "name": "Aula 76 — Comunicação entre células"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 78,
+          "name": "Aula 77 — Adesão celular e matriz extracelular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 79,
+          "name": "Aula 78 — Movimento celular e citoesqueleto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 80,
+          "name": "Aula 79 — Bioeletricidade celular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 81,
+          "name": "Aula 80 — Da genética à bioengenharia"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Ingl%C3%AAs%20para%20Exames%20A1%20B1.html",
+      "path": "Apostilas/Inglês para Exames A1 B1.html",
+      "title": "Inglês para Exames A1, A2 e B1 | Curso completo",
+      "description": "Curso de inglês para exames nos níveis A1, A2 e B1, com 100 aulas e recursos de estudo, anotações e acompanhamento do progresso.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação do curso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Aula 1 - O que é proficiência em língua inglesa?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 2 - Como funcionam os exames de proficiência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 3 - O CEFR/QECR e os níveis A1, A2 e B1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 4 - Reading, Listening, Writing e Speaking nos exames"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 5 - Estratégias gerais de prova e administração do tempo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 6 - Como interpretar comandos e tipos de questões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 7 - Cognatos, falsos cognatos e pistas contextuais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 8 - Diagnóstico inicial de proficiência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 9 - Alfabeto, soletração e apresentação pessoal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 10 — Verb to be: formas afirmativa, negativa e interrogativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 11 — Pronomes pessoais e adjetivos possessivos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 12 - Artigos, substantivos e formação do plural"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 13 - This, that, these e those"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Aula 14 - There is e there are"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 15 - Have e has"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 16 — Simple Present: afirmações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 17 - Simple Present: negativas e perguntas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 18 — Rotina, horários e advérbios de frequência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 19 — Present Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 20 — Simple Present vs. Present Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 21 - Can e cannot: habilidade e possibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 22 - Question words: who, what, where, when, why e how"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 23 - Preposições de lugar e tempo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Aula 24 - Countable e uncountable nouns"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 25 — Some, any, much e many"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 26 — Vocabulário A1: família, casa e cotidiano"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 27 — Vocabulário A1: estudo, trabalho e cidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 28 — Reading A1: placas, avisos, formulários e mensagens"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 29 — Reading A1: identificação de informação explícita"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 30 - Listening A1: nomes, números, datas e horários"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Aula 31 - Listening A1: diálogos e instruções simples"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Aula 32 — Writing A1: frases, formulários e mensagens curtas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Aula 33 — Speaking A1: apresentações e perguntas básicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Aula 34 — Estratégias de prova A1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Aula 35 — Revisão geral A1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Aula 36 — Simulado A1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Aula 37 — Simple Past: verbos regulares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Aula 38 — Simple Past: verbos irregulares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Aula 39 — Simple Past: perguntas e negativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Aula 40 — Past Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Aula 41 — Simple Past vs. Past Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Aula 42 — Future with will"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Aula 43 — Be going to"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Aula 44 — Present Continuous para planos futuros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Aula 45 — Comparatives"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Aula 46 — Superlatives"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Aula 47 — Must, have to e should"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Aula 48 — Could e may"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Aula 49 — Infinitive e gerund: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Aula 50 — First Conditional: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Aula 51 — Relative clauses básicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Aula 52 — Too e enough"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Aula 53 — Vocabulário A2: viagens, serviços e compras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Aula 54 — Vocabulário A2: saúde, educação e tecnologia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Aula 55 — Reading A2: narrativas e textos informativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Aula 56 — Reading A2: sequência, causa e efeito"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Aula 57 — Inferência lexical básica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Aula 58 — Listening A2: conversas e avisos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Aula 59 — Listening A2: identificação de tópico e detalhes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Aula 60 — Writing A2: e-mails e descrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Aula 61 — Writing A2: relatos de experiência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Aula 62 — Speaking A2: preferências, planos e experiências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Aula 63 — Skimming e scanning: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Aula 64 — Reconhecimento de paráfrases simples"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Aula 65 — Estratégias de prova A2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Aula 66 — Revisão geral A2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Aula 67 — Simulado A2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 69,
+          "name": "Aula 68 — Present Perfect"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 70,
+          "name": "Aula 69 — Present Perfect vs. Simple Past"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 71,
+          "name": "Aula 70 — Present Perfect Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 72,
+          "name": "Aula 71 — Past Perfect: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 73,
+          "name": "Aula 72 — Future forms: revisão e contraste"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 74,
+          "name": "Aula 73 — Zero Conditional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 75,
+          "name": "Aula 74 — First Conditional: consolidação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 76,
+          "name": "Aula 75 — Second Conditional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 77,
+          "name": "Aula 76 — Modal verbs: obrigação, possibilidade e conselho"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 78,
+          "name": "Aula 77 — Passive Voice: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 79,
+          "name": "Aula 78 — Reported Speech: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 80,
+          "name": "Aula 79 — Relative clauses: ampliação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 81,
+          "name": "Aula 80 — Gerunds e infinitives: padrões frequentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 82,
+          "name": "Aula 81 — Phrasal verbs essenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 83,
+          "name": "Aula 82 — Prefixos, sufixos e formação de palavras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 84,
+          "name": "Aula 83 — Vocabulário B1: educação, trabalho e carreira"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 85,
+          "name": "Aula 84 — Vocabulário B1: ciência, saúde e sociedade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 86,
+          "name": "Aula 85 — Reading B1: textos jornalísticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 87,
+          "name": "Aula 86 — Reading B1: divulgação científica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 88,
+          "name": "Aula 87 — Identificação de ideia principal e detalhes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 89,
+          "name": "Aula 88 — Referência pronominal e coesão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 90,
+          "name": "Aula 89 — Conectores e relações lógico-semânticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 91,
+          "name": "Aula 90 — Inferência contextual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 92,
+          "name": "Aula 91 — Listening B1: entrevistas e notícias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 93,
+          "name": "Aula 92 — Listening B1: palestras curtas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 94,
+          "name": "Aula 93 — Writing B1: construção de parágrafos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 95,
+          "name": "Aula 94 — Writing B1: opinião e comparação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 96,
+          "name": "Aula 95 — Writing B1: resumos básicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 97,
+          "name": "Aula 96 — Speaking B1: opinião, justificativa e comparação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 98,
+          "name": "Aula 97 — Reconhecimento de sinônimos e paráfrases"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 99,
+          "name": "Aula 98 — Estratégias de prova B1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 100,
+          "name": "Aula 99 — Revisão geral B1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 101,
+          "name": "Aula 100 — Simulado B1"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/Ingl%C3%AAs%20para%20Exames%20B2%20C2.html",
+      "path": "Apostilas/Inglês para Exames B2 C2.html",
+      "title": "Inglês para Exames B2, C1 e C2 | Curso completo",
+      "description": "Curso de inglês para exames nos níveis B2, C1 e C2, com 170 aulas e recursos de estudo, anotações e acompanhamento do progresso.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Apresentação do curso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Aula 1 — Diagnóstico de entrada no B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Aula 2 — Revisão dos tempos verbais fundamentais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Aula 3 - Past Perfect"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Aula 4 — Past Perfect Continuous"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Aula 5 — Passive Voice em diferentes tempos verbais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Aula 6 — Causative structures"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Aula 7 - Reported Speech avançado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Aula 8 - Third Conditional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Aula 9 — Mixed Conditionals: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Aula 10 - Modal perfects"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Aula 11 - Deduction e speculation"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Aula 12 - Defining e non-defining relative clauses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Aula 13 — Participle clauses: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Aula 14 — Emphasis e inversion: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Aula 15 — Advanced gerund and infinitive patterns"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Aula 16 - Complex noun phrases"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Aula 17 - Discourse markers avançados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Aula 18 — Concessão, contraste, resultado e propósito"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Aula 19 — Collocations e phrasal verbs B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Aula 20 — Word formation B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Aula 21 — Vocabulário acadêmico: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Aula 22 — Vocabulário B2: ciência, tecnologia e educação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Aula 23 — Vocabulário B2: sociedade, ambiente e ética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Aula 24 — Reading B2: artigos acadêmicos introdutórios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aula 25 — Reading B2: tese, argumento e evidência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Aula 26 — Reading B2: contra-argumentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Aula 27 — Reading B2: atitude e propósito do autor"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Aula 28 — Reading B2: organização textual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Aula 29 — Relações lógico-semânticas complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Aula 30 — Paráfrases complexas em provas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Aula 31 — Listening B2: palestras e aulas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Aula 32 — Listening B2: entrevistas e podcasts"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Aula 33 — Listening B2: opinião, atitude e inferência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Aula 34 — Note-taking para exames"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Aula 35 — Writing B2: estrutura do essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Aula 36 — Writing B2: opinion essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Aula 37 — Writing B2: for and against essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Aula 38 — Writing B2: reports"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Aula 39 — Writing B2: reviews"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Aula 40 — Writing B2: summaries"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Aula 41 — Coesão e coerência em textos longos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Aula 42 — Speaking B2: argumentação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Aula 43 — Speaking B2: comparação e especulação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Aula 44 — Speaking B2: resolução de problemas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Aula 45 — Reading under time pressure"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Aula 46 — Distratores sofisticados em questões objetivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Aula 47 — Estratégias de prova B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Aula 48 — Revisão geral B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Aula 49 — Simulado B2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Aula 50 — Transição do B2 para o C1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Aula 51 — Inversion avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Aula 52 — Cleft sentences"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Aula 53 — Emphatic structures"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Aula 54 — Advanced Conditionals"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Aula 55 — Mixed Conditionals"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Aula 56 — Participle clauses avançadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Aula 57 — Reduced relative clauses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Aula 58 — Nominalisation"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Aula 59 — Complex noun phrases avançadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Aula 60 — Advanced passive constructions"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Aula 61 — Subjunctive forms"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Aula 62 — Advanced modal meanings"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Aula 63 — Hedging"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Aula 64 — Stance markers"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Aula 65 — Advanced discourse markers"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Aula 66 — Ellipsis e substitution"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Aula 67 — Parallel structures"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 69,
+          "name": "Aula 68 — Academic Word List"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 70,
+          "name": "Aula 69 — Lexical bundles"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 71,
+          "name": "Aula 70 — Advanced collocations"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 72,
+          "name": "Aula 71 — Register, formality e precision vocabulary"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 73,
+          "name": "Aula 72 — Connotation e metaphorical language"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 74,
+          "name": "Aula 73 — Reading C1: artigos científicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 75,
+          "name": "Aula 74 — Reading C1: textos teóricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 76,
+          "name": "Aula 75 — Reading C1: ensaios críticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 77,
+          "name": "Aula 76 — Pressupostos e implicaturas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 78,
+          "name": "Aula 77 — Estrutura argumentativa avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 79,
+          "name": "Aula 78 — Evidência, viés e perspectiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 80,
+          "name": "Aula 79 — Comparação crítica de fontes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 81,
+          "name": "Aula 80 — Síntese de múltiplos textos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 82,
+          "name": "Aula 81 — Avaliação crítica da argumentação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 83,
+          "name": "Aula 82 — Listening C1: aulas universitárias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 84,
+          "name": "Aula 83 — Listening C1: seminários e conferências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 85,
+          "name": "Aula 84 — Listening C1: debates"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 86,
+          "name": "Aula 85 — Listening C1: ironia, hesitação e atitude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 87,
+          "name": "Aula 86 — Diferentes sotaques e variedades do inglês"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 88,
+          "name": "Aula 87 — Writing C1: academic essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 89,
+          "name": "Aula 88 — Writing C1: argumentative essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 90,
+          "name": "Aula 89 — Writing C1: critical review"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 91,
+          "name": "Aula 90 — Writing C1: research summary"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 92,
+          "name": "Aula 91 — Writing C1: abstract"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 93,
+          "name": "Aula 92 — Paraphrasing acadêmico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 94,
+          "name": "Aula 93 — Summarising acadêmico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 95,
+          "name": "Aula 94 — Synthesis writing"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 96,
+          "name": "Aula 95 — Academic tone e cautious claims"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 97,
+          "name": "Aula 96 — Speaking C1: apresentação acadêmica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 98,
+          "name": "Aula 97 — Speaking C1: defesa de argumentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 99,
+          "name": "Aula 98 — Speaking C1: reformulação e autocorreção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 100,
+          "name": "Aula 99 — Estratégias de prova C1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 101,
+          "name": "Aula 100 — Revisão geral C1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 102,
+          "name": "Aula 101 — Simulado C1"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 103,
+          "name": "Aula 102 — Transição do C1 para o C2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 104,
+          "name": "Aula 103 — Variação sintática avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 105,
+          "name": "Aula 104 — Elipse e substituição em textos complexos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 106,
+          "name": "Aula 105 — Paralelismo e ritmo sintático"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 107,
+          "name": "Aula 106 — Nominalização avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 108,
+          "name": "Aula 107 — Densidade informacional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 109,
+          "name": "Aula 108 — Controle de referência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 110,
+          "name": "Aula 109 — Nuances modais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 111,
+          "name": "Aula 110 — Estilo acadêmico avançado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 112,
+          "name": "Aula 111 — Estilo crítico e analítico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 113,
+          "name": "Aula 112 — Controle de registro"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 114,
+          "name": "Aula 113 — Reformulação sofisticada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 115,
+          "name": "Aula 114 — Vocabulário abstrato"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 116,
+          "name": "Aula 115 — Vocabulário técnico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 117,
+          "name": "Aula 116 — Collocations complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 118,
+          "name": "Aula 117 — Expressões idiomáticas avançadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 119,
+          "name": "Aula 118 — Polissêmia e conotação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 120,
+          "name": "Aula 119 — Metáfora e linguagem figurada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 121,
+          "name": "Aula 120 — Ironia, humor e subtexto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 122,
+          "name": "Aula 121 — Lexical precision"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 123,
+          "name": "Aula 122 — Vocabulário raro e inferência contextual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 124,
+          "name": "Aula 123 — Reading C2: artigos de alta complexidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 125,
+          "name": "Aula 124 — Reading C2: literatura científica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 126,
+          "name": "Aula 125 — Reading C2: textos filosóficos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 127,
+          "name": "Aula 126 — Reading C2: ensaios teóricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 128,
+          "name": "Aula 127 — Pressupostos epistemológicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 129,
+          "name": "Aula 128 — Estratégias retóricas avançadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 130,
+          "name": "Aula 129 — Ambiguidade e subtexto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 131,
+          "name": "Aula 130 — Comparação de perspectivas teóricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 132,
+          "name": "Aula 131 — Síntese intertextual avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 133,
+          "name": "Aula 132 — Avaliação crítica de argumentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 134,
+          "name": "Aula 133 — Listening C2: conferências complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 135,
+          "name": "Aula 134 — Listening C2: debates especializados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 136,
+          "name": "Aula 135 — Listening C2: discurso espontâneo e rápido"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 137,
+          "name": "Aula 136 — Listening C2: implícitos e ironia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 138,
+          "name": "Aula 137 — Listening C2: mudança de registro"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 139,
+          "name": "Aula 138 — Writing C2: analytical writing"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 140,
+          "name": "Aula 139 — Writing C2: advanced academic essay"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 141,
+          "name": "Aula 140 — Writing C2: synthesis of multiple sources"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 142,
+          "name": "Aula 141 — Writing C2: critical response"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 143,
+          "name": "Aula 142 — Writing C2: literature review introdutória"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 144,
+          "name": "Aula 143 — Writing C2: advanced report writing"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 145,
+          "name": "Aula 144 — Writing C2: research proposal sections"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 146,
+          "name": "Aula 145 — Edição, concisão e revisão avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 147,
+          "name": "Aula 146 — Speaking C2: discussão especializada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 148,
+          "name": "Aula 147 — Speaking C2: defesa de ideias complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 149,
+          "name": "Aula 148 — Speaking C2: síntese e reformulação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 150,
+          "name": "Aula 149 — Speaking C2: mediação de ideias complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 151,
+          "name": "Aula 150 — Estratégias de prova C2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 152,
+          "name": "Aula 151 — Revisão geral C2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 153,
+          "name": "Aula 152 — Simulado C2"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 154,
+          "name": "Aula 153 — Estrutura de artigos científicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 155,
+          "name": "Aula 154 — Leitura eficiente de abstracts"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 156,
+          "name": "Aula 155 — Introductions e Literature Reviews"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 157,
+          "name": "Aula 156 — Methods, Results e Discussion"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 158,
+          "name": "Aula 157 — Hedging e cautious claims em artigos científicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 159,
+          "name": "Aula 158 — Interpretação de tabelas, gráficos e dados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 160,
+          "name": "Aula 159 — Questões de vocabulário em contexto avançado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 161,
+          "name": "Aula 160 — Questões de referência e coesão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 162,
+          "name": "Aula 161 — Questões de inferência avançada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 163,
+          "name": "Aula 162 — Questões de propósito e atitude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 164,
+          "name": "Aula 163 — Questões de síntese e comparação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 165,
+          "name": "Aula 164 — Verdadeiro, falso e não informado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 166,
+          "name": "Aula 165 — Associação e preenchimento em provas avançadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 167,
+          "name": "Aula 166 — Múltipla escolha e análise de distratores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 168,
+          "name": "Aula 167 — Simulado de leitura acadêmica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 169,
+          "name": "Aula 168 — Simulado integrado de proficiência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 170,
+          "name": "Aula 169 — Análise individual de erros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 171,
+          "name": "Aula 170 — Estratégia final de preparação para o exame"
+        }
+      ]
+    },
+    {
+      "url": "https://quietbytesilence.github.io/Apostilas/",
+      "path": "Apostilas/index.html",
+      "title": "Cursos e apostilas | Gustavo Cícero Carneiro Maciel",
+      "description": "Cursos e apostilas de Gustavo Cícero Carneiro Maciel: biocomputação, linguística computacional, matemática, inglês e preparação para concursos."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/Aulas%20Gerais/fundamentos-da-computacao/a-placa-m%C3%A3e.html",
+      "path": "avulsos/Aulas Gerais/fundamentos-da-computacao/a-placa-mãe.html",
+      "title": "A placa-mãe: tipos e funcionalidades | Fundamentos da Computação",
+      "description": "Material de fundamentos da computação sobre a placa-mãe, seus principais tipos e suas funcionalidades."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/Aulas%20Gerais/fundamentos-da-computacao/ementa.html",
+      "path": "avulsos/Aulas Gerais/fundamentos-da-computacao/ementa.html",
+      "title": "Fundamentos da Computação | Ementa e aulas",
+      "description": "Ementa de fundamentos da computação: dados, informação, conhecimento, hardware, software e noções de computadores."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/Aulas%20Gerais/fundamentos-da-computacao/o-gabinete.html",
+      "path": "avulsos/Aulas Gerais/fundamentos-da-computacao/o-gabinete.html",
+      "title": "O gabinete: estrutura e funções | Fundamentos da Computação",
+      "description": "Conheça o gabinete do computador, suas funções de proteção, organização e refrigeração e seus componentes."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/Aulas%20Gerais/fundamentos-da-matematica/ementa.html",
+      "path": "avulsos/Aulas Gerais/fundamentos-da-matematica/ementa.html",
+      "title": "Fundamentos da Matemática | Ementa",
+      "description": "Ementa e organização dos conteúdos de fundamentos da matemática em material interativo de estudo."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/Aulas%20Gerais/menu.html",
+      "path": "avulsos/Aulas Gerais/menu.html",
+      "title": "Fundamentos de matemática e computação | Aulas",
+      "description": "Materiais e ementas de fundamentos da matemática e da computação, com aulas sobre hardware e conceitos fundamentais."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/apostila-r/R-Textual/Apostila%20de%20Introdu%C3%A7%C3%A3o%20%C3%A0%20Programa%C3%A7%C3%A3o%20em%20R.html",
+      "path": "avulsos/apostila-r/R-Textual/Apostila de Introdução à Programação em R.html",
+      "title": "Introdução à Programação em R | Apostila",
+      "description": "Apostila de introdução à programação em R para análise de dados: tipos de dados, operadores, variáveis, vetores, matrizes, listas e data frames."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/apostila-r/R-Textual/Ementa.html",
+      "path": "avulsos/apostila-r/R-Textual/Ementa.html",
+      "title": "Programação em R: ementa e materiais de estudo",
+      "description": "Ementa de programação em R: tipos de dados, operadores, variáveis, vetores, matrizes, listas, strings e data frames."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/curriculo.html",
+      "path": "avulsos/curriculo.html",
+      "title": "Gustavo Cícero Carneiro Maciel | Currículo, Pesquisa e Ciência de Dados",
+      "description": "Currículo de Gustavo Cícero Carneiro Maciel (Gustavo Cicero Carneiro Maciel): ciência de dados, matemática, computação, pesquisa internacional GISMODEL e AU-LISA, docência e projetos sociais."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/ead-matematica/",
+      "path": "avulsos/ead-matematica/index.html",
+      "title": "Matemática Essencial | Ambiente de Aprendizagem",
+      "description": "Matemática Essencial — ambiente de aprendizagem gratuito com videoaulas, anotações e progresso local."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/entrevistas/",
+      "path": "avulsos/entrevistas/index.html",
+      "title": "Práticas pedagógicas, BNCC e IA | Reflexões e vivências",
+      "description": "Reflexões sobre práticas pedagógicas, vivências e desafios docentes e os impactos da BNCC e da inteligência artificial na educação."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/estudos/ementa/Ementa%20Matem%C3%A1tica.html",
+      "path": "avulsos/estudos/ementa/Ementa Matemática.html",
+      "title": "Ementa de Matemática | Quinta dos Paricás",
+      "description": "Ementa e organização dos conteúdos de matemática para os estudos no Quinta dos Paricás."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/estudos/",
+      "path": "avulsos/estudos/index.html",
+      "title": "StudyFlow | Organização dos estudos",
+      "description": "StudyFlow: ambiente de organização dos estudos e acompanhamento da aprendizagem."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/fluxo/fluxo.html",
+      "path": "avulsos/fluxo/fluxo.html",
+      "title": "O Bom Cidadão | Fluxo narrativo",
+      "description": "Fluxo narrativo de O Bom Cidadão, com organização de personagens e elementos da história."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/formatar/abnt.html",
+      "path": "avulsos/formatar/abnt.html",
+      "title": "Documento ABNT | Formatação acadêmica",
+      "description": "Modelo e ferramenta de apoio à formatação de documento acadêmico segundo a estrutura ABNT apresentada no material."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/formatar/",
+      "path": "avulsos/formatar/index.html",
+      "title": "Formatar trabalho acadêmico | Ferramenta de apoio",
+      "description": "Ferramenta de apoio à formatação de trabalhos acadêmicos, com organização do documento e acesso ao modelo ABNT."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/mapa_icms/",
+      "path": "avulsos/mapa_icms/index.html",
+      "title": "Pulso da Floresta | Mapa interativo do ICMS Verde",
+      "description": "Mapa interativo Pulso da Floresta com indicadores municipais do Pará e visualização de dados sobre ICMS Verde e meio ambiente."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/microehidrocefalia/",
+      "path": "avulsos/microehidrocefalia/index.html",
+      "title": "Microcefalia e Hidrocefalia | Material educativo",
+      "description": "Material educativo sobre microcefalia e hidrocefalia, com explicações e recursos de aprendizagem."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/paricas_enem/",
+      "path": "avulsos/paricas_enem/index.html",
+      "title": "Pré-Enem Quinta dos Paricás | Matemática",
+      "description": "Materiais de matemática do Pré-Enem Quinta dos Paricás para estudo e preparação para o Exame Nacional do Ensino Médio."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/acompanhamento.html",
+      "path": "avulsos/sifilis/acompanhamento.html",
+      "title": "Acompanhamento — Cuidar em Dobro",
+      "description": "Exames de seguimento, sinais de alerta e cuidado com o recém-nascido após o tratamento da sífilis."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/duvidas-mitos.html",
+      "path": "avulsos/sifilis/duvidas-mitos.html",
+      "title": "Dúvidas e mitos — Cuidar em Dobro",
+      "description": "Perguntas frequentes e mitos comuns sobre a sífilis na gestação, esclarecidos um a um."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/",
+      "path": "avulsos/sifilis/index.html",
+      "title": "Cuidar em Dobro — sífilis na gestação, explicada com calma",
+      "description": "Site educativo sobre diagnóstico, tratamento e acompanhamento da sífilis na gestação."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/o-que-e-sifilis.html",
+      "path": "avulsos/sifilis/o-que-e-sifilis.html",
+      "title": "O que é a sífilis — Cuidar em Dobro",
+      "description": "Entenda o que é a sífilis, como ela é transmitida e como reconhecer seus sinais."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/riscos-gestacao.html",
+      "path": "avulsos/sifilis/riscos-gestacao.html",
+      "title": "Riscos na gestação — Cuidar em Dobro",
+      "description": "Como a sífilis não tratada pode afetar a gestação e o bebê, e por que o tratamento muda esse cenário."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/sifilis/tratamento.html",
+      "path": "avulsos/sifilis/tratamento.html",
+      "title": "Tratamento — Cuidar em Dobro",
+      "description": "Como funciona o tratamento da sífilis na gestação e por que completá-lo é essencial."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/about.html",
+      "path": "avulsos/site-amrqp/about.html",
+      "title": "Sobre Nós | AMQP - Residencial Quinta dos Paricás",
+      "description": "A Associação dos Moradores do Residencial Quinta dos Paricás nasceu da vontade de um grupo de vizinhos que acreditava que poderíamos transformar nossos espaços comuns e nossa…"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/contato.html",
+      "path": "avulsos/site-amrqp/contato.html",
+      "title": "Contato | AMQP - Residencial Quinta dos Paricás",
+      "description": "Sua opinião é muito importante. Estamos aqui para ouvir sugestões, críticas, tirar dúvidas ou receber o seu"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/cursos.html",
+      "path": "avulsos/site-amrqp/cursos.html",
+      "title": "Cursos e Capacitações | AMQP - Residencial Quinta dos Paricás",
+      "description": "Qualificação profissional e preparação para o futuro ao alcance de"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/galeria.html",
+      "path": "avulsos/site-amrqp/galeria.html",
+      "title": "Galeria | AMQP - Residencial Quinta dos Paricás",
+      "description": "Registramos os principais momentos da nossa comunidade: eventos, mutirões, cursos e confraternizações. Navegue pelos álbuns e reviva essas"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/",
+      "path": "avulsos/site-amrqp/index.html",
+      "title": "AMRQP - Associação dos Moradores do Residencial Quinta dos Paricás",
+      "description": "A Associação dos Moradores do Residencial Quinta dos Paricás trabalha diariamente para defender seus direitos, oferecer oportunidades e fortalecer os laços da nossa"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/noticias.html",
+      "path": "avulsos/site-amrqp/noticias.html",
+      "title": "Notícias e Comunicados | AMQP - Residencial Quinta dos Paricás",
+      "description": "Fique por dentro do que acontece no Residencial Quinta dos"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/avulsos/site-amrqp/projetos.html",
+      "path": "avulsos/site-amrqp/projetos.html",
+      "title": "Projetos e Ações | AMQP - Residencial Quinta dos Paricás",
+      "description": "Acreditamos que a união e a organização da comunidade são capazes de gerar mudanças reais. Por isso, desenvolvemos ações nas mais diversas áreas, sempre com a participação dos…"
+    },
+    {
+      "url": "https://quietbytesilence.github.io/contato.html",
+      "path": "contato.html",
+      "title": "Contato | Quiet Byte Schola Arcanum",
+      "description": "Canais de contato da Quiet Byte Schola Arcanum: e-mail, Telegram e Discord para informações sobre cursos e materiais."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/cursos.html",
+      "path": "cursos.html",
+      "title": "Cursos de matemática e computação | Quiet Byte Schola Arcanum",
+      "description": "Catálogo da Quiet Byte Schola Arcanum com cursos de programação, ciência de dados, computação e matemática."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/",
+      "path": "index.html",
+      "title": "Quiet Byte Schola Arcanum | Gustavo Cícero Carneiro Maciel",
+      "description": "Cursos e materiais de matemática, computação e ciência de dados da Quiet Byte Schola Arcanum. Acesse as apostilas e o currículo de Gustavo Cícero Carneiro Maciel."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/site-aleitamento/",
+      "path": "site-aleitamento/index.html",
+      "title": "Aleitamento materno: proteção, amor e saúde",
+      "description": "Material educativo sobre aleitamento materno: introdução, benefícios, orientações de amamentação, dados e atividades de aprendizagem."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/sobre.html",
+      "path": "sobre.html",
+      "title": "Sobre a Quiet Byte Schola Arcanum",
+      "description": "Conheça a missão e a proposta da Quiet Byte Schola Arcanum para o ensino de matemática, computação e ciência de dados."
+    },
+    {
+      "url": "https://quietbytesilence.github.io/validar.html",
+      "path": "validar.html",
+      "title": "Validar certificado | Quiet Byte Schola Arcanum",
+      "description": "Consulte a autenticidade de um certificado da Quiet Byte Schola Arcanum usando seu código de verificação."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /Apostilas/head.html
+Disallow: /*/site-lib/html/
+
+Sitemap: https://quietbytesilence.github.io/sitemap.xml
