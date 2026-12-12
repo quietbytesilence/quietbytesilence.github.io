@@ -1,6 +1,6 @@
 "use strict";
 const PREFIX="cuidar-gestacao-avulsos-shell-";
-const CACHE=PREFIX+"0.6.0";
+const CACHE=PREFIX+"0.6.0-r2";
 const BASE=new URL(self.registration.scope);
 const FILES=[
   "index.html",
