@@ -1,5 +1,5 @@
 # Cuidar na Gestação — plataforma educativa
-Versão de desenvolvimento 0.3.0 | Etapa 3 | 12/12/2026
+Versão de desenvolvimento 0.4.0 | Etapa 4 | 12/12/2026
 
 ## Escopo
 Tecnologia educativa sobre sífilis gestacional, derivada de projeto de pesquisa de Enfermagem. Nome provisório. Sem alegação de eficácia, validação clínica ou publicação científica. Não inserir nomes, manuscrito anônimo, registros individuais ou dados clínicos no repositório público.
@@ -31,3 +31,6 @@ Biblioteca estática em biblioteca.html e biblioteca.css, integrada à página i
 
 ## Registro da etapa 3 — 0.3.0 (12/12/2026)
 Percursos em percursos.html, percursos.css e percursos.js. Três públicos, cinco lições por percurso, 15 exercícios com três alternativas e feedback explicativo, leitura complementar e indicadores independentes de progresso. Estado mantido em memória durante a sessão; sem armazenamento persistente, coleta de dados ou transmissão de respostas. Leitura disponível sem JavaScript. Verificação estrutural pós-commit: identificadores únicos, âncoras internas, links para biblioteca e página inicial, 15 formulários, 45 alternativas, três indicadores. A execução dos eventos em navegador e os testes com usuários ainda estão pendentes. Revisão clínica pendente. Próxima etapa: IndexedDB e recursos pessoais. Fontes oficiais de sífilis, sífilis em gestantes e sífilis congênita consultadas em 12/12/2026.
+
+## Registro da etapa 4 — 0.4.0 (12/12/2026)
+Área Meus recursos: recursos.html, recursos.css, recursos.js e db.js. IndexedDB dedicado (cuidar-na-gestacao-v1, store records), ativação opcional, apelido, agenda com criação/edição/exclusão e lembretes visuais para hoje e os seis dias seguintes, progresso por exercício (identificador e acerto, sem alternativa escolhida). Apagar todos limpa a store e desativa o armazenamento em uma transação. Sem backend ou envio intencional dos registros. Sem criptografia, autenticação ou isolamento entre caminhos da mesma origem; não guardar informações clínicas, nomes completos ou documentos. Outros scripts da origem podem acessar o banco. Registros podem desaparecer se o navegador limpar dados. Lembretes apenas na página, sem push ou integração com calendário. Verificações estáticas pós-commit: 127 links/caminhos internos, 16 referências a elementos da interface de recursos, 0 inconsistências identificadas; sintaxe JS: {"db.js":"OK","recursos.js":"OK","percursos.js":"OK"}. Não equivale a teste de funcionamento real; persistência, edição, exclusão, falhas e concorrência entre abas ainda exigem testes em navegador. Próxima etapa: biblioteca multimídia.
