@@ -1,0 +1,140 @@
+{
+  "version": "0.6.0",
+  "tested_commit": "fa1ba8368fb91115ebc99b66d576f7f1d5de0245",
+  "method": "Inspeção estrutural e compilação de sintaxe, não execução em navegador",
+  "links_checked": 218,
+  "results": [
+    {
+      "id": "HTML-index.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-index.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-biblioteca.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-biblioteca.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-percursos.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-percursos.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-recursos.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-recursos.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-multimidia.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-multimidia.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-folhetos.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-folhetos.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "HTML-offline.html",
+      "desc": "IDs únicos e destinos internos declarados",
+      "status": "pass"
+    },
+    {
+      "id": "PWA-offline.html",
+      "desc": "Manifesto, controles e destino de salto",
+      "status": "pass"
+    },
+    {
+      "id": "JS-db.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "JS-recursos.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "JS-percursos.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "JS-multimidia.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "JS-pwa.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "JS-sw.js",
+      "desc": "Sintaxe JavaScript",
+      "status": "pass"
+    },
+    {
+      "id": "MAN01",
+      "desc": "Escopo relativo e ícones previstos",
+      "status": "pass"
+    },
+    {
+      "id": "QUIZ01",
+      "desc": "15 exercícios e 45 alternativas",
+      "status": "pass"
+    },
+    {
+      "id": "QUIZ02",
+      "desc": "Cada questão contém resposta válida",
+      "status": "pass"
+    },
+    {
+      "id": "MEDIA01",
+      "desc": "Nenhum iframe carregado inicialmente",
+      "status": "pass"
+    },
+    {
+      "id": "DB01",
+      "desc": "Consentimento e exclusão previstos no código",
+      "status": "pass"
+    },
+    {
+      "id": "CACHE01",
+      "desc": "24 recursos únicos",
+      "status": "pass"
+    }
+  ],
+  "passed": 26,
+  "failed": 0
+}
