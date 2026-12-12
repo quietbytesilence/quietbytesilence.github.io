@@ -61,7 +61,8 @@ self.addEventListener("fetch",event=>{
         const hit=await cache.match(key);if(hit)return hit;
       }
       try{return await fetch(request);}catch(error){
-        return await cache.match(OFFLINE)||new Response("Sem conexão. Abra novamente quando estiver online.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
+        if(key!==OFFLINE && await cache.match(OFFLINE))return Response.redirect(OFFLINE,302);
+        return new Response("Sem conexão. Abra novamente quando estiver online.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8"}});
       }
     })());
     return;
