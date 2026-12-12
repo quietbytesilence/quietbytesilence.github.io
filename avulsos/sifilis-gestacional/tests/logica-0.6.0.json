@@ -1,0 +1,143 @@
+{
+  "version": "0.6.0",
+  "tested_commit": "fa1ba8368fb91115ebc99b66d576f7f1d5de0245",
+  "source_blobs": {
+    "db.js": "9f46ac3925ce643f19d99c2683b943ef8680ff0f",
+    "sw.js": "f9b0a666883ac5c215cefa8262f47074c507d9b3"
+  },
+  "method": "Execução dos scripts originais com dublês simplificados de IndexedDB, Cache API, URL, Request, Response, fetch e eventos de service worker; não reproduz integralmente as APIs do navegador ou concorrência.",
+  "results": [
+    {
+      "id": "DB01",
+      "desc": "Estado inicial sem consentimento",
+      "status": "pass"
+    },
+    {
+      "id": "DB02",
+      "desc": "Bloqueio de escrita antes da ativação",
+      "status": "pass"
+    },
+    {
+      "id": "DB03",
+      "desc": "Ativação explícita",
+      "status": "pass"
+    },
+    {
+      "id": "DB04",
+      "desc": "Gravação e recuperação de perfil",
+      "status": "pass"
+    },
+    {
+      "id": "DB05",
+      "desc": "Chave fora da lista rejeitada",
+      "status": "pass"
+    },
+    {
+      "id": "DB06",
+      "desc": "Criação de compromisso",
+      "status": "pass"
+    },
+    {
+      "id": "DB07",
+      "desc": "Atualização mantém uma única chave",
+      "status": "pass"
+    },
+    {
+      "id": "DB08",
+      "desc": "Registro de progresso booleano",
+      "status": "pass"
+    },
+    {
+      "id": "DB09",
+      "desc": "Exclusão individual preserva outros registros",
+      "status": "pass"
+    },
+    {
+      "id": "DB10",
+      "desc": "Exclusão total desativa armazenamento",
+      "status": "pass"
+    },
+    {
+      "id": "DB11",
+      "desc": "Após exclusão, gravação continua bloqueada",
+      "status": "pass"
+    },
+    {
+      "id": "DB12",
+      "desc": "API sem IndexedDB rejeita operação",
+      "status": "pass"
+    },
+    {
+      "id": "SW01",
+      "desc": "Instalação prepara 24 recursos",
+      "status": "pass"
+    },
+    {
+      "id": "SW02",
+      "desc": "Ativação exclui só cache antigo do projeto",
+      "status": "pass"
+    },
+    {
+      "id": "SW03",
+      "desc": "Navegação inicial responde do cache",
+      "status": "pass"
+    },
+    {
+      "id": "SW04",
+      "desc": "Biblioteca em modo de rede simuladamente indisponível",
+      "status": "pass"
+    },
+    {
+      "id": "SW05",
+      "desc": "Recurso estático responde do cache",
+      "status": "pass"
+    },
+    {
+      "id": "SW06",
+      "desc": "Caminho desconhecido redireciona ao fallback",
+      "status": "pass"
+    },
+    {
+      "id": "SW07",
+      "desc": "Outra origem não interceptada",
+      "status": "pass"
+    },
+    {
+      "id": "SW08",
+      "desc": "Outra pasta da mesma origem não interceptada",
+      "status": "pass"
+    },
+    {
+      "id": "SW09",
+      "desc": "POST não interceptado",
+      "status": "pass"
+    },
+    {
+      "id": "SW10",
+      "desc": "Requisição Range não interceptada",
+      "status": "pass"
+    },
+    {
+      "id": "SW11",
+      "desc": "Asset com query não interceptado",
+      "status": "pass"
+    },
+    {
+      "id": "SW12",
+      "desc": "Mensagem de atualização de fora do escopo ignorada",
+      "status": "pass"
+    },
+    {
+      "id": "SW13",
+      "desc": "Mensagem de atualização interna aceita",
+      "status": "pass"
+    },
+    {
+      "id": "SW14",
+      "desc": "Falha na instalação descarta cache parcial",
+      "status": "pass"
+    }
+  ],
+  "passed": 26,
+  "failed": 0
+}
