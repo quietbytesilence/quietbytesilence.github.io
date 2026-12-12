@@ -25,3 +25,6 @@ HTML semântico + CSS responsivo + JavaScript modular a partir das próximas eta
 
 ## Execução local (Linux)
 Na pasta do projeto: `python3 -m http.server 8000`. Abrir http://localhost:8000/.
+
+## Registro da etapa 2 — 0.2.0 (12/12/2026)
+Biblioteca estática em biblioteca.html e biblioteca.css, integrada à página inicial. Seis módulos, seis perguntas com respostas expansíveis, 15 termos no glossário e nove referências institucionais numeradas pela ordem de primeira citação. Fontes consultadas: Ministério da Saúde e OMS. Verificação estrutural de identificadores e âncoras efetuada; teste visual e em navegador pendente. Não houve validação clínica ou com participantes. Próxima etapa: percursos de aprendizagem.
