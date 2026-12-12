@@ -43,3 +43,6 @@ Manifesto com escopo relativo, ícones PNG de 192 e 512 pixels, service worker c
 
 ## Registro da etapa 7 — verificação parcial (12/12/2026)
 Versão funcional 0.6.0 mantida. 26 verificações estáticas e 26 testes de lógica com APIs simuladas aprovados, sem falhas; 218 referências internas conferidas por inspeção. Resultados, código e instruções no diretório tests/. A tentativa de Chromium local foi bloqueada antes da primeira asserção (ERR_BLOCKED_BY_ADMINISTRATOR); nenhum teste em navegador real concluído. Revisão clínica, testes E2E, instalação e acessibilidade assistiva permanecem pendentes. Consultar [relatório técnico](tests/RELATORIO.md) antes de atualizar o artigo. Não somar testes de versões anteriores como se fossem a mesma unidade de análise.
+
+## Registro da etapa 8 — consolidação (12/12/2026)
+Documentação de entrega: [matriz de requisitos](docs/MATRIZ_REQUISITOS.md) e [manual de manutenção](docs/MANUTENCAO.md). Versão funcional 0.6.0 preservada, sem novo cache ou alteração do aplicativo. 52 verificações aprovadas (26 estáticas e 26 de lógica simulada), sem execução real concluída. Divergências e requisitos pendentes registrados; revisão clínica, testes em navegador, confirmação de acesso público e autorização assistencial não concluídos. O manuscrito e documentos de identificação permanecem fora do repositório público.
