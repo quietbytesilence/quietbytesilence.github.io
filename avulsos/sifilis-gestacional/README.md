@@ -1,5 +1,5 @@
 # Cuidar na Gestação — plataforma educativa
-Versão de desenvolvimento 0.5.0 | Etapa 5 | 12/12/2026
+Versão de desenvolvimento 0.6.0 | Etapa 6 | 12/12/2026
 
 ## Escopo
 Tecnologia educativa sobre sífilis gestacional, derivada de projeto de pesquisa de Enfermagem. Nome provisório. Sem alegação de eficácia, validação clínica ou publicação científica. Não inserir nomes, manuscrito anônimo, registros individuais ou dados clínicos no repositório público.
@@ -37,3 +37,6 @@ Percursos em percursos.html, percursos.css e percursos.js. Três públicos, cinc
 
 ## Registro da etapa 5 — 0.5.0 (12/12/2026)
 Biblioteca multimídia em multimidia.html, multimidia.css e multimidia.js, com folhetos.html, três infográficos SVG originais para download e três folhetos HTML A4 com impressão individual ou coletiva e opção Salvar como PDF pelo navegador. Seleção preliminar de dois vídeos institucionais (UFF/eduCAPES, 2023; Telessaúde Bahia, 2024); vídeo YouTube incorporado apenas mediante ação expressa, com remoção do iframe e link alternativo ao canal. Materiais de campanha de 2026 e protocolo oficial do Ministério da Saúde vinculados às fontes originais. Não houve reprodução integral ou verificação de legendas ou revisão clínica dos vídeos. PDF A4 de três páginas gerado separadamente e conferido visualmente, distribuído como anexo da conversa, não armazenado no repositório. A versão HTML permite salvar PDF localmente, sem serviço externo. Verificação estrutural pós-commit: 175 referências internas, 3 folhetos, 3 SVGs, 0 inconsistências; scripts: {"db.js":"OK","recursos.js":"OK","percursos.js":"OK","multimidia.js":"OK"}. Sem iframe presente no HTML inicial: true. Testes em navegador, impressão HTML, reprodução de vídeo e revisão clínica pendentes. Próxima etapa: PWA, offline e acessibilidade.
+
+## Registro da etapa 6 — 0.6.0 (12/12/2026)
+Manifesto com escopo relativo, ícones PNG de 192 e 512 pixels, service worker com cache versionado de 24 recursos estáticos, fallback offline e ativação de atualizações mediante ação explícita. Não intercepta requisições de outras origens nem fora da pasta; não faz cache dinâmico de vídeos ou dados pessoais. Remove somente caches anteriores com prefixo específico deste projeto, sem tocar no IndexedDB. Preferências de texto maior e contraste mantidas na sessão da aba, foco visível, navegação por teclado, link de salto com destino focável, movimento reduzido e ajustes responsivos. Instalação e disponibilidade offline dependem de navegador compatível, HTTPS/localhost e primeira preparação online. Não há certificação WCAG nem testes de navegador nesta etapa. Próxima etapa: testes técnicos e evidências.

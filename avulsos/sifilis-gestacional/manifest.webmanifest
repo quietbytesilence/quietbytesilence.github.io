@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Cuidar na Gestação — Educação em saúde",
+  "short_name": "Cuidar na Gestação",
+  "description": "Protótipo acadêmico de educação sobre sífilis gestacional. Revisão clínica pendente.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f9f8",
+  "theme_color": "#125b59",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
