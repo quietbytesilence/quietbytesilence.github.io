@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mathematica per ipsam mathematicam</title><body><p id="msg">Abrindo o curso…</p><script>var parts=[]</script><script src="./mathematica-1.js"></script><script src="./mathematica-2.js"></script><script>
+(async()=>{
+ try{
+ const stream=new Blob(parts.map(p=>Uint8Array.from(atob(p),c=>c.charCodeAt(0)))).stream().pipeThrough(new DecompressionStream('gzip'));
+ const bytes=await new Response(stream).arrayBuffer();
+ if(bytes.byteLength!==21702965) throw Error();
+ if(location.search==='?baixar'){
+ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([bytes],{type:'text/html'}));a.download="Mathematica_Dark_Academia.html";a.textContent='Baixar HTML original';document.body.replaceChildren(a);a.click();return;
+ }
+ document.open(); document.write(new TextDecoder().decode(bytes)); document.close();
+ }catch(e){document.getElementById('msg').textContent='Não foi possível abrir o curso. Recarregue a página em uma versão recente do Chrome ou Firefox.'}
+})();
+</script></body></html>
