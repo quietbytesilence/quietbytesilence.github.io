@@ -1,0 +1,209 @@
+{
+  "01": {
+    "origem": "../../imagens/original-01.png",
+    "arquivo": "retratos/01.png",
+    "sha": "166f47ec6a10e229a1761a036c167053431f414f",
+    "sha_origem": "4be660c0726f31d4cd0878ab11eed988a3e5e8e3",
+    "bytes": 381359,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 399
+  },
+  "02": {
+    "origem": "../../imagens/original-02.png",
+    "arquivo": "retratos/02.png",
+    "sha": "8c374d85576530f48e1549b7f4ab9ea9a68d94fb",
+    "sha_origem": "7a37fd14dcf5a93c40a6ab2e41f24e3465d3c964",
+    "bytes": 238615,
+    "erro_max_luminancia": 0.499,
+    "altura_neutra_a_partir_de_px": 519
+  },
+  "03": {
+    "origem": "../../imagens/original-03.png",
+    "arquivo": "retratos/03.png",
+    "sha": "7606e2e403896fd03b04e2cea35b92356e652b23",
+    "sha_origem": "c9a18060d25d37c8e305a346c9e8698179369f56",
+    "bytes": 270481,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 459
+  },
+  "04": {
+    "origem": "../../imagens/original-04.png",
+    "arquivo": "retratos/04.png",
+    "sha": "cf04408e037ae6270d8f076b70aabdf8a4cc1961",
+    "sha_origem": "525e9983df6d3372a9def111ff4b8f470c08f585",
+    "bytes": 296348,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 422
+  },
+  "05": {
+    "origem": "../../imagens/original-05.png",
+    "arquivo": "retratos/05.png",
+    "sha": "adad056ab1c08690d3fb14913bc2dce05ce2965f",
+    "sha_origem": "f3627f4f406c5086dee86388c7ed483c0c667dea",
+    "bytes": 343791,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 495
+  },
+  "06": {
+    "origem": "../../imagens/original-06.png",
+    "arquivo": "retratos/06.png",
+    "sha": "13488b3145d975673b9a0404ceb8ff3bc8f38fef",
+    "sha_origem": "31877598c696d41cc1ed8cfc12edb29ca0fa0d0c",
+    "bytes": 265327,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 450
+  },
+  "07": {
+    "origem": "../../imagens/original-07.png",
+    "arquivo": "retratos/07.png",
+    "sha": "1b8575fc238a69ca39c498991d7849a1f5c29d29",
+    "sha_origem": "1a826897fae113e1093b331f96d0c7b1dd4a2516",
+    "bytes": 275364,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 465
+  },
+  "08": {
+    "origem": "../../imagens/original-08.png",
+    "arquivo": "retratos/08.png",
+    "sha": "0f153628bcbdba16e05b043f6b9172082c99fce1",
+    "sha_origem": "29a13965b6ba6b783625633f2aa7277d13ac49b9",
+    "bytes": 195197,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 462
+  },
+  "09": {
+    "origem": "../../imagens/original-09.png",
+    "arquivo": "retratos/09.png",
+    "sha": "ebbf3e8f89201d7653e2a0fbbac0abb76b8c02a0",
+    "sha_origem": "dedef53f2871951e926521ab5cb0a9c01a94bbdb",
+    "bytes": 393699,
+    "erro_max_luminancia": 0.499,
+    "altura_neutra_a_partir_de_px": 602
+  },
+  "10": {
+    "origem": "../../imagens/original-10.png",
+    "arquivo": "retratos/10.png",
+    "sha": "b8feef476e0ceb141462682cc532e4d095d7ee6c",
+    "sha_origem": "0c2de5402e1d3ae61ef3f689d697c7ae7182555e",
+    "bytes": 253672,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 509
+  },
+  "11": {
+    "origem": "../../imagens/original-11.png",
+    "arquivo": "retratos/11.png",
+    "sha": "b26ec61a8aff08ade370544e0a574dc9cef0c064",
+    "sha_origem": "d74ceb465ca336db865cbdbe67d73409c7a56570",
+    "bytes": 398254,
+    "erro_max_luminancia": 0.499,
+    "altura_neutra_a_partir_de_px": 604
+  },
+  "12": {
+    "origem": "../../imagens/original-12.png",
+    "arquivo": "retratos/12.png",
+    "sha": "a0eda338c1870f0a67ce29c0248f9d98ff41a29b",
+    "sha_origem": "0312fd399036e1e21bae41bd38eef1506a2d63f8",
+    "bytes": 280533,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 543
+  },
+  "13": {
+    "origem": "../../imagens/original-13.png",
+    "arquivo": "retratos/13.png",
+    "sha": "e76df535cbea784d8e2999d5e2d6fa52b3691fe6",
+    "sha_origem": "582839aaf1693fd31d6042ccb63734545653e2b5",
+    "bytes": 214306,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 443
+  },
+  "14": {
+    "origem": "../../imagens/original-14.png",
+    "arquivo": "retratos/14.png",
+    "sha": "06c64076e1c74788bfb50bfcb161b2864d0b4359",
+    "sha_origem": "9282c7246f41b9b26340f3f82170613436f06517",
+    "bytes": 343519,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 540
+  },
+  "15": {
+    "origem": "../../imagens/original-15.png",
+    "arquivo": "retratos/15.png",
+    "sha": "b4bd213093d505d4f54bea3cfb228d37a8207c90",
+    "sha_origem": "b300ad5d776d1662c4e51269736d5ce3aea04cc9",
+    "bytes": 293727,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 475
+  },
+  "16": {
+    "origem": "../../imagens/original-16.png",
+    "arquivo": "retratos/16.png",
+    "sha": "06c64076e1c74788bfb50bfcb161b2864d0b4359",
+    "sha_origem": "9282c7246f41b9b26340f3f82170613436f06517",
+    "bytes": 343519,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 540
+  },
+  "17": {
+    "origem": "../../imagens/original-17.png",
+    "arquivo": "retratos/17.png",
+    "sha": "831e9ade64c97906149da190a8dfa3b2e7908e29",
+    "sha_origem": "ad561493ca4c00758e4c788da650c5bffaa44d25",
+    "bytes": 205397,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 441
+  },
+  "18": {
+    "origem": "../../imagens/original-18.png",
+    "arquivo": "retratos/18.png",
+    "sha": "f68a5de8e504cab9d3b549d88065709ea6a3a72a",
+    "sha_origem": "cf1d6783635f40871e8b5addbb7bada308fb3c14",
+    "bytes": 196532,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 370
+  },
+  "19": {
+    "origem": "../../imagens/original-19.png",
+    "arquivo": "retratos/19.png",
+    "sha": "309c6332f4737c3b6ae53b0d5b3c23b6f0b9d499",
+    "sha_origem": "894dac806f8af42bec0ecba41388fe7f4011b80d",
+    "bytes": 200360,
+    "erro_max_luminancia": 0.473,
+    "altura_neutra_a_partir_de_px": 421
+  },
+  "20": {
+    "origem": "../../imagens/original-20.png",
+    "arquivo": "retratos/20.png",
+    "sha": "5e1434c52c39c2500240da6cd255e95620454843",
+    "sha_origem": "daea90853c187803f77df453748b4d27b5055500",
+    "bytes": 298173,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 543
+  },
+  "21": {
+    "origem": "../../imagens/original-21.png",
+    "arquivo": "retratos/21.png",
+    "sha": "4a09f1f15a3453dce623a35b86b151ac5242d9f9",
+    "sha_origem": "c59c7579e64dc794e48dafbb5bc5ea42c45cc97e",
+    "bytes": 179339,
+    "erro_max_luminancia": 0.498,
+    "altura_neutra_a_partir_de_px": 474
+  },
+  "22": {
+    "origem": "../../imagens/original-22.png",
+    "arquivo": "retratos/22.png",
+    "sha": "5e1434c52c39c2500240da6cd255e95620454843",
+    "sha_origem": "f54eb1173c5b40c42521891881d540c86118875f",
+    "bytes": 298173,
+    "erro_max_luminancia": 0.497,
+    "altura_neutra_a_partir_de_px": 543
+  },
+  "23": {
+    "origem": "../../imagens/original-23.png",
+    "arquivo": "retratos/23.png",
+    "sha": "0aa3e2b4dc4c60efaf9c2141549914655297a64b",
+    "sha_origem": "04bed5d2907027860b76a98ad87e3e86ccc5662f",
+    "bytes": 425321,
+    "erro_max_luminancia": 0.5,
+    "altura_neutra_a_partir_de_px": 570
+  }
+}
