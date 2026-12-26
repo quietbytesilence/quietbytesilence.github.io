@@ -691,6 +691,3614 @@
       ]
     },
     {
+      "url": "https://quietbytesilence.github.io/Apostilas/Atlas-Matematica-Imersiva.html",
+      "path": "Apostilas/Atlas-Matematica-Imersiva.html",
+      "title": "Atlas • Matemática Imersiva",
+      "description": "720 aulas em 60 módulos com referências em vídeo.",
+      "lessons": [
+        {
+          "@type": "CreativeWork",
+          "position": 1,
+          "name": "Sistemas de numeração e valor posicional: por que representar números?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 2,
+          "name": "Operações fundamentais, prioridades e propriedades algébricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 3,
+          "name": "Inteiros relativos: sinais, ordem e deslocamentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 4,
+          "name": "Divisibilidade, múltiplos, divisores, MDC e MMC"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 5,
+          "name": "Números primos e fatoração aritmética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 6,
+          "name": "Frações como operadores, quocientes e medidas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 7,
+          "name": "Números decimais, arredondamentos e erros de medição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 8,
+          "name": "Números racionais e comparação exata de valores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 9,
+          "name": "Radiciação, potências inteiras e expoentes racionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 10,
+          "name": "Notação científica, ordem de grandeza e estimativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 11,
+          "name": "Números irracionais e a construção intuitiva dos reais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 12,
+          "name": "Problemas integrados de aritmética com justificativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 13,
+          "name": "Razão e taxa: distinguir comparações de grandezas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 14,
+          "name": "Proporções e demonstração da propriedade fundamental"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 15,
+          "name": "Regra de três simples direta e inversa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 16,
+          "name": "Regra de três composta e análise de dependência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 17,
+          "name": "Grandezas proporcionais e não proporcionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 18,
+          "name": "Escalas cartográficas, plantas e ampliação geométrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 19,
+          "name": "Unidades, conversões e análise dimensional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 20,
+          "name": "Densidade, concentração e misturas quantitativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 21,
+          "name": "Velocidade média, fluxo e produtividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 22,
+          "name": "Divisão proporcional e repartições ponderadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 23,
+          "name": "Problemas de torneiras, trabalho conjunto e vazões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 24,
+          "name": "Modelagem de grandezas em concursos e decisões reais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 25,
+          "name": "Porcentagem como razão, operador e variação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 26,
+          "name": "Aumentos e descontos simples com base variável"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 27,
+          "name": "Percentuais sucessivos e taxas equivalentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 28,
+          "name": "Margem, lucro, custo e preço de venda"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 29,
+          "name": "Tributos, tarifas e descontos condicionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 30,
+          "name": "Juros simples, montante e taxa temporal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 31,
+          "name": "Juros compostos e crescimento exponencial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 32,
+          "name": "Descontos comerciais e valor presente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 33,
+          "name": "Inflação, ganho real e poder de compra"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 34,
+          "name": "Parcelamentos, prestações e comparação de propostas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 35,
+          "name": "Fluxo de caixa elementar e decisões econômicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 36,
+          "name": "Auditoria de cenários financeiros e armadilhas de prova"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 37,
+          "name": "Variáveis, constantes, parâmetros e sentenças abertas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 38,
+          "name": "Expressões algébricas e valor numérico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 39,
+          "name": "Propriedades distributivas e simplificação justificada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 40,
+          "name": "Produtos notáveis a partir de áreas e identidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 41,
+          "name": "Fator comum e agrupamento estratégico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 42,
+          "name": "Diferença de quadrados e trinômio quadrado perfeito"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 43,
+          "name": "Fatoração de trinômios e soma ou diferença de cubos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 44,
+          "name": "Frações algébricas e restrições de domínio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 45,
+          "name": "Potências algébricas e leis dos expoentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 46,
+          "name": "Radicais algébricos e racionalização crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 47,
+          "name": "Identidades, equações e equivalência de expressões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 48,
+          "name": "Modelagem simbólica de situações em múltiplas etapas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 49,
+          "name": "Equações lineares e transformações equivalentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 50,
+          "name": "Problemas verbais traduzidos para equações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 51,
+          "name": "Equações fracionárias e soluções extranhas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 52,
+          "name": "Equações quadráticas e dedução da fórmula resolutiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 53,
+          "name": "Discriminante, raízes e relações de Viète"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 54,
+          "name": "Sistemas lineares 2×2: substituição e eliminação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 55,
+          "name": "Sistemas lineares com parâmetros e consistência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 56,
+          "name": "Inequações lineares e representação em intervalos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 57,
+          "name": "Inequações quadráticas e análise de sinais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 58,
+          "name": "Inequações racionais e domínio admissível"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 59,
+          "name": "Equações com módulo e análise por casos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 60,
+          "name": "Problemas integrados: equacionar, verificar, interpretar"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 61,
+          "name": "Relações e funções: o que torna uma regra bem definida?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 62,
+          "name": "Domínio, contradomínio, imagem e pré-imagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 63,
+          "name": "Representações por tabelas, fórmulas e gráficos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 64,
+          "name": "Leitura de gráficos e interpretação de variáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 65,
+          "name": "Taxa de variação média e inclinação de retas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 66,
+          "name": "Função afim: construção a partir de dois pontos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 67,
+          "name": "Zeros, sinais, crescimento e decrescimento da função afim"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 68,
+          "name": "Equações de retas e aplicações em tarifas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 69,
+          "name": "Funções definidas por partes e descontinuidades intuitivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 70,
+          "name": "Composição e inversão de funções elementares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 71,
+          "name": "Transformações de gráficos e mudanças de parâmetros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 72,
+          "name": "Missões com custos, receitas, demanda e pontos de equilíbrio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 73,
+          "name": "Função quadrática e a parábola como lugar geométrico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 74,
+          "name": "Dedução da forma canônica por completar quadrados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 75,
+          "name": "Vértice, eixo de simetria, extremos e imagem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 76,
+          "name": "Raízes, sinal e inequações de segundo grau"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 77,
+          "name": "Transformações e famílias de parábolas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 78,
+          "name": "Otimização quadrática em áreas, preços e produção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 79,
+          "name": "Funções polinomiais: grau, zeros e comportamento global"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 80,
+          "name": "Divisão de polinômios e teorema do resto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 81,
+          "name": "Fatoração e multiplicidade de raízes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 82,
+          "name": "Funções racionais: domínio, zeros e polos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 83,
+          "name": "Assíntotas e comportamento assintótico intuitivo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 84,
+          "name": "Modelagem conjunta com funções não lineares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 85,
+          "name": "Expoentes reais e construção da função exponencial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 86,
+          "name": "Crescimento exponencial versus crescimento linear"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 87,
+          "name": "Propriedades e gráficos das funções exponenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 88,
+          "name": "Equações exponenciais e mudança de base implícita"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 89,
+          "name": "Logaritmo como inversa de exponencial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 90,
+          "name": "Propriedades dos logaritmos e suas demonstrações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 91,
+          "name": "Mudança de base e comparação de escalas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 92,
+          "name": "Equações logarítmicas com análise de domínio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 93,
+          "name": "Inequações exponenciais e logarítmicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 94,
+          "name": "Escalas logarítmicas em ciência e indicadores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 95,
+          "name": "Decaimento, duplicação e meia-vida em modelos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 96,
+          "name": "Missões sobre inflação, epidemias e confiabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 97,
+          "name": "Pontos, retas, planos e linguagem axiomática básica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 98,
+          "name": "Ângulos e relações entre retas paralelas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 99,
+          "name": "Triângulos: existência e desigualdade triangular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 100,
+          "name": "Congruência de triângulos e provas geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 101,
+          "name": "Semelhança, homotetia e proporção de lados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 102,
+          "name": "Teorema de Tales e suas aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 103,
+          "name": "Teorema de Pitágoras: três caminhos demonstrativos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 104,
+          "name": "Relações métricas no triângulo retângulo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 105,
+          "name": "Pontos notáveis e cevianas de triângulos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 106,
+          "name": "Teoremas da bissetriz e da mediana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 107,
+          "name": "Áreas de triângulos e a fórmula de Heron"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 108,
+          "name": "Missões de triangulação, medição e reconstrução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 109,
+          "name": "Polígonos convexos e somas de ângulos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 110,
+          "name": "Quadriláteros e propriedades demonstráveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 111,
+          "name": "Paralelogramos, trapézios e áreas comparadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 112,
+          "name": "Polígonos regulares e relações métricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 113,
+          "name": "Circunferência, círculo, cordas e arcos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 114,
+          "name": "Ângulos centrais, inscritos e circunscritos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 115,
+          "name": "Tangentes, secantes e potência de um ponto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 116,
+          "name": "Comprimento de arco, setor e segmento circular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 117,
+          "name": "Área do círculo por aproximação geométrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 118,
+          "name": "Perímetros e áreas de figuras compostas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 119,
+          "name": "Lugares geométricos e construções com régua e compasso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 120,
+          "name": "Problemas integrados de geometria em concursos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 121,
+          "name": "Prismas: definição, planificações e seções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 122,
+          "name": "Paralelepípedos e diagonais no espaço"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 123,
+          "name": "Pirâmides: áreas e volume por decomposição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 124,
+          "name": "Cilindros retos e oblíquos: medidas essenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 125,
+          "name": "Cones, geratrizes, áreas e volumes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 126,
+          "name": "Esferas, calotas e relações métricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 127,
+          "name": "Poliedros convexos e relação de Euler"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 128,
+          "name": "Semelhança espacial e fatores de escala cúbicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 129,
+          "name": "Seções planas de sólidos e problemas inversos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 130,
+          "name": "Inscrição e circunscrição de sólidos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 131,
+          "name": "Capacidade, densidade, embalagens e desperdício"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 132,
+          "name": "Projetos volumétricos com restrições e unidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 133,
+          "name": "Seno, cosseno e tangente no triângulo retângulo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 134,
+          "name": "Relações trigonométricas fundamentais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 135,
+          "name": "Ângulos notáveis e valores exatos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 136,
+          "name": "Medida em radianos e comprimento orientado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 137,
+          "name": "Círculo trigonométrico e sinais por quadrantes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 138,
+          "name": "Simetrias e redução ao primeiro quadrante"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 139,
+          "name": "Identidade pitagórica e identidades decorrentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 140,
+          "name": "Gráficos de seno, cosseno e tangente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 141,
+          "name": "Amplitude, período e translação de funções periódicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 142,
+          "name": "Razões trigonométricas de ângulos quaisquer"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 143,
+          "name": "Equações trigonométricas elementares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 144,
+          "name": "Missões de orientação, medição e periodicidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 145,
+          "name": "Fórmulas de adição e subtração de arcos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 146,
+          "name": "Fórmulas de arco duplo e arco metade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 147,
+          "name": "Transformação de produtos em somas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 148,
+          "name": "Equações trigonométricas com identidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 149,
+          "name": "Inequações trigonométricas no ciclo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 150,
+          "name": "Funções trigonométricas inversas e restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 151,
+          "name": "Lei dos senos e círculo circunscrito"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 152,
+          "name": "Lei dos cossenos e geometria oblíqua"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 153,
+          "name": "Área de triângulos por seno de ângulo incluso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 154,
+          "name": "Resolução de triângulos em cenários reais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 155,
+          "name": "Oscilações periódicas e decomposição intuitiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 156,
+          "name": "Missões de navegação, topografia e observação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 157,
+          "name": "Sequências numéricas e formas de descrição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 158,
+          "name": "Progressões aritméticas e termo geral"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 159,
+          "name": "Soma de PA e demonstração por pareamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 160,
+          "name": "Progressões geométricas e termo geral"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 161,
+          "name": "Soma finita de PG e demonstração algébrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 162,
+          "name": "Soma infinita de PG e ideia de convergência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 163,
+          "name": "Intercalação e comparação entre progressões"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 164,
+          "name": "Recorrências lineares simples"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 165,
+          "name": "Sequências de Fibonacci e padrões combinatórios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 166,
+          "name": "Aplicações a juros, parcelas e amortização básica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 167,
+          "name": "Modelos populacionais discretos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 168,
+          "name": "Missões de planejamento com séries de valores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 169,
+          "name": "Princípios aditivo e multiplicativo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 170,
+          "name": "Contagem por casos e princípio do complemento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 171,
+          "name": "Fatorial, permutações simples e interpretação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 172,
+          "name": "Permutações com repetição e anagramas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 173,
+          "name": "Arranjos com e sem repetição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 174,
+          "name": "Combinações e escolha sem ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 175,
+          "name": "Coeficientes binomiais e identidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 176,
+          "name": "Binômio de Newton e Triângulo de Pascal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 177,
+          "name": "Inclusão-exclusão em conjuntos finitos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 178,
+          "name": "Princípio das gavetas e argumentos de existência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 179,
+          "name": "Contagem com restrições, posições e agrupamentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 180,
+          "name": "Missões de escalação, códigos e distribuição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 181,
+          "name": "Experimentos, resultados e espaços amostrais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 182,
+          "name": "Eventos, operações de conjuntos e probabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 183,
+          "name": "Equiprobabilidade e contagem de casos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 184,
+          "name": "Probabilidade condicional em problemas concretos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 185,
+          "name": "Independência e dependência de eventos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 186,
+          "name": "Regra do produto e árvores de probabilidades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 187,
+          "name": "Teorema da probabilidade total"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 188,
+          "name": "Teorema de Bayes e atualização de crenças"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 189,
+          "name": "Distribuição binomial e eventos repetidos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 190,
+          "name": "Valor esperado, variância e decisão sob risco"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 191,
+          "name": "Falácias probabilísticas e interpretação crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 192,
+          "name": "Missões de triagem, seguros e decisões incertas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 193,
+          "name": "População, amostra, variável e tipos de dados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 194,
+          "name": "Tabelas de frequência e distribuições agrupadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 195,
+          "name": "Gráficos estatísticos e manipulações visuais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 196,
+          "name": "Média aritmética, geométrica e ponderada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 197,
+          "name": "Mediana, moda e quantis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 198,
+          "name": "Amplitude, variância e desvio padrão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 199,
+          "name": "Coeficiente de variação e comparação de grupos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 200,
+          "name": "Boxplot, assimetria e valores extremos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 201,
+          "name": "Padronização de escores e interpretação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 202,
+          "name": "Correlação, causalidade e riscos de inferência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 203,
+          "name": "Leitura crítica de pesquisas e indicadores públicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 204,
+          "name": "Missões de auditoria de dados e decisões gerenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 205,
+          "name": "Proposições, conectivos e tabelas-verdade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 206,
+          "name": "Equivalências, negações e quantificadores básicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 207,
+          "name": "Argumentação, validade e diagramas lógicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 208,
+          "name": "Conjuntos, diagramas de Venn e operações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 209,
+          "name": "Ordenações, calendários e problemas de restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 210,
+          "name": "Sequências lógicas e padrões numéricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 211,
+          "name": "Idades, relógios, encontros e velocidades relativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 212,
+          "name": "Misturas, proporções e rendimento de equipes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 213,
+          "name": "Geometria, tabelas e gráficos em provas objetivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 214,
+          "name": "Estratégias de estimativa, eliminação e verificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 215,
+          "name": "Questões discursivas com justificativa matemática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 216,
+          "name": "Simulado integrado de problemas de concurso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 217,
+          "name": "Notação matricial e operações fundamentais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 218,
+          "name": "Produto de matrizes e composição de transformações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 219,
+          "name": "Matrizes especiais, transposição e inversas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 220,
+          "name": "Sistemas lineares na forma matricial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 221,
+          "name": "Escalonamento de Gauss passo a passo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 222,
+          "name": "Posto de matriz e condições de consistência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 223,
+          "name": "Determinantes 2×2 e 3×3 e suas propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 224,
+          "name": "Determinante geral por expansão e operações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 225,
+          "name": "Regra de Cramer e suas limitações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 226,
+          "name": "Sistemas homogêneos e espaço de soluções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 227,
+          "name": "Transformações geométricas representadas por matrizes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 228,
+          "name": "Missões de alocação, produção e equilíbrio linear"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 229,
+          "name": "Álgebra de polinômios e identidade polinomial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 230,
+          "name": "Divisão euclidiana de polinômios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 231,
+          "name": "Teoremas do resto e do fator"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 232,
+          "name": "Raízes múltiplas e decomposição algébrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 233,
+          "name": "Relações entre coeficientes e raízes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 234,
+          "name": "Introdução aos números complexos como pares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 235,
+          "name": "Operações complexas e conjugação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 236,
+          "name": "Módulo, argumento e forma trigonométrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 237,
+          "name": "Produto, quociente e potências por De Moivre"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 238,
+          "name": "Extração de raízes complexas e geometria"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 239,
+          "name": "Enunciado e aplicações do teorema fundamental da álgebra"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 240,
+          "name": "Equações polinomiais e missões de engenharia matemática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 241,
+          "name": "Pontos, coordenadas e distância euclidiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 242,
+          "name": "Ponto médio, divisão de segmentos e baricentro"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 243,
+          "name": "Vetores planos e operações geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 244,
+          "name": "Produto escalar, ângulo e projeções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 245,
+          "name": "Equações da reta: vetorial, paramétrica e cartesiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 246,
+          "name": "Posições relativas, paralelismo e perpendicularidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 247,
+          "name": "Distância de ponto a reta e entre retas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 248,
+          "name": "Equação da circunferência e condições geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 249,
+          "name": "Parábola como lugar geométrico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 250,
+          "name": "Elipse como lugar geométrico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 251,
+          "name": "Hipérbole, assíntotas e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 252,
+          "name": "Problemas de localização e otimização geométrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 253,
+          "name": "Vetores em R³ e interpretação geométrica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 254,
+          "name": "Retas no espaço e equações paramétricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 255,
+          "name": "Planos e suas equações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 256,
+          "name": "Produto escalar no espaço e projeções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 257,
+          "name": "Produto vetorial e áreas orientadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 258,
+          "name": "Produto misto e volumes orientados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 259,
+          "name": "Posições relativas de retas e planos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 260,
+          "name": "Distâncias de pontos, retas e planos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 261,
+          "name": "Esferas e planos tangentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 262,
+          "name": "Quádricas e cortes por planos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 263,
+          "name": "Mudanças de coordenadas e referenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 264,
+          "name": "Missões de trajetória e reconstrução espacial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 265,
+          "name": "Algoritmo da divisão e princípios da divisibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 266,
+          "name": "Algoritmo de Euclides e identidade de Bézout"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 267,
+          "name": "Congruências e aritmética modular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 268,
+          "name": "Inversos modulares e equações congruentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 269,
+          "name": "Teorema chinês dos restos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 270,
+          "name": "Teorema de Fermat e função totiente de Euler"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 271,
+          "name": "Teorema de Euler e aplicações aritméticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 272,
+          "name": "Equações diofantinas lineares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 273,
+          "name": "Crivos, primalidade e fatoração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 274,
+          "name": "Representações em bases e periodicidade modular"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 275,
+          "name": "Frações contínuas e aproximação racional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 276,
+          "name": "Missões de calendários, chaves e sincronização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 277,
+          "name": "O que é uma definição, uma proposição e um teorema?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 278,
+          "name": "Prova direta e manipulação de hipóteses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 279,
+          "name": "Contraposição e provas por contradição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 280,
+          "name": "Indução simples e indução forte"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 281,
+          "name": "Conjuntos, famílias e operações generalizadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 282,
+          "name": "Relações de equivalência e classes quocientes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 283,
+          "name": "Relações de ordem e princípios de minimalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 284,
+          "name": "Funções injetivas, sobrejetivas e bijetivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 285,
+          "name": "Cardinalidade finita, enumerabilidade e diagonalização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 286,
+          "name": "Construção dos reais e ideia de completude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 287,
+          "name": "Axiomas, consistência e limites do raciocínio informal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 288,
+          "name": "Oficina de redação de provas matemáticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 289,
+          "name": "Espaços vetoriais e verificação dos axiomas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 290,
+          "name": "Subespaços vetoriais e exemplos não triviais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 291,
+          "name": "Combinações lineares e conjuntos geradores"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 292,
+          "name": "Dependência e independência linear"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 293,
+          "name": "Bases, dimensão e coordenadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 294,
+          "name": "Somas diretas e interseções de subespaços"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 295,
+          "name": "Transformações lineares e matriz associada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 296,
+          "name": "Núcleo, imagem e teorema do posto-nulidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 297,
+          "name": "Mudança de bases e matrizes de transição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 298,
+          "name": "Isomorfismos de espaços vetoriais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 299,
+          "name": "Subespaços invariantes e decomposições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 300,
+          "name": "Missões de modelagem e prova estrutural"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 301,
+          "name": "Determinantes como volume e orientação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 302,
+          "name": "Autovalores, autovetores e polinômio característico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 303,
+          "name": "Diagonalização: critérios e construção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 304,
+          "name": "Teorema espectral para matrizes simétricas reais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 305,
+          "name": "Espaços com produto interno e ortogonalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 306,
+          "name": "Ortonormalização pelo método de Gram–Schmidt"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 307,
+          "name": "Projeções ortogonais e mínimos quadrados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 308,
+          "name": "Decomposição QR e interpretações geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 309,
+          "name": "Formas bilineares e formas quadráticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 310,
+          "name": "Critérios de definitude e classificação de cônicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 311,
+          "name": "Decomposição em valores singulares: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 312,
+          "name": "Problemas de classificação, ajuste e redução dimensional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 313,
+          "name": "Conjuntos reais, intervalos e desigualdades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 314,
+          "name": "Valor absoluto como distância e desigualdades úteis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 315,
+          "name": "Supremo, ínfimo e propriedade do contínuo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 316,
+          "name": "Vizinhanças, pontos de acumulação e limites intuitivos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 317,
+          "name": "Funções monótonas, pares e periódicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 318,
+          "name": "Composição, inversas e restrição de domínio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 319,
+          "name": "Transformações e comparação de funções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 320,
+          "name": "Crescimento polinomial, exponencial e logarítmico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 321,
+          "name": "Assíntotas e limites inferidos por gráficos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 322,
+          "name": "Limites de sequências por tabelas e estimativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 323,
+          "name": "Desigualdades clássicas e argumentos de comparação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 324,
+          "name": "Missões sobre aproximação e erro quantitativo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 325,
+          "name": "Definição epsilon-delta do limite de função"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 326,
+          "name": "Unicidade de limite e propriedades algébricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 327,
+          "name": "Teorema do confronto e limites notáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 328,
+          "name": "Limites laterais e limites infinitos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 329,
+          "name": "Limites no infinito e comportamento assintótico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 330,
+          "name": "Continuidade em um ponto e em intervalos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 331,
+          "name": "Teorema do valor intermediário"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 332,
+          "name": "Teorema de Weierstrass para funções contínuas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 333,
+          "name": "Continuidade uniforme: primeiras ideias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 334,
+          "name": "Descontinuidades e classificação criteriosa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 335,
+          "name": "Provas epsilon-delta completas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 336,
+          "name": "Missões de controle de precisão e estimativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 337,
+          "name": "Definição de derivada como limite de quociente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 338,
+          "name": "Derivabilidade implica continuidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 339,
+          "name": "Regras da soma, produto e quociente: provas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 340,
+          "name": "Regra da cadeia e sua demonstração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 341,
+          "name": "Derivadas de funções polinomiais e racionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 342,
+          "name": "Derivadas de exponenciais e logaritmos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 343,
+          "name": "Derivadas de seno, cosseno e demais trigonométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 344,
+          "name": "Derivação implícita e relações geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 345,
+          "name": "Derivadas de funções inversas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 346,
+          "name": "Derivadas de ordem superior e concavidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 347,
+          "name": "Teoremas de Rolle e do valor médio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 348,
+          "name": "Missões de taxas instantâneas e sensibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 349,
+          "name": "Crescimento e decrescimento pelo sinal da derivada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 350,
+          "name": "Pontos críticos e extremos locais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 351,
+          "name": "Concavidade e pontos de inflexão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 352,
+          "name": "Esboço rigoroso de gráficos via derivadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 353,
+          "name": "Otimização com restrições geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 354,
+          "name": "Problemas de custo marginal e receita marginal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 355,
+          "name": "Taxas relacionadas em sistemas dinâmicos simples"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 356,
+          "name": "Aproximação linear e diferenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 357,
+          "name": "Método de Newton e convergência intuitiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 358,
+          "name": "Regra de L’Hôpital e hipóteses necessárias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 359,
+          "name": "Polinômios de Taylor e erro de aproximação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 360,
+          "name": "Missões integradas de otimização e tomada de decisão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 361,
+          "name": "Problema da área e somas de Riemann"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 362,
+          "name": "Integral definida e condições de integrabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 363,
+          "name": "Propriedades da integral e desigualdades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 364,
+          "name": "Teorema fundamental do cálculo: parte I"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 365,
+          "name": "Teorema fundamental do cálculo: parte II"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 366,
+          "name": "Primitivas e integrais indefinidas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 367,
+          "name": "Substituição de variáveis e justificativa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 368,
+          "name": "Integração por partes e demonstração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 369,
+          "name": "Integrais de funções trigonométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 370,
+          "name": "Frações parciais e integrais racionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 371,
+          "name": "Estratégias de integração e escolha de métodos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 372,
+          "name": "Missões de acumulação de fluxo e variação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 373,
+          "name": "Áreas entre curvas e interseções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 374,
+          "name": "Volumes por discos e anéis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 375,
+          "name": "Volumes por cascas cilíndricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 376,
+          "name": "Comprimento de arco de curvas planas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 377,
+          "name": "Área de superfícies de revolução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 378,
+          "name": "Trabalho, pressão e centros de massa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 379,
+          "name": "Valor médio integral e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 380,
+          "name": "Integrais impróprias em intervalos infinitos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 381,
+          "name": "Integrais com singularidades e convergência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 382,
+          "name": "Critérios de comparação para integrais impróprias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 383,
+          "name": "Integração numérica: trapézios e Simpson"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 384,
+          "name": "Missões de reservatórios, trajetórias e energia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 385,
+          "name": "Limites de sequências e teoremas básicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 386,
+          "name": "Sequências monótonas e limitadas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 387,
+          "name": "Critério de Cauchy e completude intuitiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 388,
+          "name": "Séries numéricas e somas parciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 389,
+          "name": "Testes de comparação e comparação pelo limite"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 390,
+          "name": "Critérios da razão e da raiz"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 391,
+          "name": "Séries alternadas e estimativas de erro"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 392,
+          "name": "Convergência absoluta e condicional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 393,
+          "name": "Séries de potências e raio de convergência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 394,
+          "name": "Séries de Taylor e Maclaurin"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 395,
+          "name": "Aplicações a aproximações e solução de equações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 396,
+          "name": "Missões de precisão e truncamento de séries"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 397,
+          "name": "Funções de várias variáveis e geometria de domínio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 398,
+          "name": "Limites e continuidade em R² e R³"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 399,
+          "name": "Derivadas parciais e interpretações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 400,
+          "name": "Derivadas direcionais e gradiente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 401,
+          "name": "Diferenciabilidade e aproximação linear"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 402,
+          "name": "Plano tangente e matriz jacobiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 403,
+          "name": "Regra da cadeia multivariável"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 404,
+          "name": "Derivadas de ordem superior e matriz hessiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 405,
+          "name": "Derivação implícita e função implícita introdutória"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 406,
+          "name": "Extremos locais e teste da Hessiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 407,
+          "name": "Multiplicadores de Lagrange e restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 408,
+          "name": "Missões de otimização com múltiplas variáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 409,
+          "name": "Integrais duplas em regiões retangulares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 410,
+          "name": "Teorema de Fubini: interpretação e uso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 411,
+          "name": "Regiões gerais e mudança da ordem de integração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 412,
+          "name": "Coordenadas polares e jacobiano"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 413,
+          "name": "Integrais triplas e regiões espaciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 414,
+          "name": "Coordenadas cilíndricas e esféricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 415,
+          "name": "Transformações e teorema de mudança de variáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 416,
+          "name": "Centroides e momentos de inércia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 417,
+          "name": "Integrais sobre regiões com simetria"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 418,
+          "name": "Integrais com parâmetros e dependências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 419,
+          "name": "Aplicações probabilísticas de integrais múltiplas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 420,
+          "name": "Missões de distribuição espacial e volume"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 421,
+          "name": "Campos escalares e vetoriais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 422,
+          "name": "Curvas parametrizadas e vetores tangentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 423,
+          "name": "Integrais de linha de funções escalares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 424,
+          "name": "Integrais de linha de campos vetoriais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 425,
+          "name": "Campos conservativos e funções potenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 426,
+          "name": "Rotacional, divergência e interpretações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 427,
+          "name": "Teorema de Green no plano"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 428,
+          "name": "Superfícies parametrizadas e normais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 429,
+          "name": "Fluxo e integrais de superfície"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 430,
+          "name": "Teorema de Stokes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 431,
+          "name": "Teorema da divergência de Gauss"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 432,
+          "name": "Missões de circulação, conservação e transporte"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 433,
+          "name": "O que define uma EDO e o que é uma solução?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 434,
+          "name": "Equações de variáveis separáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 435,
+          "name": "Equações lineares de primeira ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 436,
+          "name": "Fator integrante e demonstração do método"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 437,
+          "name": "Equações exatas e fatores integrantes especiais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 438,
+          "name": "Equações homogêneas de primeira ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 439,
+          "name": "Equações de Bernoulli e transformações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 440,
+          "name": "Modelagem de crescimento e decaimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 441,
+          "name": "Problemas de mistura e compartimentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 442,
+          "name": "Campos de direção e existência local intuitiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 443,
+          "name": "Problemas de valor inicial e unicidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 444,
+          "name": "Missões de dinâmica financeira, física e biológica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 445,
+          "name": "EDOs lineares de segunda ordem homogêneas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 446,
+          "name": "Equações características e raízes múltiplas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 447,
+          "name": "Soluções complexas e oscilações amortecidas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 448,
+          "name": "Método dos coeficientes a determinar"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 449,
+          "name": "Variação de parâmetros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 450,
+          "name": "Transformada de Laplace e propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 451,
+          "name": "EDOs com impulsos e funções por partes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 452,
+          "name": "Sistemas lineares de EDOs e matrizes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 453,
+          "name": "Autovalores, estabilidade e plano de fases"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 454,
+          "name": "Teorema de existência e unicidade: ideias de Picard"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 455,
+          "name": "Métodos numéricos de Euler e Runge–Kutta"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 456,
+          "name": "Missões de estabilidade, previsão e controle"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 457,
+          "name": "Axiomas dos números reais e corpo ordenado"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 458,
+          "name": "Completude, supremos e ínfimos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 459,
+          "name": "Propriedade arquimediana e densidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 460,
+          "name": "Topologia elementar da reta real"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 461,
+          "name": "Convergência de sequências e unicidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 462,
+          "name": "Limites e álgebra de sequências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 463,
+          "name": "Subsequências e teorema de Bolzano–Weierstrass"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 464,
+          "name": "Sequências de Cauchy e completude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 465,
+          "name": "Limite superior e limite inferior"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 466,
+          "name": "Sequências monótonas e convergência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 467,
+          "name": "Compactação e provas fundamentais na reta"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 468,
+          "name": "Oficina de demonstrações e contraexemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 469,
+          "name": "Limites de funções por epsilon-delta"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 470,
+          "name": "Continuidade e caracterizações sequenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 471,
+          "name": "Teoremas de continuidade em compactos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 472,
+          "name": "Continuidade uniforme e teorema de Heine–Cantor"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 473,
+          "name": "Continuidade de funções monótonas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 474,
+          "name": "Derivada, diferenciação e exemplos patológicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 475,
+          "name": "Teoremas de Rolle e valor médio: provas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 476,
+          "name": "Regras de derivação sob hipóteses rigorosas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 477,
+          "name": "Regra de L'Hôpital em perspectiva crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 478,
+          "name": "Teorema de Taylor com resto"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 479,
+          "name": "Funções de variação limitada: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 480,
+          "name": "Contraexemplos e sutilezas da diferenciabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 481,
+          "name": "Partições, somas superiores e inferiores de Darboux"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 482,
+          "name": "Integrabilidade de Riemann e critérios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 483,
+          "name": "Teorema fundamental do cálculo: prova rigorosa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 484,
+          "name": "Integrais impróprias e contraexemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 485,
+          "name": "Convergência pontual de sequências de funções"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 486,
+          "name": "Convergência uniforme e critério de Cauchy"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 487,
+          "name": "Preservação de continuidade sob convergência uniforme"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 488,
+          "name": "Troca de limite e integração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 489,
+          "name": "Troca de limite e derivação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 490,
+          "name": "Séries de funções e teste M de Weierstrass"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 491,
+          "name": "Teoremas de aproximação e ideias de Stone–Weierstrass"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 492,
+          "name": "Missões de construção de provas e exemplos extremos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 493,
+          "name": "Métricas, bolas abertas e exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 494,
+          "name": "Conjuntos abertos e fechados em espaços métricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 495,
+          "name": "Sequências convergentes e completude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 496,
+          "name": "Continuidade entre espaços métricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 497,
+          "name": "Compacidade sequencial e por coberturas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 498,
+          "name": "Conexidade e caminhos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 499,
+          "name": "Contrações e teorema do ponto fixo de Banach"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 500,
+          "name": "Espaços normados e exemplos em dimensão finita"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 501,
+          "name": "Equivalência de normas em espaços finitos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 502,
+          "name": "Teoremas da função inversa e implícita: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 503,
+          "name": "Derivação multivariável sob visão rigorosa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 504,
+          "name": "Missões de existência, estabilidade e convergência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 505,
+          "name": "Operações binárias e axiomas de grupos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 506,
+          "name": "Subgrupos e critérios de reconhecimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 507,
+          "name": "Grupos cíclicos e ordem de elementos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 508,
+          "name": "Classes laterais e teorema de Lagrange"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 509,
+          "name": "Homomorfismos e isomorfismos de grupos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 510,
+          "name": "Núcleos, imagens e grupos quocientes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 511,
+          "name": "Grupos de permutações e decomposição em ciclos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 512,
+          "name": "Ações de grupos em conjuntos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 513,
+          "name": "Órbitas, estabilizadores e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 514,
+          "name": "Teoremas de Sylow: enunciados e consequências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 515,
+          "name": "Produtos diretos e grupos abelianos finitos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 516,
+          "name": "Missões de simetrias, códigos e classificações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 517,
+          "name": "Anéis e subanéis: axiomas e exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 518,
+          "name": "Ideais e anéis quocientes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 519,
+          "name": "Homomorfismos e teoremas de isomorfismo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 520,
+          "name": "Domínios de integridade e corpos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 521,
+          "name": "Anéis euclidianos e domínios principais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 522,
+          "name": "Fatoração única e irreducibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 523,
+          "name": "Anéis de polinômios e algoritmo de divisão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 524,
+          "name": "Máximo divisor comum polinomial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 525,
+          "name": "Corpos finitos e suas propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 526,
+          "name": "Extensões de corpos e grau de extensão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 527,
+          "name": "Construções algébricas e elementos algébricos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 528,
+          "name": "Missões de estruturas finitas e codificação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 529,
+          "name": "Extensões algébricas e transcendentes"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 530,
+          "name": "Polinômios mínimos e conjugados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 531,
+          "name": "Corpos de decomposição e normalidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 532,
+          "name": "Extensões separáveis e exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 533,
+          "name": "Automorfismos de corpos e grupos de Galois"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 534,
+          "name": "Correspondência de Galois: princípio central"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 535,
+          "name": "Exemplos de extensões quadráticas e cúbicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 536,
+          "name": "Corpos finitos vistos por Galois"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 537,
+          "name": "Raízes da unidade e extensões ciclotômicas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 538,
+          "name": "Construções por régua e compasso"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 539,
+          "name": "Solubilidade por radicais e grupos resolúveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 540,
+          "name": "Missões de classificação algébrica e impossibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 541,
+          "name": "Topologia elementar do plano complexo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 542,
+          "name": "Funções complexas e geometria de transformações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 543,
+          "name": "Limites, continuidade e derivada complexa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 544,
+          "name": "Equações de Cauchy–Riemann"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 545,
+          "name": "Funções holomorfas e analiticidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 546,
+          "name": "Integrais complexas ao longo de curvas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 547,
+          "name": "Teorema integral de Cauchy"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 548,
+          "name": "Fórmula integral de Cauchy e consequências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 549,
+          "name": "Séries de Taylor e Laurent complexas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 550,
+          "name": "Singularidades e teorema dos resíduos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 551,
+          "name": "Princípio do argumento e teorema de Rouché"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 552,
+          "name": "Missões de avaliação de integrais e transformações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 553,
+          "name": "Curvas regulares e parametrização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 554,
+          "name": "Comprimento de arco e velocidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 555,
+          "name": "Curvatura de curvas planas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 556,
+          "name": "Torção e referencial de Frenet–Serret"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 557,
+          "name": "Superfícies regulares e parametrizações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 558,
+          "name": "Plano tangente e aplicação de Gauss"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 559,
+          "name": "Primeira forma fundamental"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 560,
+          "name": "Segunda forma fundamental e curvaturas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 561,
+          "name": "Geodésicas e problemas variacionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 562,
+          "name": "Curvatura gaussiana e geometria intrínseca"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 563,
+          "name": "Teorema egregium e ideia de Gauss–Bonnet"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 564,
+          "name": "Missões de trajetórias, superfícies e distâncias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 565,
+          "name": "Espaços topológicos e axiomas dos abertos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 566,
+          "name": "Bases e sub-bases de uma topologia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 567,
+          "name": "Continuidade topológica e homeomorfismos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 568,
+          "name": "Topologia produto e topologia quociente"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 569,
+          "name": "Compacidade por coberturas abertas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 570,
+          "name": "Conexidade e conexidade por caminhos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 571,
+          "name": "Axiomas de separação e espaços de Hausdorff"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 572,
+          "name": "Axiomas de enumerabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 573,
+          "name": "Topologias métricas e exemplos não metrizáveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 574,
+          "name": "Teorema de Tychonoff: enunciado e casos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 575,
+          "name": "Homotopia e grupo fundamental: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 576,
+          "name": "Missões de invariantes e impossibilidades geométricas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 577,
+          "name": "Sigma-álgebras e espaços mensuráveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 578,
+          "name": "Medidas, aditividade enumerável e exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 579,
+          "name": "Medida exterior e construção de Lebesgue"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 580,
+          "name": "Conjuntos mensuráveis e medida nula"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 581,
+          "name": "Funções mensuráveis e propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 582,
+          "name": "Integral de funções simples e não negativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 583,
+          "name": "Integração de funções de sinal variável"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 584,
+          "name": "Teorema da convergência monótona"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 585,
+          "name": "Lema de Fatou e convergência dominada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 586,
+          "name": "Espaços Lp e desigualdades de Hölder e Minkowski"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 587,
+          "name": "Medidas produto e teoremas de Fubini–Tonelli"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 588,
+          "name": "Missões de convergência e integração rigorosa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 589,
+          "name": "Espaços normados e exemplos infinitodimensionais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 590,
+          "name": "Espaços de Banach e completude"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 591,
+          "name": "Espaços de Hilbert e produto interno"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 592,
+          "name": "Projeção ortogonal em espaços de Hilbert"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 593,
+          "name": "Operadores lineares limitados e norma de operador"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 594,
+          "name": "Funcionais lineares e espaço dual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 595,
+          "name": "Teorema de Hahn–Banach: enunciado e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 596,
+          "name": "Teorema da aplicação aberta: ideia e consequências"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 597,
+          "name": "Princípio da limitação uniforme"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 598,
+          "name": "Operadores compactos e espectro introdutório"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 599,
+          "name": "Teorema espectral em contextos selecionados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 600,
+          "name": "Missões de aproximação e existência funcional"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 601,
+          "name": "Axiomas de Kolmogorov e espaços probabilísticos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 602,
+          "name": "Variáveis aleatórias como funções mensuráveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 603,
+          "name": "Distribuições discretas e funções de massa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 604,
+          "name": "Distribuições contínuas e funções densidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 605,
+          "name": "Esperança como integral e propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 606,
+          "name": "Variância, covariância e desigualdades probabilísticas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 607,
+          "name": "Independência de variáveis e eventos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 608,
+          "name": "Funções geradoras e transformadas características"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 609,
+          "name": "Convergência quase certa e em probabilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 610,
+          "name": "Lei dos grandes números e hipóteses"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 611,
+          "name": "Teorema central do limite e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 612,
+          "name": "Missões de risco, confiabilidade e simulação conceitual"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 613,
+          "name": "Amostragem aleatória e distribuição amostral"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 614,
+          "name": "Estimação pontual, viés e erro quadrático médio"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 615,
+          "name": "Método dos momentos e máxima verossimilhança"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 616,
+          "name": "Estimadores consistentes e eficiência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 617,
+          "name": "Intervalos de confiança para parâmetros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 618,
+          "name": "Testes de hipóteses e erros do tipo I e II"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 619,
+          "name": "Valor-p, poder estatístico e leitura crítica"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 620,
+          "name": "Testes para médias, proporções e variâncias"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 621,
+          "name": "Regressão linear simples e mínimos quadrados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 622,
+          "name": "Regressão múltipla e diagnóstico de resíduos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 623,
+          "name": "Introdução à inferência bayesiana"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 624,
+          "name": "Missões de experimentos, auditoria e previsão"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 625,
+          "name": "Aritmética de ponto flutuante e propagação de erros"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 626,
+          "name": "Condicionamento de problemas e estabilidade de métodos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 627,
+          "name": "Método da bisseção e estimativas de erro"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 628,
+          "name": "Métodos de Newton e secante em contexto numérico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 629,
+          "name": "Interpolação polinomial e fenômeno de Runge"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 630,
+          "name": "Aproximação por mínimos quadrados"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 631,
+          "name": "Quadratura numérica e erro de integração"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 632,
+          "name": "Sistemas lineares: eliminação e pivoteamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 633,
+          "name": "Métodos iterativos de Jacobi e Gauss–Seidel"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 634,
+          "name": "Autovalores numéricos e método da potência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 635,
+          "name": "Soluções numéricas de EDOs e controle de passo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 636,
+          "name": "Missões de precisão, custo e robustez matemática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 637,
+          "name": "Modelos de otimização, variáveis e restrições"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 638,
+          "name": "Programação linear e geometria convexa"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 639,
+          "name": "Método simplex: princípios e exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 640,
+          "name": "Dualidade em programação linear"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 641,
+          "name": "Condições de otimalidade e sensibilidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 642,
+          "name": "Convexidade de funções e conjuntos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 643,
+          "name": "Condições de Karush–Kuhn–Tucker"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 644,
+          "name": "Métodos do gradiente e busca de passo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 645,
+          "name": "Otimização inteira e decisões discretas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 646,
+          "name": "Problemas de transporte e atribuição"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 647,
+          "name": "Fluxos em redes e caminhos mínimos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 648,
+          "name": "Missões de logística, orçamento e alocação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 649,
+          "name": "O que é uma EDP e como classificá-la?"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 650,
+          "name": "Equações de primeira ordem e características"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 651,
+          "name": "Equação do calor e interpretação difusiva"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 652,
+          "name": "Equação da onda e propagação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 653,
+          "name": "Equação de Laplace e potencial harmônico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 654,
+          "name": "Separação de variáveis e problemas de contorno"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 655,
+          "name": "Séries de Fourier na solução de EDPs"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 656,
+          "name": "Princípio do máximo e unicidade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 657,
+          "name": "Condições de fronteira e problemas bem postos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 658,
+          "name": "Soluções fracas e formulação variacional introdutória"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 659,
+          "name": "Diferenças finitas para problemas diferenciais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 660,
+          "name": "Missões de temperatura, vibrações e transporte"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 661,
+          "name": "Funções periódicas e sistemas ortogonais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 662,
+          "name": "Coeficientes de Fourier e projeção"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 663,
+          "name": "Convergência de séries de Fourier"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 664,
+          "name": "Identidade de Parseval e energia"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 665,
+          "name": "Transformada de Fourier e suas propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 666,
+          "name": "Convolução e teorema de convolução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 667,
+          "name": "Transformada inversa e hipóteses de validade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 668,
+          "name": "Transformada de Laplace em comparação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 669,
+          "name": "Filtragem e localização em frequência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 670,
+          "name": "Introdução às distribuições e impulso de Dirac"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 671,
+          "name": "Fenômenos de Gibbs e limites de aproximação"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 672,
+          "name": "Missões de sinais, vibrações e reconstrução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 673,
+          "name": "Grafos, multigrafos e representações formais"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 674,
+          "name": "Grau, caminhos e conectividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 675,
+          "name": "Árvores, florestas e árvores geradoras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 676,
+          "name": "Ciclos eulerianos e hamiltonianos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 677,
+          "name": "Grafos bipartidos e emparelhamentos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 678,
+          "name": "Coloração de vértices e aplicações"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 679,
+          "name": "Planaridade e fórmula de Euler"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 680,
+          "name": "Caminhos mínimos e algoritmos corretos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 681,
+          "name": "Fluxo máximo e corte mínimo"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 682,
+          "name": "Relações de recorrência e funções geradoras"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 683,
+          "name": "Método probabilístico e argumentos de existência"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 684,
+          "name": "Missões de redes, horários e conectividade"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 685,
+          "name": "Funções aritméticas multiplicativas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 686,
+          "name": "Inversão de Möbius e convolução de Dirichlet"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 687,
+          "name": "Resíduos quadráticos e símbolo de Legendre"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 688,
+          "name": "Lei da reciprocidade quadrática: introdução"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 689,
+          "name": "Ordens multiplicativas e raízes primitivas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 690,
+          "name": "Corpos finitos aplicados à aritmética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 691,
+          "name": "Algoritmos de primalidade: princípios"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 692,
+          "name": "Logaritmo discreto e complexidade aritmética"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 693,
+          "name": "Fundamentos matemáticos do RSA"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 694,
+          "name": "Curvas elípticas: estrutura algébrica inicial"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 695,
+          "name": "Criptografia como construção e prova de propriedades"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 696,
+          "name": "Missões fictícias de integridade e codificação segura"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 697,
+          "name": "Sintaxe e semântica na lógica de primeira ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 698,
+          "name": "Sistemas de prova e dedução formal"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 699,
+          "name": "Correção e completude da lógica de primeira ordem"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 700,
+          "name": "Compacidade e aplicações em estruturas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 701,
+          "name": "Introdução à teoria dos modelos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 702,
+          "name": "Computabilidade: funções e máquinas abstratas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 703,
+          "name": "Problemas decidíveis e indecidíveis"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 704,
+          "name": "Diagonalização e problema da parada"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 705,
+          "name": "Aritmetização da sintaxe e ideia de Gödel"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 706,
+          "name": "Teoremas de incompletude: enunciados e alcance"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 707,
+          "name": "Axiomas de conjuntos e paradoxos clássicos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 708,
+          "name": "Missões de formalização, prova e limites do conhecimento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 709,
+          "name": "Sistemas dinâmicos discretos e pontos fixos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 710,
+          "name": "Estabilidade local e linearização"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 711,
+          "name": "Bifurcações e mudança qualitativa de comportamento"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 712,
+          "name": "Mapas logísticos, ciclos e caos determinístico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 713,
+          "name": "Atratores e comportamento assintótico"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 714,
+          "name": "Modelos matemáticos interdisciplinares"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 715,
+          "name": "Como formular uma conjectura verificável"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 716,
+          "name": "Como buscar, construir e refutar exemplos"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 717,
+          "name": "Como ler um artigo matemático com rigor"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 718,
+          "name": "Como escrever uma monografia matemática"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 719,
+          "name": "Projeto integrador: formular um modelo e teoremas"
+        },
+        {
+          "@type": "CreativeWork",
+          "position": 720,
+          "name": "Defesa matemática: limites, generalizações e pesquisa futura"
+        }
+      ]
+    },
+    {
       "url": "https://quietbytesilence.github.io/Apostilas/Atlas-Biocomputacao-Imersiva.html",
       "path": "Apostilas/Atlas-Biocomputacao-Imersiva.html",
       "title": "Biocomputação Imersiva: 64 aulas | Atlas",
