@@ -1,11 +1,15 @@
 <!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Atlas de Bolso — Matemática em 7 minutos</title>
+<link rel="icon" type="image/png" sizes="48x48" href="atlas-de-bolso/atlas-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="atlas-de-bolso/atlas-192.png">
+<link rel="apple-touch-icon" sizes="192x192" href="atlas-de-bolso/atlas-192.png">
+<meta name="theme-color" content="#102322">
 <style>
 *{box-sizing:border-box}body{--bg:#f9f7ef;--ink:#172e2b;--accent:#006c5d;--line:#cddbd2;--panel:#e4efe7;--paper:white;background:var(--bg);color:var(--ink);margin:0;font:16px system-ui;overflow-wrap:anywhere}body.dark{--bg:#101d20;--ink:#e2eee7;--accent:#86dfc5;--line:#354747;--panel:#203638;--paper:#162729;color-scheme:dark}
 button,select,input,summary{font:600 15px system-ui;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:11px 13px;border-radius:13px;min-height:46px;cursor:pointer}button:active,button:hover,summary:hover{background:var(--panel)}button:disabled{opacity:.4}a,.sub{color:var(--accent)}.bar{display:flex;align-items:center;gap:6px;max-width:760px;margin:auto;padding:8px 12px}.bar b{margin-right:auto;font:bold 18px Georgia;letter-spacing:-1px}.bar button{padding:9px 11px}#top,#bottom{position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}#bottom{position:fixed;bottom:0;top:auto;width:100%;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}#meter{background:var(--accent);height:3px;width:0}.go{flex:1;background:var(--accent);color:var(--bg);border:none}.go:hover{background:var(--ink)}
 main{margin:auto;max-width:730px;padding:25px 18px 130px}.sub{font:bold 12px/1.6 system-ui;letter-spacing:1.3px;text-transform:uppercase}#hero{font:600 clamp(27px,5vw,39px)/1.13 Georgia;margin:14px 0}#intro,#end{padding:18px;background:var(--panel);border-radius:16px;line-height:1.6;margin:20px 0}#body,#practice{font:var(--size,19px)/1.65 Georgia,serif}h1,h2,h3,h4{line-height:1.24;text-wrap:pretty}#body h1{display:none}h2{font-size:1.29em;margin-top:1.6em;color:var(--accent)}h3{font-size:1.1em}figure,blockquote{margin:18px 0}blockquote{border-left:3px solid var(--accent);padding-left:15px}svg{background:white;color:black;max-width:100%;height:auto}figure,table,pre,mjx-container[display=true]{display:block;overflow:auto;max-width:100%}td,th{padding:7px;border:1px solid var(--line)}ul,ol{padding-left:24px}details{margin:14px 0}summary{line-height:1.5}#videos a{display:block;margin:16px 0;text-decoration:none;font-weight:650}small{font:14px/1.5 system-ui;display:block}dialog{background:var(--bg);color:var(--ink);border:none;width:min(100%,620px);height:94dvh;max-width:100%;border-radius:20px;padding:16px}dialog::backdrop{background:#06192099}#filter{position:sticky;top:-16px;background:var(--bg);padding:8px 0}#list button,select,input{width:100%;text-align:left;margin:4px 0}#list button small{color:var(--accent)}#list button.active{background:var(--panel);border-color:var(--accent)}#steps{display:flex;gap:5px;margin-top:16px}#steps button{flex:1;padding:5px}#steps .active{border:2px solid var(--accent);background:var(--panel)}:target,*{scroll-margin-top:85px}#tip{font-size:13px;color:var(--accent)}#practice article{border-top:1px solid var(--line)}#body nav{display:none}
 mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}#body p,#practice p{max-width:100%}#body>h2:first-child{margin-top:0}#steps{flex-wrap:wrap}#steps button{min-width:40px}</style>
 <div id=top><div class=bar><b>Atlas <span style="color:var(--accent)">de Bolso</span></b><button id=menu>☰ Aulas</button><button id=font>Aa</button><button id=theme aria-label="Alternar tema">◐</button></div><div id=meter></div></div>
-<main><div id=meta class=sub></div><h1 id=hero></h1><div id=info></div><div id=steps></div><div id=intro></div><div id=body></div><div id=end></div><details id=videos><summary></summary><div id=links></div></details><details id=tasks><summary>Exercícios e soluções · prática livre</summary><div id=practice></div></details><div id=tip></div></main>
+<main><div id=meta class=sub></div><h1 id=hero></h1><div id=info></div><button id="light" aria-pressed="false" style="margin-top:12px">☀ Manter tela acesa</button><small id="lightMsg" role="status"></small><div id=steps></div><div id=intro></div><div id=body></div><div id=end></div><details id=videos><summary></summary><div id=links></div></details><details id=tasks><summary>Exercícios e soluções · prática livre</summary><div id=practice></div></details><div id=tip></div></main>
 <div id=bottom><div class=bar><button id=back aria-label="Parte anterior">←</button><button id=mark>Concluir</button><button id=next class=go>Próxima →</button></div></div>
 <dialog id=drawer><div id=filter><div class=bar><b>Matriz</b><button id=closeBtn>Fechar</button></div><small id=progress></small><input type=search id=query placeholder="Buscar título, assunto ou aula 001"><select id=mod><option value="">Todos os módulos</option></select><button id=pending>Todas as partes</button> <button id=current>Parte atual</button></div><div id=list></div></dialog>
 <script>window.MathJax={startup:{typeset:false},options:{enableMenu:false}}</script>
@@ -60,5 +64,32 @@ $('current').onclick=here;$('menu').onclick=openList;$('closeBtn').onclick=()=>$
 $('query').oninput=()=>{if($('query').value)$('mod').value='';list();$('drawer').scrollTop=0};$('mod').onchange=list
 $('pending').onclick=()=>{only=!only;$('pending').textContent=only?'Só pendentes':'Todas as partes';list()}
 document.addEventListener('click',e=>{let b=e.target.closest('[data-i]');if(b)go(+b.dataset.i);let a=e.target.closest('main a');if(!a)return;let href=a.getAttribute('href')||'';if(/^https?:/.test(href)){a.target='_blank';return}e.preventDefault();if(href.startsWith('#')&&$(href.slice(1))){let node=$(href.slice(1));for(let x=node;x;x=x.parentElement)if(x.tagName==='DETAILS')x.open=true;node.scrollIntoView()}else openList()})
-prefs();go(state.pos)
+let lock=null,requesting=false
+const light=$('light')
+function statusLight(msg=''){
+ const active=!!lock&&!lock.released
+ light.textContent=active?'☀ Tela acesa · Desativar':'☀ Manter tela acesa'
+ light.setAttribute('aria-pressed',String(active))
+ $('lightMsg').textContent=msg
+}
+async function syncLight(){
+ if(!state.wake||document.hidden){
+  const old=lock;lock=null;statusLight()
+  if(old)await old.release().catch(()=>{})
+  return
+ }
+ if(requesting||lock&&!lock.released)return
+ requesting=true
+ try{
+  const token=await navigator.wakeLock.request('screen')
+  if(!state.wake||document.hidden){await token.release();return}
+  lock=token
+  token.addEventListener('release',()=>{if(lock===token){lock=null;statusLight(document.hidden?'':'O sistema liberou a tela. Toque para reativar.')}})
+  statusLight()
+ }catch{statusLight('O navegador não conseguiu manter a tela acesa. Toque para tentar novamente.')}
+ finally{requesting=false}
+}
+light.onclick=()=>{if(requesting)return;state.wake=!(lock&&!lock.released);save();syncLight()}
+document.addEventListener('visibilitychange',syncLight)
+prefs();go(state.pos);syncLight()
 </script></html>
