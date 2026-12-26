@@ -1,0 +1,64 @@
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Atlas de Bolso — Matemática em 7 minutos</title>
+<style>
+*{box-sizing:border-box}body{--bg:#f9f7ef;--ink:#172e2b;--accent:#006c5d;--line:#cddbd2;--panel:#e4efe7;--paper:white;background:var(--bg);color:var(--ink);margin:0;font:16px system-ui;overflow-wrap:anywhere}body.dark{--bg:#101d20;--ink:#e2eee7;--accent:#86dfc5;--line:#354747;--panel:#203638;--paper:#162729;color-scheme:dark}
+button,select,input,summary{font:600 15px system-ui;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:11px 13px;border-radius:13px;min-height:46px;cursor:pointer}button:active,button:hover,summary:hover{background:var(--panel)}button:disabled{opacity:.4}a,.sub{color:var(--accent)}.bar{display:flex;align-items:center;gap:6px;max-width:760px;margin:auto;padding:8px 12px}.bar b{margin-right:auto;font:bold 18px Georgia;letter-spacing:-1px}.bar button{padding:9px 11px}#top,#bottom{position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:1px solid var(--line)}#bottom{position:fixed;bottom:0;top:auto;width:100%;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}#meter{background:var(--accent);height:3px;width:0}.go{flex:1;background:var(--accent);color:var(--bg);border:none}.go:hover{background:var(--ink)}
+main{margin:auto;max-width:730px;padding:25px 18px 130px}.sub{font:bold 12px/1.6 system-ui;letter-spacing:1.3px;text-transform:uppercase}#hero{font:600 clamp(27px,5vw,39px)/1.13 Georgia;margin:14px 0}#intro,#end{padding:18px;background:var(--panel);border-radius:16px;line-height:1.6;margin:20px 0}#body,#practice{font:var(--size,19px)/1.65 Georgia,serif}h1,h2,h3,h4{line-height:1.24;text-wrap:pretty}#body h1{display:none}h2{font-size:1.29em;margin-top:1.6em;color:var(--accent)}h3{font-size:1.1em}figure,blockquote{margin:18px 0}blockquote{border-left:3px solid var(--accent);padding-left:15px}svg{background:white;color:black;max-width:100%;height:auto}figure,table,pre,mjx-container[display=true]{display:block;overflow:auto;max-width:100%}td,th{padding:7px;border:1px solid var(--line)}ul,ol{padding-left:24px}details{margin:14px 0}summary{line-height:1.5}#videos a{display:block;margin:16px 0;text-decoration:none;font-weight:650}small{font:14px/1.5 system-ui;display:block}dialog{background:var(--bg);color:var(--ink);border:none;width:min(100%,620px);height:94dvh;max-width:100%;border-radius:20px;padding:16px}dialog::backdrop{background:#06192099}#filter{position:sticky;top:-16px;background:var(--bg);padding:8px 0}#list button,select,input{width:100%;text-align:left;margin:4px 0}#list button small{color:var(--accent)}#list button.active{background:var(--panel);border-color:var(--accent)}#steps{display:flex;gap:5px;margin-top:16px}#steps button{flex:1;padding:5px}#steps .active{border:2px solid var(--accent);background:var(--panel)}:target,*{scroll-margin-top:85px}#tip{font-size:13px;color:var(--accent)}#practice article{border-top:1px solid var(--line)}#body nav{display:none}
+mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}#body p,#practice p{max-width:100%}#body>h2:first-child{margin-top:0}#steps{flex-wrap:wrap}#steps button{min-width:40px}</style>
+<div id=top><div class=bar><b>Atlas <span style="color:var(--accent)">de Bolso</span></b><button id=menu>☰ Aulas</button><button id=font>Aa</button><button id=theme aria-label="Alternar tema">◐</button></div><div id=meter></div></div>
+<main><div id=meta class=sub></div><h1 id=hero></h1><div id=info></div><div id=steps></div><div id=intro></div><div id=body></div><div id=end></div><details id=videos><summary></summary><div id=links></div></details><details id=tasks><summary>Exercícios e soluções · prática livre</summary><div id=practice></div></details><div id=tip></div></main>
+<div id=bottom><div class=bar><button id=back aria-label="Parte anterior">←</button><button id=mark>Concluir</button><button id=next class=go>Próxima →</button></div></div>
+<dialog id=drawer><div id=filter><div class=bar><b>Matriz</b><button id=closeBtn>Fechar</button></div><small id=progress></small><input type=search id=query placeholder="Buscar título, assunto ou aula 001"><select id=mod><option value="">Todos os módulos</option></select><button id=pending>Todas as partes</button> <button id=current>Parte atual</button></div><div id=list></div></dialog>
+<script>window.MathJax={startup:{typeset:false},options:{enableMenu:false}}</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js" onload="window.mathReady=true;if(window.paintMath)paintMath()"></script>
+<script id=source type=application/json></script><script src="atlas-de-bolso/dados-00.js"></script><script src="atlas-de-bolso/dados-01.js"></script><script src="atlas-de-bolso/dados-02.js"></script><script src="atlas-de-bolso/dados-03.js"></script><script src="atlas-de-bolso/dados-04.js"></script><script src="atlas-de-bolso/dados-05.js"></script><script src="atlas-de-bolso/dados-06.js"></script><script src="atlas-de-bolso/dados-07.js"></script><script src="atlas-de-bolso/dados-08.js"></script>
+<script>
+const $=id=>document.getElementById(id),[A,B,M,F]=JSON.parse($('source').textContent),S=A.flatMap(([title,m,parts,vids,ex],a)=>parts.map(([name,time,i],p)=>({title,m,name,time,i,p,a,parts,vids,ex}))),pad=n=>String(n).padStart(3,'0'),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+$('source').remove()
+let state={done:{},pos:0,size:0,dark:matchMedia('(prefers-color-scheme: dark)').matches},only=false,rev=0,ready=false
+try{Object.assign(state,JSON.parse(localStorage.atlasSete||'{}'))}catch{}
+function save(){try{localStorage.atlasSete=JSON.stringify(state)}catch{$('tip').textContent='O navegador bloqueou a memória local.'}}
+function prefs(){document.body.classList.toggle('dark',state.dark);document.body.style.setProperty('--size',[19,21,23,17][state.size]+'px')}
+$('theme').onclick=()=>{state.dark=!state.dark;prefs();save()}
+$('font').onclick=()=>{state.size=(state.size+1)%4;prefs();save()}
+async function unpack(s){let b=Uint8Array.from(atob(s),c=>c.charCodeAt(0));return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).text()}
+let queue=Promise.resolve()
+window.paintMath=()=>{if(window.mathReady)queue=queue.then(async()=>{await MathJax.startup.promise;await MathJax.typesetPromise([document.querySelector('main')])}).catch(()=>{})}
+function buttons(){let i=state.pos;$('back').disabled=!i;$('mark').textContent=state.done[i]?'✓ Concluída':'Concluir';$('next').textContent=i===S.length-1?'Ver matriz':S[i+1].a===S[i].a?'Próxima →':'Outra aula →';$('steps').innerHTML=S[i].parts.map((p,j)=>'<button data-i="'+p[2]+'" class="'+(i===p[2]?'active':'')+'">'+(state.done[p[2]]?'✓ ':'')+(j+1)+'</button>').join('')}
+function scrollMeter(){let d=document.documentElement.scrollHeight-innerHeight;$('meter').style.width=Math.min(100,scrollY/Math.max(1,d)*100)+'%'}
+addEventListener('scroll',scrollMeter)
+async function show(i){
+ let turn=++rev,s=S[i],last=s.p===s.parts.length-1,f=S[i+1];ready=false
+ let body=await unpack(B[i]),ex=last?await unpack(s.ex):''
+ if(turn!==rev)return
+ if(window.mathReady&&MathJax.typesetClear)MathJax.typesetClear([document.querySelector('main')])
+ state.pos=i;save();buttons();$('drawer').close();$('videos').open=$('tasks').open=false;$('tasks').hidden=!last
+ $('meta').textContent='Módulo '+s.m+'  /  Aula '+pad(s.a+1)+'  /  Parte '+(s.p+1)+' de '+s.parts.length
+ $('hero').textContent=s.name
+ $('info').textContent='◷ Cerca de '+Math.round(s.time)+' min de leitura'+(s.p&&s.name!==s.title?'  ·  '+s.title:'')
+ let [first,final]=F[i]
+ $('intro').textContent=(s.p?'Na parte anterior, o último tópico foi “'+F[i-1][1]+'”. ':'')+(first.endsWith('?')?'Antes de ler, tenta responder. '+first:'Ao ler “'+first+'”, procura uma ideia que consigas explicar com um exemplo.')
+ $('body').innerHTML=body;$('practice').innerHTML=ex
+ $('end').innerHTML='<b>'+(last?'Leitura da aula concluída':'Pausa para lembrar')+'</b><br>Volta a “'+esc(final)+'”. '+(['Como tu explicarias o que acabaste de ler em uma frase?','Consegues dar um exemplo sem consultar o texto?','Qual passo precisarias justificar se alguém te perguntasse por quê?'][s.p%3])+(last?' As atividades estão disponíveis abaixo para quando tiveres tempo.':'')+(f?'<br><br><b>'+(last?'Na próxima aula':'Na próxima parte')+'</b><br>'+esc(f.name===s.name?F[i+1][0]:f.name):'<br>Chegaste ao fim do Atlas. Revê na matriz as partes que ficaram pendentes.')
+ $('videos').querySelector('summary').textContent='Videoaulas de apoio ('+s.vids.length+')'
+ $('links').innerHTML=s.vids.map(([title,url,note,ch])=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">▷ '+esc(title)+'<small>'+esc(ch)+' · '+esc(note||'')+'</small></a>').join('')
+ $('tip').textContent='Leitura estimada a 145 palavras por minuto, com tempo extra para notação e figuras. Vídeos e exercícios à parte. A última sessão aberta e as conclusões ficam neste navegador. Fórmulas formatadas e vídeos precisam de internet.'
+ window.scrollTo(0,0);scrollMeter();window.paintMath();ready=true
+}
+function go(i){show(i).catch(e=>{$('body').textContent='Não foi possível abrir a parte. Tenta usar o Chrome atualizado. '+e.message})}
+$('mark').onclick=()=>{state.done[state.pos]=!state.done[state.pos];buttons();save()}
+$('back').onclick=()=>go(state.pos-1);$('next').onclick=()=>state.pos+1<S.length?go(state.pos+1):openList()
+M.forEach((m,i)=>$('mod').add(new Option((i+1)+' · '+m,i+1)))
+function list(){
+ let q=norm($('query').value.trim()),m=$('mod').value
+ let found=S.filter(s=>(!m||s.m==m)&&(!only||!state.done[s.i])&&norm('aula '+pad(s.a+1)+' '+s.title+' '+s.name+' '+M[s.m-1]).includes(q))
+ $('progress').textContent=Object.values(state.done).filter(Boolean).length+' de '+S.length+' concluídas · '+found.length+' na lista'
+ $('list').innerHTML=found.map(s=>'<button data-i="'+s.i+'" class="'+(s.i===state.pos?'active':'')+'"><small>'+(state.done[s.i]?'✓ ':'')+'Aula '+pad(s.a+1)+' · '+(s.p+1)+'/'+s.parts.length+' · '+Math.round(s.time)+' min</small>'+esc(s.name)+'</button>').join('')||'Nenhuma parte encontrada.'
+}
+function here(){only=false;$('pending').textContent='Todas as partes';$('query').value='';$('mod').value=S[state.pos].m;list();$('list').querySelector('.active').scrollIntoView({block:'center'})}
+function openList(){$('drawer').showModal();here()}
+$('current').onclick=here;$('menu').onclick=openList;$('closeBtn').onclick=()=>$('drawer').close()
+$('query').oninput=()=>{if($('query').value)$('mod').value='';list();$('drawer').scrollTop=0};$('mod').onchange=list
+$('pending').onclick=()=>{only=!only;$('pending').textContent=only?'Só pendentes':'Todas as partes';list()}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-i]');if(b)go(+b.dataset.i);let a=e.target.closest('main a');if(!a)return;let href=a.getAttribute('href')||'';if(/^https?:/.test(href)){a.target='_blank';return}e.preventDefault();if(href.startsWith('#')&&$(href.slice(1))){let node=$(href.slice(1));for(let x=node;x;x=x.parentElement)if(x.tagName==='DETAILS')x.open=true;node.scrollIntoView()}else openList()})
+prefs();go(state.pos)
+</script></html>
