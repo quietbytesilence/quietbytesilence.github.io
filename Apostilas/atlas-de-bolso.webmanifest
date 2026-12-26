@@ -1,0 +1,22 @@
+{
+  "name": "Atlas de Bolso — Matemática em 7 minutos",
+  "short_name": "Atlas de Bolso",
+  "start_url": "./Atlas-de-Bolso.html",
+  "display": "browser",
+  "theme_color": "#102322",
+  "background_color": "#061e22",
+  "icons": [
+    {
+      "src": "atlas-de-bolso/atlas-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "atlas-de-bolso/adaptive.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
