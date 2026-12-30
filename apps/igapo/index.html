@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071e24">
+<title>Igapó · Foco livre para Android</title>
+<meta name="description" content="Cultive um bosque com suas horas de estudo. Igapó é um cronômetro offline para Android com revisões, questões e exportação.">
+<style>
+@font-face{font-family:Manrope;src:url(assets/manrope.ttf);font-weight:200 800;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;color:#f3fcf5;background:radial-gradient(ellipse at 80% 30%,#0c3b40,#071e24 78%);font:500 16px/1.65 Manrope,sans-serif}
+main{max-width:1080px;display:grid;align-items:center;grid-template-columns:1.06fr 1fr;gap:7%;min-height:100vh;margin:auto;padding:5vw 32px}
+.brand{display:flex;align-items:center;font-size:24px;font-weight:800;gap:10px}
+h1{font-size:clamp(40px,5vw,64px);line-height:1.08;letter-spacing:-.05em;margin:42px 0 22px}
+p,small{color:#bcd1ce}
+a{color:#bdf397;text-underline-offset:4px}
+.download{display:inline-block;font-weight:800;background:#bdf397;color:#143025;padding:15px 23px;border-radius:18px;text-decoration:none;margin:15px 0 8px}
+small{display:block;font-size:13px}
+aside{background:#0a282f;border-radius:28px;padding-bottom:20px;overflow:hidden;box-shadow:0 14px 70px #031b1d99;border:1px solid #23434b;text-align:center}
+canvas{display:block;width:100%;height:auto;background:#063643 url(assets/lago.png) center/cover}
+.options{display:flex;justify-content:center;gap:9px;margin-top:12px}
+button{border:1px solid #35555a;background:#0f383f;border-radius:18px;font:700 14px Manrope,sans-serif;padding:10px 16px;color:#fff;cursor:pointer}
+[aria-pressed=true]{background:#bdf397;color:#143025}
+strong{color:#bdf397}
+@media(max-width:740px){main{display:flex;flex-direction:column;gap:26px;padding:28px 22px;max-width:500px}h1{margin-top:22px}.download{display:block;text-align:center}aside{width:100%}}
+</style></head>
+<body><main><section>
+<div class="brand"><svg width="30" height="30" viewBox="0 0 24 24" stroke="#bdf397" stroke-width="2" stroke-linejoin="round" fill="none"><path d="M12 22v-7C12 7 16 4 22 3c0 8-4 11-10 11M12 18C5 18 2 14 2 8c7 0 10 4 10 10"/></svg>Igapó</div>
+<h1>Cada estudo vira uma árvore.</h1>
+<p>Comece quando quiser. Ao terminar, plante uma árvore que cresce com o tempo estudado. Abra um PDF, assista a uma aula ou apague a tela. O cronômetro continua contando até você pausar.</p>
+<p>Escolha uma espécie, acompanhe os acertos por sessão e programe revisões. Seu bosque fica no aparelho, com backup em JSON e exportação em CSV.</p>
+<a class="download" href="Igapo.apk" download>Baixar APK assinado ↓</a>
+<small>Android 8 ou superior · 2,1 MiB · versão 1.0.0</small>
+<p><a href="https://github.com/quietbytesilence/quietbytesilence.github.io/tree/main/apps/igapo">Código, assinatura e guia de uso</a></p>
+</section>
+<aside>
+<canvas id="land" width="1122" height="1402" aria-label="Prévia de um ipê-amarelo na ilha"></canvas>
+<div aria-live="polite">Ipê-amarelo · <strong id="meters"></strong></div>
+<small>Veja como o tempo muda a árvore</small>
+<div class="options"><button data-min="1">1 min</button><button data-min="20">20 min</button><button data-min="180">3 horas</button></div>
+</aside></main>
+<script src="assets/core.js"></script><script src="assets/art.js"></script>
+<script>
+function preview(n){
+ const t=n*60000;
+ ForestArt.paint(document.getElementById('land'),{id:'ipê'},t,0);
+ document.getElementById('meters').textContent=Study.meters(t);
+ for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',String(+b.dataset.min===n));
+}
+for(const b of document.querySelectorAll('button'))b.onclick=()=>preview(+b.dataset.min);
+preview(20)
+</script></body></html>

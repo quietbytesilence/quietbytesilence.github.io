@@ -1,0 +1,7 @@
+<resources>
+<color name="deep">#07343F</color>
+<style name="Igapo" parent="android:style/Theme.Material.NoActionBar">
+<item name="android:colorAccent">#ADF4BF</item><item name="android:windowBackground">@color/deep</item>
+<item name="android:statusBarColor">#033448</item><item name="android:navigationBarColor">#071D23</item>
+<item name="android:windowLightStatusBar">false</item><item name="android:windowLightNavigationBar">false</item>
+</style></resources>

@@ -1,0 +1,9 @@
+*.p12
+*.jks
+*.keystore
+*.pem
+*.idsig
+*.pass
+/private/
+/node_modules/
+/build/
