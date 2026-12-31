@@ -1,0 +1,25 @@
+{
+  "id": "./Atlas-Matematica-Imersiva.html",
+  "name": "Atlas de Matemática Imersiva",
+  "short_name": "Matemática Imersiva",
+  "lang": "pt-BR",
+  "start_url": "./Atlas-Matematica-Imersiva.html",
+  "scope": "./Atlas-Matematica-Imersiva.html",
+  "display": "standalone",
+  "background_color": "#192D56",
+  "theme_color": "#192D56",
+  "icons": [
+    {
+      "src": "./pwa/atlas-matematica-imersiva/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/atlas-matematica-imersiva/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

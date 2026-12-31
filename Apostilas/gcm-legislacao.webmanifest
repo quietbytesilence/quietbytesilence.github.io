@@ -1,0 +1,25 @@
+{
+  "id": "./GCM%20-%20Legisla%C3%A7%C3%B5es.html",
+  "name": "GCM Marituba — Legislação",
+  "short_name": "GCM Legislação",
+  "lang": "pt-BR",
+  "start_url": "./GCM%20-%20Legisla%C3%A7%C3%B5es.html",
+  "scope": "./GCM%20-%20Legisla%C3%A7%C3%B5es.html",
+  "display": "standalone",
+  "background_color": "#27384A",
+  "theme_color": "#27384A",
+  "icons": [
+    {
+      "src": "./pwa/gcm-legislacao/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/gcm-legislacao/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "./Mathematica_Dark_Academia.html",
+  "name": "Mathematica per ipsam mathematicam",
+  "short_name": "Mathematica",
+  "lang": "pt-BR",
+  "start_url": "./Mathematica_Dark_Academia.html",
+  "scope": "./Mathematica_Dark_Academia.html",
+  "display": "standalone",
+  "background_color": "#382B24",
+  "theme_color": "#382B24",
+  "icons": [
+    {
+      "src": "./pwa/mathematica/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/mathematica/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

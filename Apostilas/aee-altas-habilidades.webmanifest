@@ -1,0 +1,25 @@
+{
+  "id": "./AEE%20para%20Defici%C3%AAncia%20Intelectual,%20Altas%20Habilidades%20e%20Superdota%C3%A7%C3%A3o.html",
+  "name": "AEE para Deficiência Intelectual, Altas Habilidades e Superdotação",
+  "short_name": "AEE e Altas Habilidades",
+  "lang": "pt-BR",
+  "start_url": "./AEE%20para%20Defici%C3%AAncia%20Intelectual,%20Altas%20Habilidades%20e%20Superdota%C3%A7%C3%A3o.html",
+  "scope": "./AEE%20para%20Defici%C3%AAncia%20Intelectual,%20Altas%20Habilidades%20e%20Superdota%C3%A7%C3%A3o.html",
+  "display": "standalone",
+  "background_color": "#392B57",
+  "theme_color": "#392B57",
+  "icons": [
+    {
+      "src": "./pwa/aee-altas-habilidades/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/aee-altas-habilidades/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

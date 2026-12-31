@@ -1,0 +1,25 @@
+{
+  "id": "./Atlas-Biocomputacao-Imersiva.html",
+  "name": "Atlas de Biocomputação Imersiva",
+  "short_name": "Biocomputação",
+  "lang": "pt-BR",
+  "start_url": "./Atlas-Biocomputacao-Imersiva.html",
+  "scope": "./Atlas-Biocomputacao-Imersiva.html",
+  "display": "standalone",
+  "background_color": "#123E38",
+  "theme_color": "#123E38",
+  "icons": [
+    {
+      "src": "./pwa/atlas-biocomputacao/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/atlas-biocomputacao/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "./Atlas-EsFCEx.html",
+  "name": "Atlas EsFCEx — Informática",
+  "short_name": "Atlas EsFCEx",
+  "lang": "pt-BR",
+  "start_url": "./Atlas-EsFCEx.html",
+  "scope": "./Atlas-EsFCEx.html",
+  "display": "standalone",
+  "background_color": "#243B2D",
+  "theme_color": "#243B2D",
+  "icons": [
+    {
+      "src": "./pwa/atlas-esfcex/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/atlas-esfcex/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

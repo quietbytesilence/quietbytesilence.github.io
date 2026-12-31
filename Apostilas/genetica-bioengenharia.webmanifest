@@ -1,0 +1,25 @@
+{
+  "id": "./Gen%C3%A9tica%20e%20Bioengenharia.html",
+  "name": "Genética e Bioengenharia",
+  "short_name": "Genética",
+  "lang": "pt-BR",
+  "start_url": "./Gen%C3%A9tica%20e%20Bioengenharia.html",
+  "scope": "./Gen%C3%A9tica%20e%20Bioengenharia.html",
+  "display": "standalone",
+  "background_color": "#063F39",
+  "theme_color": "#063F39",
+  "icons": [
+    {
+      "src": "./pwa/genetica-bioengenharia/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/genetica-bioengenharia/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

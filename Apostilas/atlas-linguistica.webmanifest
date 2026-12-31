@@ -1,0 +1,25 @@
+{
+  "id": "./Atlas-Linguistica-Computacional.html",
+  "name": "Linguística Computacional",
+  "short_name": "Linguística",
+  "lang": "pt-BR",
+  "start_url": "./Atlas-Linguistica-Computacional.html",
+  "scope": "./Atlas-Linguistica-Computacional.html",
+  "display": "standalone",
+  "background_color": "#443157",
+  "theme_color": "#443157",
+  "icons": [
+    {
+      "src": "./pwa/atlas-linguistica/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/atlas-linguistica/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

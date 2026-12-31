@@ -1,0 +1,25 @@
+{
+  "id": "./Ingl%C3%AAs%20para%20Exames%20B2%20C2.html",
+  "name": "Inglês para Exames B2, C1 e C2",
+  "short_name": "Inglês B2–C2",
+  "lang": "pt-BR",
+  "start_url": "./Ingl%C3%AAs%20para%20Exames%20B2%20C2.html",
+  "scope": "./Ingl%C3%AAs%20para%20Exames%20B2%20C2.html",
+  "display": "standalone",
+  "background_color": "#733A55",
+  "theme_color": "#733A55",
+  "icons": [
+    {
+      "src": "./pwa/ingles-b2-c2/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./pwa/ingles-b2-c2/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
