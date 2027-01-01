@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark light"><title>Atlas • Biocomputação Imersiva</title>
+<meta name="theme-color" content="#123E38">
+<style>
+:root{--bg:#101519;--panel:#171e23;--panel2:#1e282f;--ink:#e8eeeb;--muted:#9eafac;--line:#2c393f;--accent:#9cd9c1;--accent2:#d3bd8b;--shadow:0 18px 60px #0003;--reader-size:18px;color-scheme:dark}html[data-theme=light]{--bg:#f5f4ef;--panel:#fffefa;--panel2:#eceee8;--ink:#24332f;--muted:#60736a;--line:#d6ddd4;--accent:#176b51;--accent2:#85622d;--shadow:0 18px 60px #2341;color-scheme:light}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:130px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input,textarea,select{font:inherit}button,a,input,textarea{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}button,.btn{border:1px solid var(--line);color:var(--ink);background:var(--panel);border-radius:9px;padding:9px 13px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px}button:hover,.btn:hover{border-color:var(--accent);background:var(--panel2)}button:disabled{opacity:.35;cursor:default}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}button.primary{background:var(--accent);color:var(--bg);border-color:transparent;font-weight:700}.muted{color:var(--muted)}.eyebrow{text-transform:uppercase;letter-spacing:.18em;font-size:11px;font-weight:700;color:var(--accent)}.brand{font:32px/1 Georgia,serif;letter-spacing:.08em}.brand small{font:10px system-ui;display:block;color:var(--muted);letter-spacing:.19em;margin-top:9px}.sidebar{position:fixed;inset:0 auto 0 0;width:310px;background:var(--panel);border-right:1px solid var(--line);z-index:40;display:flex;flex-direction:column}.side-head{padding:28px 23px 18px}.side-brand{display:flex;align-items:center;justify-content:space-between}.side-head p{margin:18px 0;font-size:13px;color:var(--muted)}.home{width:100%;justify-content:flex-start}.search{position:relative;margin:14px 0 10px}input[type=search]{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;color:var(--ink);background:var(--bg)}.search-options{display:flex;gap:9px;align-items:center;font-size:11px;color:var(--muted)}select{max-width:140px;background:var(--bg);color:var(--ink);border:1px solid var(--line);padding:5px;border-radius:5px}.nav-scroll{overflow:auto;flex:1;padding:0 12px 15px;scrollbar-width:thin;scrollbar-color:var(--line) transparent}.module{border-top:1px solid var(--line)}.module>summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:15px 10px;font-size:12px;font-weight:650;line-height:1.45}.module>summary::-webkit-details-marker{display:none}.module>summary:after{content:'+';margin-left:auto;color:var(--muted)}.module[open]>summary:after{content:'−'}.modnum{color:var(--accent2);font-size:11px;flex-shrink:0}.lesson-link{display:flex;align-items:flex-start;gap:9px;width:100%;text-align:left;font-size:12px;line-height:1.5;border:0;background:transparent;border-radius:6px;padding:9px 9px;margin:2px 0;color:var(--muted)}.lesson-link span:first-child{font-variant-numeric:tabular-nums;color:var(--accent2);font-size:11px;margin-top:2px}.lesson-link.active{background:var(--panel2);color:var(--ink);box-shadow:inset 2px 0 var(--accent)}.lesson-link.done span:first-child{color:var(--accent)}.side-foot{border-top:1px solid var(--line);padding:16px 23px;font-size:11px;color:var(--muted)}progress{width:100%;height:5px;accent-color:var(--accent);display:block;margin:8px 0;background:var(--line);border:0;border-radius:5px}progress::-webkit-progress-bar{background:var(--line)}progress::-webkit-progress-value{background:var(--accent)}.shell{margin-left:310px}.topbar{height:76px;position:sticky;top:0;z-index:25;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 38px;gap:15px}.top-label{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tools{display:flex;gap:7px;align-items:center}.tools button{font-size:12px;padding:8px 11px}.mobile-only{display:none}main{max-width:1600px;margin:auto}.dashboard{padding:48px 42px 70px}.hero{padding:38px 0 46px;border-bottom:1px solid var(--line);position:relative}.hero h1{font:clamp(38px,4.7vw,70px)/1.08 Georgia,serif;letter-spacing:-.035em;max-width:850px;margin:22px 0}.hero h1 em{font-weight:400;color:var(--accent)}.hero .intro{max-width:650px;color:var(--muted);font-size:16px;line-height:1.8}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:12px;margin:30px 0 44px;background:var(--panel);overflow:hidden}.stat{padding:22px;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat b{display:block;font:30px Georgia,serif;color:var(--accent2);margin-bottom:5px}.stat span{font-size:11px;color:var(--muted)}.section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:20px;margin:34px 0 20px}.section-heading h2{font:28px Georgia,serif;margin:0}.section-heading span{font-size:12px;color:var(--muted)}.module-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.card{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:23px;display:flex;flex-direction:column;min-height:210px;transition:transform .15s,border-color .15s}.card:hover{transform:translateY(-3px);border-color:var(--accent)}.card h3{font:21px/1.3 Georgia,serif;margin:15px 0 20px}.card .card-bottom{margin-top:auto;color:var(--muted);display:flex;align-items:center;justify-content:space-between;font-size:11px}.card button{padding:6px 10px;font-size:11px}.journey{margin-top:35px}.journey-title{display:flex;gap:12px;align-items:center;margin:32px 0 15px;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}.journey-title:after{content:'';height:1px;flex:1;background:var(--line)}.reader{padding:26px 35px 70px}.reader-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:25px;flex-wrap:wrap}.breadcrumb{font-size:11px;color:var(--muted)}.reader-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px}.paper{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}.paper-label{padding:15px 25px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;color:var(--muted);font-size:11px;letter-spacing:.07em}.paper-label b{color:var(--accent)}iframe{width:100%;border:0;display:block;min-height:500px;color-scheme:inherit}.toc{position:sticky;top:105px;align-self:start;max-height:calc(100vh - 125px);overflow:auto;font-size:11px;scrollbar-width:thin}.toc h2{font:12px system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin:8px 0 18px}.toc a{display:block;text-decoration:none;color:var(--muted);border-left:1px solid var(--line);padding:7px 10px;line-height:1.5}.toc a:hover{color:var(--accent);border-color:var(--accent)}.toc a.sub{padding-left:20px;font-size:10px}.end-actions{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:25px 0}.notes{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:25px;margin-top:25px}.notes h2{font:23px Georgia,serif;margin:0 0 5px}.notes p{font-size:12px;color:var(--muted)}textarea{resize:vertical;width:100%;min-height:140px;border:1px solid var(--line);border-radius:8px;padding:14px;background:var(--bg);color:var(--ink);line-height:1.7}.status{font-size:11px;color:var(--muted);min-height:20px;margin-top:8px}.search-status{font-size:11px;color:var(--muted);padding:5px 10px 12px}.overlay{display:none}.hidden{display:none!important}.reading .sidebar{display:none}.reading .shell{margin-left:0}.reading .reader-layout{grid-template-columns:minmax(0,920px);justify-content:center}.reading .toc{display:none}.reading .topbar{justify-content:space-between}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:12px 22px;border:1px solid var(--accent);border-radius:10px;background:var(--panel);color:var(--ink);box-shadow:var(--shadow);z-index:100;font-size:13px;max-width:90vw}dialog{max-width:550px;width:calc(100% - 40px);border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);padding:30px;box-shadow:var(--shadow)}dialog::backdrop{background:#0009}dialog h2{font:28px Georgia,serif}dialog p,dialog li{font-size:14px;color:var(--muted);line-height:1.8}dialog footer{display:flex;justify-content:flex-end;margin-top:25px}.font-control{display:flex;align-items:center;gap:6px}.font-control button{padding:4px 8px;font-size:12px}.footer-note{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.8}.back-top{position:fixed;bottom:25px;right:25px;z-index:20;box-shadow:var(--shadow)}@media(min-width:1700px){.reader{padding:35px 55px}.reader-layout{gap:45px}}@media(max-width:1200px){.sidebar{width:275px}.shell{margin-left:275px}.reader-layout{grid-template-columns:minmax(0,1fr)}.toc{position:static;max-height:200px;order:-1;border:1px solid var(--line);border-radius:10px;padding:15px}.toc nav{columns:2}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard{padding:30px}.topbar{padding:0 25px}.reader{padding:25px}}@media(max-width:800px){.sidebar{transform:translateX(-100%);width:300px;transition:transform .2s}.menu-open .sidebar{transform:none}.menu-open .overlay{display:block;position:fixed;inset:0;background:#0009;z-index:35}.shell{margin-left:0}.mobile-only{display:inline-flex}.topbar{height:65px;padding:0 15px}.top-label{max-width:36vw}.tools{gap:5px}.tools button{padding:7px 9px}.dashboard{padding:22px}.hero{padding:25px 0}.hero h1{font-size:44px}.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:18px;border-bottom:1px solid var(--line)}.stat:nth-child(2){border-right:0}.stat:nth-child(n+3){border-bottom:0}.module-grid{grid-template-columns:1fr}.card{min-height:170px}.reader{padding:18px 12px 60px}.reader-toolbar{padding:0 5px}.toc nav{columns:1}.reader-layout{gap:18px}.paper-label{padding:12px 16px}.notes{padding:20px}.top-hide{display:none}.reading .mobile-only{display:none}}@media print{.sidebar,.topbar,.toc,.reader-toolbar,.end-actions,.notes,.back-top,.paper-label{display:none!important}.shell{margin:0}.reader,.paper{padding:0;border:0}.reader-layout{display:block}.dashboard{display:none}body{background:white;color:black}}
+</style><style>:root{--bio-purple:#b8addb;--bio-blue:#a0c9df}html[data-theme=light]{--bio-purple:#765aa0;--bio-blue:#416f8c}.bio-nav{display:flex;gap:7px;margin-top:9px}.bio-nav button{font-size:11px;flex:1;padding:8px}.bio-banner{margin:30px 0;border:1px solid var(--line);border-radius:13px;background:var(--panel);padding:25px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}.bio-banner h2{font:29px/1.2 Georgia,serif;margin:12px 0}.bio-banner p{font-size:13px;color:var(--muted)}.bio-svg{width:100%;height:auto;display:block;color:var(--ink)}.bio-svg text{font-family:system-ui,sans-serif;fill:var(--ink)}.bio-svg .muted-text{fill:var(--muted)}.bio-svg .node{fill:var(--panel2);stroke:var(--line);stroke-width:1.7}.bio-svg .hot{fill:var(--panel2);stroke:var(--accent);stroke-width:2}.bio-svg .edge{stroke:var(--line);fill:none;stroke-width:2}.bio-svg .trace{stroke:var(--accent);fill:none;stroke-width:2.3}.bio-svg .purple{stroke:var(--bio-purple);fill:none;stroke-width:2}.bio-page{padding:38px 40px 65px}.bio-page h1{font:clamp(32px,4vw,48px)/1.2 Georgia,serif;max-width:850px;margin:18px 0}.bio-page .lead{font-size:14px;line-height:1.8;color:var(--muted);max-width:800px}.bio-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,1fr);gap:22px;margin-top:22px}.bio-panel{border:1px solid var(--line);border-radius:13px;padding:25px;background:var(--panel);min-width:0}.bio-panel h2{font:25px/1.3 Georgia,serif;margin:0 0 15px}.bio-panel h3{font:20px Georgia,serif}.bio-panel p{font-size:13px;line-height:1.8;color:var(--muted)}.bio-tabs{display:flex;gap:9px;flex-wrap:wrap;margin:25px 0}.bio-tabs button[aria-selected=true]{border-color:var(--accent);color:var(--accent);background:var(--panel2)}.bio-controls{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:20px 0}.bio-controls label{display:flex;align-items:center;gap:7px;font-size:12px;color:var(--muted)}.bio-controls input{accent-color:var(--accent);width:135px}.bio-canvas{background:var(--bg);padding:15px;border:1px solid var(--line);border-radius:9px;margin:18px 0}.bio-readout{font:12px/1.8 ui-monospace,monospace;padding:16px;background:var(--bg);color:var(--accent);border-left:2px solid var(--accent);white-space:pre-wrap}.bio-links{display:grid;gap:9px;margin:18px 0}.bio-links a{font-size:12px;color:var(--accent);text-decoration:none}.bio-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:30px}.bio-map article{border:1px solid var(--line);border-radius:12px;padding:25px;background:var(--panel)}.bio-map h2{font:25px Georgia,serif}.bio-map p{font-size:13px;color:var(--muted);line-height:1.7}.bio-map .tools{flex-wrap:wrap}.bio-counter{display:flex;justify-content:space-between;margin-bottom:15px;font-size:11px;color:var(--muted)}#bioEnvironment{max-width:900px;width:calc(100% - 30px);max-height:90vh;overflow:auto}#bioEnvironment h2{font:30px Georgia,serif}#bioEnvironment h3{font:22px Georgia,serif;margin-top:30px}#bioEnvironment pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:17px;font:12px/1.9 ui-monospace,monospace;overflow:auto}#bioEnvironment a{color:var(--accent)}#bioEnvironment code{font-size:12px}.bio-dialog-head{display:flex;justify-content:space-between;align-items:center;gap:20px}#bioFigure{width:calc(100% - 30px);max-width:1100px}#bioFigureStage{background:#f8faf5;color:#20362d;border-radius:10px;padding:20px;margin:15px 0;overflow:auto;max-height:70vh}#bioFigureStage>svg{display:block;width:100%;min-width:600px;height:auto}#bioFigureCaption{font-size:12px;color:var(--muted)}.bio-card-icon{height:58px;margin:10px 0}.bio-card-icon svg{height:58px;width:100%}.card .card-bottom{gap:10px}.reader-toolbar .breadcrumb{max-width:700px}.study-cue{font-size:12px;color:var(--muted);padding:17px;border:1px solid var(--line);border-radius:9px;margin-bottom:20px;line-height:1.8}@media(max-width:1150px){.bio-grid{grid-template-columns:1fr}.bio-banner{grid-template-columns:1fr 1fr}}@media(max-width:800px){.bio-page{padding:25px 17px}.bio-map,.bio-banner{grid-template-columns:1fr}.bio-panel{padding:18px}.bio-controls label{flex-wrap:wrap}.bio-tabs button{font-size:12px}.bio-banner svg{max-height:180px}.bio-dialog-head{align-items:flex-start}.bio-nav button{font-size:10px}}@media print{.bio-nav,.study-cue{display:none}}
+</style>
+<link rel="manifest" href="./atlas-biocomputacao.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./pwa/atlas-biocomputacao/icon-192.png">
+<link rel="apple-touch-icon" sizes="192x192" href="./pwa/atlas-biocomputacao/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<script>if ('serviceWorker' in navigator && location.protocol === 'https:') { window.addEventListener('load', function () { navigator.serviceWorker.register("./atlas-biocomputacao-sw.js", {scope:"./Atlas-Biocomputacao-Imersiva.html"}).catch(function(error){console.warn('PWA: service worker',error);}); }); }</script>
+</head><body>
+<div class="overlay" id="overlay"></div>
+<aside class="sidebar" aria-label="Navegação do curso"><div class="side-head"><div class="side-brand"><div class="brand">ATLAS<small>BIOCOMPUTAÇÃO IMERSIVA</small></div><button class="mobile-only" id="closeMenu" aria-label="Fechar menu">×</button></div><p>Biocomputação e Neuroengenharia<br>Neurônios, sinais e sistemas bio-híbridos</p><button class="home" id="home">⌂ &nbsp; Visão geral do curso</button><div class="search"><input id="search" type="search" placeholder="Buscar aula, termo ou número…" aria-label="Buscar no curso"></div><div class="search-options"><select id="filter" aria-label="Filtrar aulas"><option value="all">Todas as aulas</option><option value="saved">Favoritos</option><option value="done">Concluídas</option><option value="pending">Pendentes</option></select><label><input id="fulltext" type="checkbox"> No conteúdo</label></div></div><nav class="nav-scroll" id="courseNav" aria-label="Módulos e aulas"></nav><div class="side-foot"><div id="progressLabel">0 de 64 aulas concluídas</div><progress id="progress" max="64" value="0"></progress><span id="storageStatus">Progresso salvo neste navegador</span></div></aside>
+<div class="shell"><header class="topbar"><div class="tools"><button class="mobile-only" id="openMenu" aria-label="Abrir menu">☰</button><span class="top-label" id="topLabel">Biblioteca de estudos / Edição Linux Mint</span></div><div class="tools"><button id="focus" class="top-hide" title="Modo de leitura">Foco</button><button id="theme" aria-label="Alternar tema">☀ Claro</button><button id="help" title="Ajuda e backup" aria-label="Ajuda e backup">?</button></div></header><main id="main"></main></div>
+<button class="back-top hidden" id="backTop" aria-label="Voltar ao topo">↑</button><div class="toast hidden" role="status" id="toast"></div>
+<dialog id="helpDialog"><span class="eyebrow">Seu espaço de estudo</span><h2>Leia no seu ritmo.</h2><p>Este arquivo reúne 64 aulas em 8 módulos. Abra-o no navegador para estudar, sem instalar programas ou iniciar um servidor.</p><ul><li>O menu permite buscar títulos, números ou o conteúdo completo.</li><li>Marque aulas concluídas, guarde favoritos e escreva anotações.</li><li>Seu progresso fica neste navegador. Exporte um backup para guardar e transferir os registros entre computadores.</li><li>As fórmulas e figuras estão incorporadas. As referências externas exigem internet.</li></ul><div class="tools"><button id="export">Exportar backup</button><button id="import">Importar backup</button></div><input type="file" id="importFile" accept="application/json,.json" hidden><p id="helpStorage"></p><footer><button id="closeHelp">Entendi</button></footer></dialog>
+<script id="course-data" type="application/json">[{"id":1,"title":"Organização do sistema nervoso e tipos celulares","module":0},{"id":2,"title":"Membrana celular, gradientes iônicos e potencial de repouso","module":0},{"id":3,"title":"Canais iônicos e potencial de ação","module":0},{"id":4,"title":"Sinapses químicas, elétricas e neurotransmissores","module":0},{"id":5,"title":"Plasticidade sináptica, homeostase e aprendizagem","module":0},{"id":6,"title":"Redes corticais, excitabilidade e dinâmica coletiva","module":0},{"id":7,"title":"Neurônios derivados de células-tronco: conceitos e limitações","module":0},{"id":8,"title":"Leitura orientada: fundamentos biológicos da computação neural","module":0},{"id":9,"title":"Circuitos RC e equação de membrana","module":1},{"id":10,"title":"Equações diferenciais e estabilidade","module":1},{"id":11,"title":"Modelo leaky integrate-and-fire","module":1},{"id":12,"title":"Modelos de Hodgkin–Huxley e condutâncias","module":1},{"id":13,"title":"Processos estocásticos e trens de spikes","module":1},{"id":14,"title":"Codificação neural por taxa e temporal","module":1},{"id":15,"title":"Redes de neurônios pulsantes e sincronização","module":1},{"id":16,"title":"Projeto 1: simular e comparar modelos neuronais","module":1},{"id":17,"title":"Ambiente Python reprodutível, Git e testes","module":2},{"id":18,"title":"NumPy, SciPy, pandas e visualização","module":2},{"id":19,"title":"Brian2: neurônio, sinapses e monitores","module":2},{"id":20,"title":"HDF5 e formatos de dados eletrofisiológicos","module":2},{"id":21,"title":"Amostragem, filtragem e artefatos","module":2},{"id":22,"title":"Detecção de spikes e fundamentos de spike sorting","module":2},{"id":23,"title":"Raster plots, PSTH, correlação e bursts","module":2},{"id":24,"title":"Projeto 2: pipeline de análise de sinais simulados","module":2},{"id":25,"title":"Hebb, STDP e regras locais","module":3},{"id":26,"title":"Plasticidade homeostática e estabilidade","module":3},{"id":27,"title":"Aprendizagem por reforço: conceitos e limites","module":3},{"id":28,"title":"Reservoir computing e readouts","module":3},{"id":29,"title":"Aprendizagem em circuitos fechados","module":3},{"id":30,"title":"Desenho de métricas de adaptação e aprendizagem","module":3},{"id":31,"title":"Controles negativos, ablação e confundidores","module":3},{"id":32,"title":"Projeto 3: rede pulsante adaptativa com controles","module":3},{"id":33,"title":"Fundamentos de eletrofisiologia extracelular","module":4},{"id":34,"title":"Microelectrode arrays: leitura conceitual","module":4},{"id":35,"title":"Amplificação, aquisição e ruído","module":4},{"id":36,"title":"Estimulação elétrica: conceitos, limites e segurança","module":4},{"id":37,"title":"Sincronização, timestamps e latência","module":4},{"id":38,"title":"Arquiteturas de software de tempo real","module":4},{"id":39,"title":"Mapeamento entre atividade neural e ambiente","module":4},{"id":40,"title":"Projeto 4: simulador de circuito fechado com telemetria","module":4},{"id":41,"title":"História da computação biológica e neuromórfica","module":5},{"id":42,"title":"DishBrain: pergunta, método e resultados","module":5},{"id":43,"title":"DishBrain: controles e interpretação crítica","module":5},{"id":44,"title":"CL1 e arquitetura da interface bioeletrônica","module":5},{"id":45,"title":"CL API: documentação, abstrações e eventos","module":5},{"id":46,"title":"CL SDK Simulator: instalação e exploração","module":5},{"id":47,"title":"Registro e análise de dados em HDF5","module":5},{"id":48,"title":"Projeto 5: protótipo usando simulador da CL API","module":5},{"id":49,"title":"Perguntas, hipóteses e variáveis operacionais","module":6},{"id":50,"title":"Desenhos experimentais e pseudorreplicação","module":6},{"id":51,"title":"Estatística inferencial, tamanho de efeito e incerteza","module":6},{"id":52,"title":"Séries temporais e validação cruzada","module":6},{"id":53,"title":"Reprodutibilidade e ciência aberta","module":6},{"id":54,"title":"Revisão de literatura e leitura crítica","module":6},{"id":55,"title":"Ética com células humanas e supervisão institucional","module":6},{"id":56,"title":"Projeto 6: pré-registro de experimento computacional","module":6},{"id":57,"title":"Sistemas bio-híbridos: arquitetura e limites","module":7},{"id":58,"title":"Interfaces cérebro-máquina e controle robótico","module":7},{"id":59,"title":"Eficiência energética: métricas comparáveis","module":7},{"id":60,"title":"Consciência e status moral: limites de inferência","module":7},{"id":61,"title":"Construção de portfólio técnico e documentação","module":7},{"id":62,"title":"Reprodução parcial de análise publicada","module":7},{"id":63,"title":"Proposta de pesquisa e carta de interesse","module":7},{"id":64,"title":"Defesa do projeto final e plano de candidatura","module":7}]</script><script id="module-data" type="application/json">["Neurobiologia e fisiologia","Matemática da excitabilidade","Computação científica e dados","Aprendizagem neural","Instrumentação e interfaces","Biocomputação e Cortical Labs","Métodos de pesquisa","Integração e candidatura"]</script>
+<script>
+'use strict';
+const lessons=JSON.parse(document.getElementById('course-data').textContent),modules=JSON.parse(document.getElementById('module-data').textContent),$=s=>document.querySelector(s), KEY='atlas-biocomputacao-v1';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let state={done:[],saved:[],notes:{},last:1,theme:'dark',font:18},storageOK=true,current=0,frameToken=0,toastTimer;
+try{const v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&typeof v==='object')Object.assign(state,v)}catch(e){storageOK=false}
+function cleanState(s){const ids=v=>Array.isArray(v)?[...new Set(v.filter(x=>Number.isInteger(x)&&x>=1&&x<=64))]:[];const notes={};if(s.notes&&typeof s.notes==='object')for(const [k,v]of Object.entries(s.notes))if(/^\d+$/.test(k)&&+k>=1&&+k<=64&&typeof v==='string')notes[k]=v;return {done:ids(s.done),saved:ids(s.saved),notes,last:Math.min(64,Math.max(1,Number(s.last)||1)),theme:s.theme==='light'?'light':'dark',font:Math.min(24,Math.max(14,Number(s.font)||18))}}
+state=cleanState(state);
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state));storageOK=true}catch(e){storageOK=false}$('#storageStatus').textContent=storageOK?'Progresso salvo neste navegador':'Exporte um backup para guardar o progresso';$('#helpStorage').textContent=storageOK?'Dica: exporte um backup periodicamente.':'O navegador não permitiu salvar os dados. Use o backup antes de fechar o arquivo.'}
+function toast(t){$('#toast').textContent=t;$('#toast').classList.remove('hidden');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.add('hidden'),3500)}
+function applyTheme(){document.documentElement.dataset.theme=state.theme;$('#theme').textContent=state.theme==='dark'?'☀ Claro':'☾ Escuro';const d=$('#lessonFrame')?.contentDocument;if(d)d.documentElement.dataset.theme=state.theme}
+function closeMenu(){document.body.classList.remove('menu-open')}
+$('#openMenu').onclick=()=>document.body.classList.add('menu-open');$('#closeMenu').onclick=$('#overlay').onclick=closeMenu;
+$('#home').onclick=()=>{location.hash='inicio';closeMenu()};$('#theme').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';applyTheme();save()};$('#focus').onclick=()=>{document.body.classList.toggle('reading');$('#focus').textContent=document.body.classList.contains('reading')?'Sair do foco':'Foco'};
+$('#help').onclick=()=>$('#helpDialog').showModal();$('#closeHelp').onclick=()=>$('#helpDialog').close();$('#backTop').onclick=()=>window.scrollTo({top:0,behavior:'smooth'});addEventListener('scroll',()=>$('#backTop').classList.toggle('hidden',scrollY<700),{passive:true});
+function progress(){const n=state.done.length;$('#progress').value=n;$('#progressLabel').textContent=`${n} de 64 aulas concluídas · ${Math.round(n/64*100)}%`}
+const textCache=new Map();function lessonText(l){if(!textCache.has(l.id))textCache.set(l.id,norm(new DOMParser().parseFromString(l.body,'text/html').body.textContent));return textCache.get(l.id)}
+function renderNav(){
+ if($('#fulltext').checked && $('#search').value.trim() && lessons.some(l=>!l.body)){
+   prepareSearch();return;
+ }
+ const q=norm($('#search').value.trim()),f=$('#filter').value,full=$('#fulltext').checked;let count=0;const html=modules.map((name,m)=>{const ls=lessons.filter(l=>l.module===m).filter(l=>{if(f==='saved'&&!state.saved.includes(l.id)||f==='done'&&!state.done.includes(l.id)||f==='pending'&&state.done.includes(l.id))return false;return !q||norm(`${String(l.id).padStart(3,'0')} ${l.title} ${name}`).includes(q)||(full&&lessonText(l).includes(q))});count+=ls.length;if(!ls.length)return '';const completed=lessons.filter(l=>l.module===m&&state.done.includes(l.id)).length;return `<details class="module" data-module="${m}" ${(q||f!=='all'||current&&Math.floor((current-1)/8)===m)?'open':''}><summary><span class="modnum">${String(m+1).padStart(2,'0')}</span><span>${esc(name)}<br><span class="muted" style="font-size:10px;font-weight:400">${completed}/8 concluídas</span></span></summary>${ls.map(l=>`<button class="lesson-link ${l.id===current?'active':''} ${state.done.includes(l.id)?'done':''}" data-lesson="${l.id}" ${l.id===current?'aria-current="page"':''}><span>${state.done.includes(l.id)?'✓':String(l.id).padStart(3,'0')}</span><span>${esc(l.title)}${state.saved.includes(l.id)?' ★':''}</span></button>`).join('')}</details>`}).join('');$('#courseNav').innerHTML=((q||f!=='all')?`<div class="search-status" role="status">${count} aula${count===1?'':'s'} encontrada${count===1?'':'s'}</div>`:'')+html;if(!count)$('#courseNav').innerHTML+='<p class="search-status">Tente outro termo ou altere o filtro.</p>';progress()}
+let searchTimer;$('#search').oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(renderNav,220)};$('#filter').onchange=$('#fulltext').onchange=renderNav;$('#courseNav').onclick=e=>{const b=e.target.closest('[data-lesson]');if(b){location.hash=`aula-${b.dataset.lesson}`;closeMenu()}};
+const phases=['Das bases biológicas à análise e aprendizagem','Da instrumentação ao projeto de pesquisa'];
+function dashboard(){current=0;frameToken++;$('#focus').classList.add('hidden');document.body.classList.remove('reading');$('#topLabel').textContent='Biblioteca de estudos / Edição Linux Mint';const last=lessons[state.last-1];$('#main').innerHTML=`<div class="dashboard"><section class="hero"><span class="eyebrow">Atlas de estudos • Edição Linux Mint</span><h1>Dos neurônios aos sinais.<br>Dos modelos à <em>investigação.</em></h1><p class="intro">Uma formação em biocomputação e neuroengenharia computacional: neurobiologia, modelos de excitabilidade, sinais, aprendizagem e sistemas bio-híbridos, com investigação guiada e prática em Linux Mint.</p><div class="hero-actions"><button class="primary" data-go="${state.last}">${state.last===1?'Começar a estudar':'Continuar de onde parei'} <span>→</span></button><button id="showIndex">Explorar os módulos ↓</button></div><p class="muted" style="font-size:12px;margin-top:17px">Aula ${String(last.id).padStart(3,'0')} · ${esc(last.title)}</p></section><div class="stats"><div class="stat"><b>64</b><span>aulas completas</span></div><div class="stat"><b>8</b><span>módulos temáticos</span></div><div class="stat"><b>192 h</b><span>carga estimada nas aulas</span></div><div class="stat"><b>${Math.round(state.done.length/64*100)}%</b><span>${state.done.length} aulas concluídas</span></div></div><div class="section-heading" id="index"><h2>Seu percurso de investigação</h2><span>8 módulos · 8 aulas por módulo</span></div>${phases.map((phase,p)=>`<section class="journey"><div class="journey-title">0${p+1} / ${phase}</div><div class="module-grid">${modules.slice(p*4,p*4+4).map((name,j)=>{const m=p*4+j,start=m*8+1,end=start+7,done=state.done.filter(i=>i>=start&&i<=end).length;return `<article class="card"><span class="eyebrow">Módulo ${String(m+1).padStart(2,'0')}</span><h3>${esc(name)}</h3><progress max="8" value="${done}" aria-label="${done} de 8 aulas concluídas"></progress><div class="card-bottom"><span>${String(start).padStart(3,'0')}–${String(end).padStart(3,'0')} · ${done}/8</span><button data-go="${start}">Abrir módulo ↗</button></div></article>`}).join('')}</div></section>`).join('')}<p class="footer-note">Formação em Biocomputação e Neuroengenharia Computacional — Neurônios, Sinais e Sistemas Bio-híbridos.<br>Compilação dos quatro blocos recebidos por e-mail, com 16 aulas em cada bloco. Conteúdo original reunido em um ambiente de leitura. Progresso, favoritos e anotações são pessoais e ficam neste navegador.</p></div>`;$('#main').onclick=e=>{const b=e.target.closest('[data-go]');if(b)location.hash=`aula-${b.dataset.go}`};$('#showIndex').onclick=()=>$('#index').scrollIntoView({behavior:'smooth'});renderNav();window.scrollTo(0,0)}
+const mathURL=new URL('./atlas-v1/math.js',location.href).href;
+const pending=new Map();
+function loadBody(id){
+  if(lessons[id-1].body)return Promise.resolve();
+  if(!pending.has(id)){
+    const task=fetch('./atlas-v1/biocomputacao-'+id+'.json').then(response=>{
+      if(!response.ok)throw Error(response.status);
+      return response.json();
+    }).then(body=>{
+      if(typeof body!=="string" || !body.length)throw Error('Aulas incompletas');
+      lessons[id-1].body=body;
+    }).finally(()=>pending.delete(id));
+    pending.set(id,task);
+  }
+  return pending.get(id);
+}
+async function loadLesson(id){
+  if(lessons[id-1].body)return openLesson(id);
+  const token=++frameToken, hash=location.hash;
+  current=id;
+  renderNav();
+  $('#main').onclick=null;
+  $('#main').innerHTML='<p class="search-status" role="status">Abrindo aula '+id+'…</p>';
+  const active=()=>token===frameToken && location.hash===hash;
+  try{await loadBody(id)}
+  catch(error){
+    if(active()){
+      $('#main').innerHTML='<p role="alert">A aula ainda não está disponível offline. Verifique a conexão.</p><button id="retryLesson">Tentar novamente</button>';
+      $('#retryLesson').onclick=route;
+    }
+    return;
+  }
+  if(active())openLesson(id);
+}
+let indexing=false;
+async function prepareSearch(){
+  if(indexing)return;
+  indexing=true;
+  const wanted=()=>$('#fulltext').checked && $('#search').value.trim();
+  try{
+    for(let i=0;i<lessons.length && wanted();i+=6){
+      $('#courseNav').innerHTML='<p class="search-status" role="status">Preparando busca no texto… '+i+'/'+lessons.length+'</p>';
+      const batch=lessons.slice(i,i+6);
+      await Promise.all(batch.map(l=>loadBody(l.id)));
+      batch.forEach(lessonText);
+      await new Promise(resolve=>setTimeout(resolve,0));
+    }
+    renderNav();
+  }catch(error){
+    if(wanted()){
+      $('#courseNav').innerHTML='<p>Busca completa indisponível. Verifique a conexão.</p><button id="retrySearch">Tentar novamente</button>';
+      $('#retrySearch').onclick=renderNav;
+    }
+  }finally{indexing=false}
+}
+
+const readerCSS=`:root{color-scheme:dark;--bg:#171e23;--fg:#e8eeeb;--muted:#a5b6af;--line:#35454b;--accent:#9cd9c1;--code:#10191d}html[data-theme=light]{color-scheme:light;--bg:#fffefa;--fg:#24332f;--muted:#60736a;--line:#d6ddd4;--accent:#176b51;--code:#f0f2ed}*{box-sizing:border-box}html{background:var(--bg);color:var(--fg);scroll-behavior:smooth}body{font:var(--fs,18px)/1.85 Georgia,'Times New Roman',serif;max-width:960px;padding:32px 38px 45px;margin:0 auto;overflow-wrap:break-word}header>p:first-child{font:11px/1.6 system-ui;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}h1,h2,h3,h4{line-height:1.3;overflow-wrap:anywhere}h1{font-size:2.15em;font-weight:400;letter-spacing:-.025em;margin:18px 0 27px}h2{font-size:1.45em;font-weight:500;margin:2.4em 0 .9em;padding-top:12px;border-top:1px solid var(--line)}h3{font-size:1.12em;margin-top:1.8em}h4{font-size:1em}p{margin:1.1em 0}a{color:var(--accent);text-underline-offset:3px}a:focus-visible,summary:focus-visible{outline:2px solid var(--accent)}ul,ol{padding-left:1.6em}li{margin:.45em 0}nav{font:14px/1.7 system-ui;background:var(--code);padding:18px 24px;border:1px solid var(--line);border-radius:10px;margin:28px 0}nav h2{margin:0 0 12px;padding:0;border:0;font:600 14px system-ui}pre,code,kbd,samp{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}code{font-size:.85em;overflow-wrap:anywhere}pre{font-size:.82em;line-height:1.65;padding:20px;overflow-x:auto;white-space:pre;background:var(--code);border:1px solid var(--line);border-radius:9px;max-width:100%}pre code{font-size:inherit;overflow-wrap:normal}table{border-collapse:collapse;width:100%;font:13px/1.65 system-ui;margin:20px 0}th,td{border:1px solid var(--line);padding:12px;text-align:left;vertical-align:top;min-width:100px}th{background:var(--code);font-weight:650}.table-wrap{overflow-x:auto;max-width:100%;margin:20px 0}.table-wrap table{margin:0}figure{margin:30px 0}svg{max-width:100%;height:auto}figure:has(svg){padding:16px;border-radius:8px;background:#f8faf6;color:#22382f}figure:has(svg) figcaption{color:#4c6258}figcaption,small{font:12px/1.7 system-ui;color:var(--muted)}details{border:1px solid var(--line);border-radius:8px;padding:15px 20px;margin:12px 0;background:var(--code)}summary{cursor:pointer;font:600 14px/1.6 system-ui;color:var(--accent)}blockquote{border-left:3px solid var(--accent);margin:22px 0;padding:0 22px;color:var(--muted)}img{max-width:100%;height:auto}footer{margin-top:35px;padding-top:20px;border-top:1px solid var(--line);font-size:.85em}mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}mjx-container svg{max-width:none}section{scroll-margin-top:20px}.edition-note{font:12px/1.7 system-ui;padding:14px;background:var(--code);border:1px solid var(--line);border-radius:8px;color:var(--muted);margin-bottom:25px}.edition-note button{font:inherit;cursor:pointer;color:var(--accent);background:none;border:0;text-decoration:underline}@media(max-width:600px){body{padding:22px 20px;font-size:var(--fs,18px)}h1{font-size:1.7em}pre{padding:14px}nav{padding:14px}th,td{padding:9px}}@media print{body{font-size:11pt;color:black;background:white}details{break-inside:avoid}pre{white-space:pre-wrap}h2,h3{break-after:avoid}}`;
+function openLesson(id){const l=lessons[id-1];if(!l){dashboard();return}current=id;state.last=id;save();const token=++frameToken;$('#focus').classList.remove('hidden');$('#topLabel').textContent=`Módulo ${String(l.module+1).padStart(2,'0')} / Aula ${String(id).padStart(3,'0')}`;$('#main').onclick=null;$('#main').innerHTML=`<div class="reader"><div class="reader-toolbar"><div class="breadcrumb">MÓDULO ${String(l.module+1).padStart(2,'0')} / ${esc(modules[l.module])}</div><div class="tools"><div class="font-control" aria-label="Tamanho da fonte"><button id="fontDown" aria-label="Diminuir fonte">A−</button><button id="fontUp" aria-label="Aumentar fonte">A+</button></div><button id="bookmark" aria-pressed="${state.saved.includes(id)}">${state.saved.includes(id)?'★ Salva':'☆ Salvar'}</button><button id="printLesson" title="Imprimir esta aula">Imprimir</button></div></div><div class="reader-layout"><div class="reader-column"><article class="paper"><div class="paper-label"><span>ESTUDO INDEPENDENTE</span><b>AULA ${String(id).padStart(3,'0')} / 64</b></div><iframe id="lessonFrame" title="Aula ${id}: ${esc(l.title)}"></iframe></article><div class="end-actions"><button id="prev" ${id===1?'disabled':''}>← Aula anterior</button><button id="complete" class="primary" aria-pressed="${state.done.includes(id)}">${state.done.includes(id)?'✓ Concluída':'Marcar como concluída'}</button><button id="next" ${id===64?'disabled':''}>Próxima aula →</button></div><section class="notes"><h2>Seu caderno de investigação</h2><p>Registre previsões, dúvidas, evidências e ideias para o seu projeto.</p><textarea id="note" aria-label="Anotações da aula" placeholder="O que esta aula acrescenta à minha pesquisa?"></textarea><div class="status" id="noteStatus"></div></section></div><aside class="toc"><h2>Nesta aula</h2><nav id="tocLinks" aria-label="Sumário da aula">Preparando o sumário…</nav></aside></div></div>`;
+ const frame=$('#lessonFrame');frame.onload=()=>{if(token!==frameToken)return;const d=frame.contentDocument;d.querySelectorAll(".open-linux-guide").forEach(b=>b.onclick=()=>window.showBioEnvironment());const resize=()=>{if(token===frameToken&&frame.isConnected)frame.style.height=Math.ceil(d.body.scrollHeight)+4+'px'};new frame.contentWindow.ResizeObserver(resize).observe(d.body);resize();const heads=[...d.querySelectorAll('h2,h3')];$('#tocLinks').innerHTML=heads.map(h=>`<a class="${h.tagName==='H3'?'sub':''}" href="#${esc(h.id)}">${esc(h.textContent)}</a>`).join('');$('#tocLinks').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();const h=d.getElementById(a.getAttribute('href').slice(1));if(h)window.scrollTo({top:frame.getBoundingClientRect().top+scrollY+h.getBoundingClientRect().top-100,behavior:'smooth'})}};d.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href')||'';const match=href.match(/aula[_-](\d+)\.html(?:#.*)?$/);if(match&&+match[1]>=1&&+match[1]<=64){e.preventDefault();location.hash=`aula-${+match[1]}`}else if(href.startsWith('#')){const target=d.getElementById(decodeURIComponent(href.slice(1)));if(target){e.preventDefault();window.scrollTo({top:frame.getBoundingClientRect().top+scrollY+target.getBoundingClientRect().top-100,behavior:'smooth'})}}else if(/^https?:/.test(href)){a.target='_blank';a.rel='noopener noreferrer'}})};
+ const config='window.MathJax={tex:{inlineMath:[["\\\\(","\\\\)"]],displayMath:[["\\\\[","\\\\]"]]},svg:{fontCache:"local"},options:{enableMenu:false,skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};';
+ frame.srcdoc=`<!doctype html><html lang="pt-BR" data-theme="${state.theme}" style="--fs:${state.font}px"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${readerCSS}</style><script>${config}<\/script><script defer src="${mathURL}"><\/script></head><body>${l.body}<script>document.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='table-wrap';t.before(w);w.append(t)});<\/script></body></html>`;
+ $('#prev').onclick=()=>location.hash=`aula-${id-1}`;$('#next').onclick=()=>location.hash=`aula-${id+1}`;
+ $('#complete').onclick=()=>{state.done=state.done.includes(id)?state.done.filter(x=>x!==id):[...state.done,id];save();$('#complete').textContent=state.done.includes(id)?'✓ Concluída':'Marcar como concluída';$('#complete').setAttribute('aria-pressed',state.done.includes(id));renderNav()};
+ $('#bookmark').onclick=()=>{state.saved=state.saved.includes(id)?state.saved.filter(x=>x!==id):[...state.saved,id];save();$('#bookmark').textContent=state.saved.includes(id)?'★ Salva':'☆ Salvar';$('#bookmark').setAttribute('aria-pressed',state.saved.includes(id));renderNav()};
+ $('#note').value=state.notes[id]||'';$('#note').oninput=()=>{state.notes[id]=$('#note').value;save();$('#noteStatus').textContent=storageOK?'Anotações salvas automaticamente.':'Exporte um backup para guardar suas anotações.'};
+ function font(delta){state.font=Math.min(24,Math.max(14,state.font+delta));frame.contentDocument.documentElement.style.setProperty('--fs',state.font+'px');save()}$('#fontDown').onclick=()=>font(-1);$('#fontUp').onclick=()=>font(1);$('#printLesson').onclick=()=>{frame.contentWindow.focus();frame.contentWindow.print()};renderNav();window.scrollTo(0,0)
+}
+$('#export').onclick=()=>{const blob=new Blob([JSON.stringify({format:'atlas-biocomputacao-v1',exported:new Date().toISOString(),...state},null,2)],{type:'application/json'}),u=URL.createObjectURL(blob),a=document.createElement('a');a.href=u;a.download='Atlas-Biocomputacao-Backup.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);toast('Backup exportado com progresso e anotações.')};$('#import').onclick=()=>$('#importFile').click();$('#importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const v=JSON.parse(await f.text());if(v.format!=='atlas-biocomputacao-v1')throw Error();const incoming=cleanState(v);state.done=[...new Set([...state.done,...incoming.done])];state.saved=[...new Set([...state.saved,...incoming.saved])];for(const [k,note]of Object.entries(incoming.notes)){const old=state.notes[k];state.notes[k]=old&&note&&old!==note?old+'\n\n— Anotação importada —\n'+note:old||note}save();applyTheme();route();toast('Backup incorporado. Seus registros anteriores foram preservados.')}catch(e){toast('Arquivo inválido. Selecione um backup deste Atlas.')}e.target.value=''};
+function route(){const m=location.hash.match(/^#aula-(\d+)$/);if(m&&+m[1]>=1&&+m[1]<=64)loadLesson(+m[1]);else dashboard()};addEventListener('hashchange',route);addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();document.body.classList.remove('reading');$('#focus').textContent='Foco'}if(e.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)){e.preventDefault();document.body.classList.add('menu-open');$('#search').focus()}});applyTheme();save();
+</script><script id="bio-extension">const bioModuleDescriptions=[
+'Escolha escalas de descrição: células, membranas, sinapses e circuitos. Distinga a representação computacional e o sistema biológico que se pretende estudar.',
+'Conecte circuitos RC, equações diferenciais e modelos de disparo. Examine estabilidade, passo de integração, aleatoriedade e codificação neural.',
+'Prepare ambientes, testes e dados rastreáveis. Trabalhe com bibliotecas científicas, simulação, HDF5, amostragem e análise de sinais sintéticos.',
+'Explore regras locais, homeostase, reforço e readouts. Diferencie adaptação, aprendizagem, métricas, controles negativos e fatores de confusão.',
+'Relacione aquisição, ruído, timestamps, latência e arquiteturas de software. Os projetos desta formação permanecem computacionais e simulados.',
+'Leia criticamente DishBrain e a arquitetura da Cortical Labs. Separe hardware, simulador, mock e resultados de pesquisa, mantendo explícitos seus limites.',
+'Transforme interesses em hipóteses e protocolos. Estude desenhos, estatística, partições, reprodução, literatura e responsabilidade na pesquisa.',
+'Integre arquitetura, avaliação, eficiência e limites de inferência. Organize portfólio, reprodução parcial, proposta e defesa de um projeto de pesquisa.'
+];
+const svgStart=(label,w=700,h=300)=>`<svg class="bio-svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(label)}">`;
+const textSvg=(x,y,t,size=13,c='')=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="${size}" class="${c}">${esc(t)}</text>`;
+function neuralDrawing(small=false){return svgStart('Desenho esquemático de conexões entre neurônios artificiais',640,small?90:260)+`<path d="M70 ${small?45:100}L220 ${small?25:65}L400 ${small?55:130}L570 ${small?35:80}M70 ${small?45:100}L220 ${small?70:195}L400 ${small?55:130}" class="edge"/>${[[70,small?45:100],[220,small?25:65],[220,small?70:195],[400,small?55:130],[570,small?35:80]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="${small?12:27}" class="${i===3?'hot':'node'}"/>${small?'':textSvg(x,y+5,['entrada','n₁','n₂','saída','leitura'][i],11)}`).join('')}${small?'':textSvg(330,245,'Representar • Simular • Medir • Questionar',12,'muted-text')}</svg>`}
+const bioNav=document.createElement('div');bioNav.className='bio-nav';bioNav.innerHTML='<button id="bioMapBtn">◈ Percurso</button><button id="bioStudioBtn">⌘ Estúdio visual</button><button id="bioEnvBtn">⌨ Linux Mint</button>';$('#home').after(bioNav);$('#bioMapBtn').onclick=()=>{location.hash='mapa';closeMenu()};$('#bioStudioBtn').onclick=()=>{location.hash='estudio';closeMenu()};$('#bioEnvBtn').onclick=()=>{closeMenu();window.showBioEnvironment()};
+const baseBioDashboard=dashboard;dashboard=function(){baseBioDashboard();const banner=document.createElement('section');banner.className='bio-banner';banner.innerHTML=`<div><span class="eyebrow">Observe e faça uma previsão</span><h2>Uma membrana.<br>Uma regra. Um experimento.</h2><p>Mude parâmetros e veja a consequência em modelos didáticos. Depois, volte à aula para conferir hipóteses, evidências e limites.</p><div class="tools"><button class="primary" id="enterBioStudio">Explorar os modelos →</button><button id="bioHomeEnv">Preparar Linux Mint</button></div></div><div>${neuralDrawing()}</div>`;$('.hero').after(banner);$('#enterBioStudio').onclick=()=>location.hash='estudio';$('#bioHomeEnv').onclick=()=>window.showBioEnvironment();document.querySelectorAll('.card').forEach(card=>{const icon=document.createElement('div');icon.className='bio-card-icon';icon.innerHTML=neuralDrawing(true);card.querySelector('h3').after(icon)})};
+function bioPage(title,description,body){current=0;frameToken++;document.body.classList.remove('reading');$('#focus').classList.add('hidden');$('#topLabel').textContent='Biocomputação / Exploração';$('#main').onclick=null;$('#main').innerHTML=`<div class="bio-page"><span class="eyebrow">Atlas • Biocomputação imersiva</span><h1>${esc(title)}</h1><p class="lead">${esc(description)}</p>${body}</div>`;renderNav();window.scrollTo(0,0)}
+function bioMap(){bioPage('Seu percurso de investigação.','Oito módulos, do nível celular ao projeto de pesquisa. Abra um módulo ou consulte o laboratório que encerra cada etapa.',`<div class="bio-map">${modules.map((name,m)=>{const done=state.done.filter(i=>i>=m*8+1&&i<=m*8+8).length;return `<article><div class="bio-counter"><span>MÓDULO ${String(m+1).padStart(2,'0')}</span><span>${done}/8 concluídas</span></div><h2>${esc(name)}</h2><p>${esc(bioModuleDescriptions[m])}</p><progress max="8" value="${done}" aria-label="${done} de 8 aulas concluídas"></progress><div class="tools"><button data-read="${m*8+1}">Aulas ${String(m*8+1).padStart(3,'0')}–${String(m*8+8).padStart(3,'0')}</button><button data-read="${m*8+8}">Síntese do módulo ↗</button></div></article>`}).join('')}</div>`);document.querySelectorAll('[data-read]').forEach(b=>b.onclick=()=>location.hash='aula-'+b.dataset.read)}
+const bioModels={
+membrana:{name:'Membrana e disparo',title:'Quando o modelo LIF dispara?',desc:'Aumente a corrente e acompanhe o potencial de membrana. Faça uma previsão antes de usar o controle.',links:[9,10,11,16]},
+plasticidade:{name:'Plasticidade temporal',title:'A ordem dos spikes muda a regra?',desc:'Explore uma janela STDP artificial. O resultado é calculado pela regra escolhida, não por dados de células.',links:[5,25,26,32]},
+amostragem:{name:'Amostragem',title:'O sinal observado pode enganar?',desc:'Altere a taxa de amostragem e compare os pontos medidos com uma senoide de frequência conhecida.',links:[13,14,21,24]}
+};
+function bioStudio(model='membrana'){if(!bioModels[model])model='membrana';const cfg=bioModels[model];bioPage('Experimente antes de concluir.','Estes modelos em JavaScript são demonstrações adicionais. Os laboratórios completos em Python, com missões e soluções, permanecem nas aulas.',`<div class="bio-tabs" role="tablist">${Object.entries(bioModels).map(([k,c])=>`<button role="tab" aria-selected="${model===k}" data-model="${k}">${c.name}</button>`).join('')}</div><div class="bio-grid"><section class="bio-panel"><h2>${cfg.title}</h2><p>${cfg.desc}</p><div id="bioModel"></div></section><aside class="bio-panel"><span class="eyebrow">Observar → Prever → Testar → Explicar</span><h3>Qual hipótese você está examinando?</h3><p>Altere uma variável por vez e compare a previsão com o resultado. Um comportamento do modelo não demonstra, sozinho, um mecanismo biológico.</p><h3>Conecte com as aulas</h3><div class="bio-links">${cfg.links.map(i=>`<a href="#aula-${i}">${String(i).padStart(3,'0')} · ${esc(lessons[i-1].title)}</a>`).join('')}</div><button id="bioBackStudy">Retomar aula ${String(state.last).padStart(3,'0')} →</button></aside></div>`);document.querySelectorAll('[data-model]').forEach(b=>b.onclick=()=>location.hash='estudio-'+b.dataset.model);$('#bioBackStudy').onclick=()=>location.hash='aula-'+state.last;bioSimulations[model]()}
+function modelArea(controls){$('#bioModel').innerHTML=`<div class="bio-controls">${controls}</div><div class="bio-canvas" id="bioCanvas"></div><div class="bio-readout" id="bioReadout" role="status"></div><p id="bioExplanation"></p>`}
+const bioSimulations={
+membrana(){modelArea('<label>Corrente (pA) <input id="lifCurrent" aria-label="Corrente em pA" type="range" min="0" max="400" value="200"></label><label>τ (ms) <input id="lifTau" aria-label="Constante de tempo em ms" type="range" min="5" max="50" value="20"></label>');function draw(){const I=+$('#lifCurrent').value,tau=+$('#lifTau').value,dt=.1,T=300,E=-65,theta=-50,R=100,reset=-65;let v=E,refractory=0,spikes=[],points=[];for(let n=0;n<=T/dt;n++){const t=n*dt;if(refractory>0){v=reset;refractory-=dt}else{v+=dt*(E-v+R*I*.001)/tau;if(v>=theta){spikes.push(t);v=reset;refractory=2}}points.push([t,v])}let s=svgStart('Traço de potencial do modelo leaky integrate-and-fire');s+=`<path d="M55 25V245H665" class="edge"/>`;const x=t=>55+t/T*590,y=v=>245-(v+70)/30*210;s+=`<path d="M55 ${y(theta)}H645" stroke="var(--bio-purple)" stroke-dasharray="5 5" fill="none"/>`+textSvg(590,y(theta)-9,'limiar −50 mV',11,'muted-text');s+=`<polyline points="${points.filter((_,i)=>i%3===0).map(([t,v])=>x(t)+','+y(v)).join(' ')}" class="trace"/>`;spikes.forEach(t=>s+=`<circle cx="${x(t)}" cy="${y(theta)}" r="3" fill="var(--bio-purple)"/>`);s+=textSvg(350,285,'Tempo: 0–300 ms · verde: V(t) · violeta: eventos de disparo',11,'muted-text')+textSvg(24,55,'mV',11,'muted-text');$('#bioCanvas').innerHTML=s+'</svg>';$('#bioReadout').textContent=`I = ${I} pA; τ = ${tau} ms; R = 100 MΩ.\nV∞ = ${(E+R*I*.001).toFixed(1)} mV; ${spikes.length} eventos / 300 ms.\nTaxa nesta janela: ${(spikes.length/T*1000).toFixed(1)} Hz.`;$('#bioExplanation').textContent='Modelo fenomenológico, com Euler explícito (Δt = 0,1 ms), reset −65 mV e refratariedade de 2 ms. Os pontos violetas são eventos, não a forma de um potencial de ação. Corrente, parâmetros e janela são escolhas didáticas; o modelo não representa uma célula viva completa.'}$('#lifCurrent').oninput=$('#lifTau').oninput=draw;draw()},
+plasticidade(){modelArea('<label>Δt = pós − pré (ms) <input id="stdpDelta" aria-label="Intervalo pós menos pré" type="range" min="-60" max="60" value="15"></label>');function rule(t){return t>0?.01*Math.exp(-t/20):t<0?-.012*Math.exp(t/20):0}function draw(){const t=+$('#stdpDelta').value,x=t=>55+(t+60)/120*590,y=w=>150-w/.015*110;let s=svgStart('Janela STDP artificial dependente da ordem dos spikes');s+=`<path d="M55 150H645M350 20V270" class="edge"/>`;for(const [a,b]of [[-60,-.1],[.1,60]]){let pts=[];for(let z=a;z<=b;z+=.2)pts.push(x(z)+','+y(rule(z)));s+=`<polyline points="${pts.join(' ')}" class="${a<0?'purple':'trace'}"/>`}s+=`<circle cx="${x(t)}" cy="${y(rule(t))}" r="6" fill="var(--accent2)"/>`+textSvg(155,40,'pré depois de pós',11,'muted-text')+textSvg(525,40,'pré antes de pós',11,'muted-text')+textSvg(350,292,'Δt de −60 a +60 ms · eixo vertical: Δw',11,'muted-text');$('#bioCanvas').innerHTML=s+'</svg>';$('#bioReadout').textContent=`Δt = ${t} ms → Δw = ${rule(t).toFixed(6)}.\nΔw = 0,01 exp(−Δt/20) se Δt > 0; −0,012 exp(Δt/20) se Δt < 0.`;$('#bioExplanation').textContent='Esta janela pareada é uma regra didática. O caso Δt = 0 foi definido como zero por convenção. O laboratório não implementa atualizações repetidas, limites dos pesos, homeostase ou dependências adicionais. Plasticidade observada em sistemas biológicos exige evidência e controle.'}$('#stdpDelta').oninput=draw;draw()},
+amostragem(){modelArea('<label>Taxa de amostragem (Hz) <input id="sampleRate" aria-label="Taxa de amostragem" type="range" min="100" max="1000" step="10" value="500"></label>');function draw(){const fs=+$('#sampleRate').value,f=180,T=.05,x=t=>55+t/T*590,y=v=>150-v*100;let s=svgStart('Senoide de 180 Hz e suas amostras discretas');s+=`<path d="M55 150H645" class="edge"/>`;let pts=[];for(let k=0;k<=1000;k++){let t=k/1000*T;pts.push(x(t)+','+y(Math.sin(2*Math.PI*f*t)))}s+=`<polyline points="${pts.join(' ')}" class="trace"/>`;for(let n=0;n/fs<=T;n++)s+=`<circle cx="${x(n/fs)}" cy="${y(Math.sin(2*Math.PI*f*n/fs))}" r="4" fill="var(--bio-purple)"/>`;s+=textSvg(350,290,'0–50 ms · verde: referência contínua · violeta: amostras',11,'muted-text');$('#bioCanvas').innerHTML=s+'</svg>';const alias=Math.abs(f-Math.round(f/fs)*fs);$('#bioReadout').textContent=`Sinal: ${f} Hz; amostragem: ${fs} Hz.\nFrequência equivalente dobrada à banda [0, fs/2]: ${alias.toFixed(1)} Hz.\n${fs>2*f?'fs > 2f neste exemplo de uma senoide ideal.':'fs ≤ 2f: não atende à condição estrita de amostragem deste exemplo.'}`;$('#bioExplanation').textContent='As amostras foram calculadas diretamente da senoide. Sem hipóteses de banda, filtragem e aquisição, os pontos não determinam um sinal contínuo único. O caso de igualdade ao limite é sensível à fase; uma taxa maior, isoladamente, não elimina ruído ou artefatos.'}$('#sampleRate').oninput=draw;draw()}
+};
+const environment=document.createElement('dialog');environment.id='bioEnvironment';environment.setAttribute('aria-labelledby','bioEnvironmentTitle');environment.innerHTML=`<div class="bio-dialog-head"><div><span class="eyebrow">Preparação pesquisada</span><h2 id="bioEnvironmentTitle">Linux Mint · Python 3 explícito</h2></div><button id="closeBioEnvironment">Fechar</button></div><p>O nome <code>python</code> não é uma garantia fora de um ambiente controlado. Nesta edição, os comandos de laboratório usam <strong><code>.venv/bin/python3</code></strong>: o caminho aponta para o Python 3 da pasta do projeto e independe da ativação do shell. O HTML contém as aulas; o código Python é executado no terminal local.</p><h3>1. Conferir antes de instalar</h3><pre><code>python3 --version
+command -v python3
+cat /etc/os-release</code></pre><p>Os requisitos variam: há exemplos de biblioteca padrão e outros com bibliotecas científicas. O CL SDK exige Python 3.12 ou posterior; os pacotes usados com SciPy 1.17.0 exigem Python compatível com sua distribuição. Para reduzir diferenças entre versões do Mint, esta edição seleciona <strong>Python 3.13</strong> em ambientes locais. Os resultados históricos das aulas registram versões específicas; uma nova instalação pode selecionar outra versão de patch.</p><h3>2. Preparação inicial do computador</h3><p>Abra o terminal Bash com Ctrl + Alt + T. Esta etapa usa rede para obter ferramentas e o interpretador gerenciado. Ela não substitui o Python do sistema.</p><pre><code>sudo apt update
+sudo apt install python3 python3-venv python3-pip pipx git
+pipx install uv
+"$HOME/.local/bin/uv" --version
+"$HOME/.local/bin/uv" python install 3.13</code></pre><h3>3. Uma pasta e um ambiente por aula</h3><p>O exemplo usa a aula 001. Troque a numeração pela aula ou pelo projeto que estiver estudando. Crie o ambiente apenas uma vez nessa pasta. Se a aula tiver uma receita própria de criação de pasta e ambiente, use essa receita em vez de repetir a criação abaixo. Salve os arquivos apresentados pela aula na raiz do projeto, ao lado de <code>.venv</code>.</p><pre><code>mkdir -p "$HOME/Estudos/Biocomputacao/aula001"
+cd "$HOME/Estudos/Biocomputacao/aula001"
+"$HOME/.local/bin/uv" venv --python 3.13 --seed .venv
+.venv/bin/python3 --version
+.venv/bin/python3 -c "import sys; print(sys.executable); print(sys.prefix != sys.base_prefix)"</code></pre><p>A última linha deve apontar para o ambiente da aula e imprimir <code>True</code>. A opção <code>--seed</code> instala o pip dentro do ambiente. Se já tiver uma versão de Python adequada, a criação convencional <code>python3 -m venv .venv</code> também é válida; confira a versão antes de usá-la.</p><h3>4. Instalar e executar com o mesmo interpretador</h3><p>Instale somente os pacotes exigidos pela aula. Os exemplos seguintes mostram a forma dos comandos; os nomes dos arquivos e a lista de dependências devem ser os indicados no laboratório.</p><pre><code># Exemplo de dependências, somente quando exigidas:
+.venv/bin/python3 -m pip install numpy matplotlib
+.venv/bin/python3 -m pip check
+.venv/bin/python3 -m pip freeze &gt; requirements-lock.txt
+# Depois de salvar os arquivos da aula:
+.venv/bin/python3 circuito.py</code></pre><p>Em outro terminal, entre novamente na pasta e use <code>.venv/bin/python3</code>. A ativação <code>source .venv/bin/activate</code> é opcional; os caminhos explícitos continuam funcionando. Não instale pacotes com privilégios de administrador dentro do ambiente.</p><h3>5. CL SDK e reprodução</h3><p>As aulas de CL API distinguem mock, simulador e hardware. Preserve essa distinção: um exemplo de simulador não autoriza uso de equipamento biológico. Registre a versão instalada e confira <code>cl.is_simulator()</code> conforme a aula. Se a API disponível divergir da documentada no material, registre a incompatibilidade e consulte a documentação da mesma versão. Os exemplos externos não foram todos reinstalados e reexecutados em Linux Mint nesta compilação.</p><p>O texto, os diagramas, as fórmulas e as demonstrações visuais do Atlas estão incorporados. Instalação de pacotes e consulta às referências podem exigir rede. Os códigos de Python usam CPU e dados sintéticos quando assim indicado nas aulas; a compilação preserva os limites científicos e operacionais dos materiais originais.</p><h3>Fontes consultadas para esta adaptação</h3><p><a href="https://docs.python.org/3.13/library/venv.html" target="_blank" rel="noopener">Python: venv</a> · <a href="https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/" target="_blank" rel="noopener">PyPA: ambientes e pip</a> · <a href="https://ubuntu.com/developers/docs/howto/python-setup/" target="_blank" rel="noopener">Ubuntu: Python e ambiente do sistema</a> · <a href="https://docs.astral.sh/uv/getting-started/installation/" target="_blank" rel="noopener">uv: instalação</a> · <a href="https://docs.astral.sh/uv/guides/install-python/" target="_blank" rel="noopener">uv: versões de Python</a> · <a href="https://pypi.org/project/cl-sdk/" target="_blank" rel="noopener">CL SDK: requisitos</a> · <a href="https://docs.scipy.org/doc/scipy/release/1.17.0-notes.html" target="_blank" rel="noopener">SciPy 1.17.0: compatibilidade</a></p>`;document.body.append(environment);window.showBioEnvironment=()=>environment.showModal();$('#closeBioEnvironment').onclick=()=>environment.close();
+const figure=document.createElement('dialog');figure.id='bioFigure';figure.innerHTML='<div class="bio-dialog-head"><h2>Prancha da aula</h2><button id="closeBioFigure">Fechar</button></div><label>Ampliação <input id="bioFigureZoom" type="range" min="100" max="250" value="100" aria-label="Ampliação da figura"></label><div id="bioFigureStage"></div><p id="bioFigureCaption"></p>';document.body.append(figure);$('#closeBioFigure').onclick=()=>figure.close();$('#bioFigureZoom').oninput=()=>{$('#bioFigureStage>svg').style.width=$('#bioFigureZoom').value+'%'};
+const openBioBase=openLesson;openLesson=function(id){openBioBase(id);const frame=$('#lessonFrame');if(!frame)return;const cue=document.createElement('div');cue.className='study-cue';cue.innerHTML='<strong>Antes de ler:</strong> registre uma previsão para o enigma da aula. Ao terminar, compare a previsão com as evidências e complete as missões no seu ritmo. Use o caderno ao final para guardar dúvidas e decisões.';$('.reader-toolbar').after(cue);frame.addEventListener('load',()=>{if(!frame.isConnected)return;const d=frame.contentDocument;if(!d?.body)return;d.querySelectorAll('figure').forEach((f,i)=>{const svg=f.querySelector('svg');if(!svg)return;const b=d.createElement('button');b.textContent='↗ Ampliar figura '+(i+1);b.dataset.figure='true';b.style.cssText='font:12px system-ui;padding:8px 12px;color:var(--accent);background:var(--code);border:1px solid var(--line);border-radius:7px;cursor:pointer;margin-top:10px';b.onclick=()=>{$('#bioFigureStage').replaceChildren(svg.cloneNode(true));$('#bioFigureStage>svg').style.width='100%';$('#bioFigureZoom').value='100';$('#bioFigureCaption').textContent=f.querySelector('figcaption')?.textContent||'Diagrama original da aula '+id;figure.showModal()};f.append(b)});d.querySelectorAll('pre').forEach(pre=>{const b=d.createElement('button');b.dataset.copy='true';b.textContent='Copiar bloco';b.style.cssText='font:11px system-ui;cursor:pointer;padding:7px 10px;border:1px solid var(--line);background:var(--code);color:var(--accent);border-radius:7px;margin-bottom:5px';b.onclick=async()=>{try{await navigator.clipboard.writeText(pre.textContent);toast('Bloco copiado.')}catch(e){const r=d.createRange();r.selectNodeContents(pre);const sel=frame.contentWindow.getSelection();sel.removeAllRanges();sel.addRange(r);toast('Bloco selecionado. Use Ctrl+C para copiar.')}};pre.before(b)})},{once:true})};
+$('#helpDialog h2').textContent='Seu laboratório de estudo.';$('#helpDialog p').textContent='Este HTML reúne 64 aulas em 8 módulos, com enigmas, investigação guiada, laboratórios, missões, pistas, soluções e referências. Use o mapa do percurso, o estúdio visual e o guia Linux Mint no menu.';
+const bioOriginalRoute=route;removeEventListener('hashchange',bioOriginalRoute);route=function(){const m=location.hash.match(/^#estudio(?:-(membrana|plasticidade|amostragem))?$/);if(m)bioStudio(m[1]||'membrana');else if(location.hash==='#mapa')bioMap();else bioOriginalRoute()};addEventListener('hashchange',route);
+
+route();
+if(location.search==='?baixar'){
+ const link=document.createElement('a');
+ link.href='./completo-biocomputacao.html';
+ link.download='Atlas-Biocomputacao-Imersiva.html';
+ link.textContent='Baixar HTML original';
+ document.querySelector('#main').prepend(link);
+ link.click();
+}
+ </script></body></html>
+
+<!-- MathJax 3, Copyright The MathJax Consortium, https://www.mathjax.org/
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+-->
