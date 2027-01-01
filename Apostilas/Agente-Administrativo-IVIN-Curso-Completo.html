@@ -26,8 +26,13 @@ article{overflow-wrap:anywhere;min-width:0}article table{display:block;overflow:
 #partInfo,#pause,.tasks{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:clamp(16px,3vw,26px);margin-bottom:14px;line-height:1.55;overflow-wrap:anywhere;color:var(--text)}
 #partInfo h2{font:normal 1.65rem/1.2 Georgia;margin:10px 0}
 #partInfo>div,#pause small{font-size:13px;color:var(--muted)}
-#partInfo label{display:block;font-size:12px;margin:14px 0 5px}
-#jumpPart{width:100%;min-width:0;max-width:100%;padding:10px;background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:7px;font-size:16px}
+#steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:16px}
+#steps button{font:600 16px system-ui;min-height:46px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--text)}
+#steps button:hover,#steps button:active{background:var(--pale)}
+#steps button[aria-current="step"]{border:2px solid var(--green);background:var(--pale);color:var(--green)}
+#steps button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#steps:has(>button:only-child){display:none}
+#steps:has(>button:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
 #pause{margin:14px 0 0;background:var(--pale)}
 #pause p,#partInfo p{margin:10px 0 0;font-size:var(--body-size)}
 .tasks{margin-top:20px;padding:14px}
@@ -161,8 +166,11 @@ function partHeader(c){
  $('#crumb').textContent=partLabel(c)+' · '+(c.part+1)+'/'+c.total;
  $('#lessonMeta').textContent='Parte '+(c.part+1)+' de '+c.total+' · '+c.min+' min';
  const choices=chapters.find(g=>g.id===c.base).parts;
- $('#partInfo').innerHTML='<span class="eyebrow">'+esc(partLabel(c))+' · PARTE '+(c.part+1)+' DE '+c.total+' · ≈ '+c.min+' MIN</span><h2>'+esc(c.name)+'</h2><div>'+esc(short(c))+'</div><label for="jumpPart">Ir para a parte</label><select id="jumpPart">'+choices.map(p=>'<option value="'+p.id+'" '+(c===p?'selected':'')+'>'+(rec(p.id).done?'✓ ':'')+(p.part+1)+' · '+esc(p.name)+' ('+p.min+' min)</option>').join('')+'</select><p>'+(first?'':('Na parte anterior, você estudou “'+esc(prev.final)+'”. '))+'Ao ler, procure uma ideia que você possa aplicar no trabalho de um agente administrativo.</p>';
- $('#jumpPart').onchange=e=>route(e.target.value);
+ $('#partInfo').innerHTML='<span class="eyebrow">'+esc(partLabel(c))+' · PARTE '+(c.part+1)+' DE '+c.total+' · ≈ '+c.min+' MIN</span><h2>'+esc(c.name)+'</h2><div>'+esc(short(c))+'</div><div id="steps" role="group" aria-label="Partes da aula">'+choices.map(p=>{
+ const done=!!rec(p.id).done, n=p.part+1;
+ return '<button type="button" data-part="'+p.id+'" '+(c===p?'aria-current="step" ':'')+'aria-label="Parte '+n+' de '+p.total+' · '+esc(p.name)+' · '+p.min+' min'+(done?' · concluída':'')+'" title="'+esc(p.name)+'">'+(done?'✓ ':'')+n+'</button>'
+ }).join('')+'</div><p>'+(first?'':('Na parte anterior, você estudou “'+esc(prev.final)+'”. '))+'Ao ler, procure uma ideia que você possa aplicar no trabalho de um agente administrativo.</p>';
+ $('#steps').onclick=e=>{const b=e.target.closest('button[data-part]');if(!b||b.dataset.part===c.id)return;route(b.dataset.part);if(e.detail===0)$('#steps [aria-current]')?.focus({preventScroll:true})};
  $('#pause').innerHTML='<strong>Pausa para lembrar'+(c.base==='modulo-viii'?' · 1 min e 30 s':'')+'</strong><p>Sem consultar o texto, '+['explique em uma frase o que aprendeu sobre','dê um exemplo prático de','formule uma pergunta de prova sobre'][c.part%3]+' “'+esc(c.final)+'”.</p>'+(next?'<small>A seguir · '+esc(partTitle(next))+'</small>':'<small>Fim do curso. Consulte as lições pendentes no menu.</small>');
  $('#next').textContent=next?'Próxima →':'Meu curso';
  $('#oldNote').hidden=first||!rec(c.base).note;
@@ -177,7 +185,7 @@ function updateDone(){$('#completeTop').textContent=$('#complete').textContent=r
 function home(){if(current){clearTimeout(scrollTimer);(state.records[current.id]||={}).scroll=scrollY;save()}current=null;$('#dashboard').hidden=false;$('#reader').hidden=true;$('#crumb').textContent='Visão geral';history.replaceState(null,'','#inicio');nav();dashboard();window.scrollTo(0,0);$('#sidebar').classList.remove('open')}
 $('#lessons').onclick=e=>{const b=e.target.closest('[data-id]');if(b)route(b.dataset.id)};$('#modules').onclick=e=>{const b=e.target.closest('[data-start]');if(b){const [,,start,end]=groups.find(g=>g[2]===+b.dataset.start);route(groups.find(g=>g[2]===start)[5])}};
 $('#home').onclick=$('#back').onclick=home;$('.brand').onclick=e=>{e.preventDefault();home()};$('#resume').onclick=()=>route(state.last);$('#search').oninput=()=>{$('#lessons').scrollTop=0;nav()};$('#menu').onclick=()=>{if($('#sidebar').classList.toggle('open'))$('#lessons .active')?.scrollIntoView({block:'nearest'})};$('#panelToggle').onclick=()=>{if(matchMedia('(max-width:1150px)').matches){$('#reader').classList.remove('panel-closed');$('#studyPanel').scrollIntoView();$('#note').focus({preventScroll:true})}else $('#reader').classList.toggle('panel-closed')};$('#prev').onclick=()=>route(course[course.indexOf(current)-1].id);$('#next').onclick=()=>current.idx===course.length-1?home():route(course[current.idx+1].id);
-$('#completeTop').onclick=$('#complete').onclick=async()=>{const r=state.records[current.id]||={};r.done=!r.done;r.updated=new Date().toISOString();updateDone();const opt=$('#jumpPart').selectedOptions[0];opt.textContent=(r.done?'✓ ':'')+opt.textContent.replace(/^✓ /,'');nav();dashboard();if(await save())toast(r.done?'Lição concluída.':'Lição marcada como pendente.')};
+$('#completeTop').onclick=$('#complete').onclick=async()=>{const r=state.records[current.id]||={};r.done=!r.done;r.updated=new Date().toISOString();updateDone();partHeader(current);nav();dashboard();if(await save())toast(r.done?'Lição concluída.':'Lição marcada como pendente.')};
 $('#note').oninput=()=>{if(!current)return;const r=state.records[current.id]||={};r.note=$('#note').value;r.updated=new Date().toISOString();$('#saveState').textContent='Salvando…';save();dashboard()};document.addEventListener('selectionchange',()=>{const s=window.getSelection();if(s?.anchorNode&&$('#content').contains(s.anchorNode))selection=s.toString()});$('#quote').onclick=()=>{if(!selection.trim())return toast('Selecione primeiro um trecho do conteúdo.');$('#note').value+=($('#note').value?'\n\n':'')+'> '+selection.trim()+'\n';$('#note').oninput();$('#note').focus()};
 $$('[data-tab]').forEach(b=>b.onclick=()=>{$$('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));['notes','outline','links'].forEach(id=>$('#'+id).hidden=id!==b.dataset.tab)});
 function appearance(){document.body.classList.toggle('dark',state.theme==='dark');document.documentElement.style.setProperty('--body-size',state.font+'px')}$('#theme').onclick=()=>{state.theme=state.theme==='dark'?'light':'dark';appearance();save()};$('#smaller').onclick=()=>{state.font=Math.max(14,state.font-1);appearance();save()};$('#larger').onclick=()=>{state.font=Math.min(24,state.font+1);appearance();save()};
