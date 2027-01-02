@@ -1,5 +1,5 @@
 <!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mathematica per ipsam mathematicam</title>
-<meta name="theme-color" content="#382B24">
+<meta name="theme-color" content="#101d20">
 <link rel="manifest" href="./mathematica.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./pwa/mathematica/icon-192.png">
 <link rel="apple-touch-icon" sizes="192x192" href="./pwa/mathematica/icon-192.png">
@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <script>if ('serviceWorker' in navigator && location.protocol === 'https:') { window.addEventListener('load', function () { navigator.serviceWorker.register("./mathematica-sw.js", {scope:"./Mathematica_Dark_Academia.html"}).catch(function(error){console.warn('PWA: service worker',error);}); }); }</script>
-<body><p id="msg">Abrindo o curso…</p><script>var parts=[]</script><script src="./mathematica-1.js"></script><script src="./mathematica-2.js"></script><script>
+<style>body{background:#101d20;color:#e2eee7;font:18px system-ui;padding:16px}</style><body><p id="msg">Abrindo o curso…</p><script>var parts=[]</script><script src="./mathematica-1.js"></script><script src="./mathematica-2.js"></script><script>
 (async()=>{
  try{
  const stream=new Blob(parts.map(p=>Uint8Array.from(atob(p),c=>c.charCodeAt(0)))).stream().pipeThrough(new DecompressionStream('gzip'));
@@ -16,7 +16,160 @@
  if(location.search==='?baixar'){
  const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([bytes],{type:'text/html'}));a.download="Mathematica_Dark_Academia.html";a.textContent='Baixar HTML original';document.body.replaceChildren(a);a.click();return;
  }
- document.open(); document.write(new TextDecoder().decode(bytes)); document.close();
+
+ function atlasReader(){
+ const $=id=>document.getElementById(id), chapters=$('chapters'), tools=$('lesson-tools'), menu=$('menu-toggle');
+ document.querySelector('.wordmark').textContent='Mathematica';
+ menu.textContent='☰ Aulas';
+ $('theme-toggle').textContent='◐';
+ chapters.querySelector('summary').textContent='Sumário da aula';
+ tools.prepend(chapters);
+ const extra=document.createElement('div'),more=document.createElement('button');
+ extra.className='tool-list';extra.id='extra-tools';extra.hidden=true;
+ more.textContent='Mais';more.setAttribute('aria-controls',extra.id);
+ const toggle=open=>{extra.hidden=!open;more.setAttribute('aria-expanded',String(open))};
+ toggle(false);more.onclick=()=>toggle(extra.hidden);
+ const audit=document.querySelector('.top-actions a');audit.removeAttribute('style');audit.className='action';
+ extra.append($('expand-solutions'),$('print-lesson'),$('download-original'),audit);
+ tools.append(more);tools.after(extra);
+ function closeMenu(){document.body.classList.remove('menu-open');menu.setAttribute('aria-expanded','false')}
+ document.addEventListener('click',e=>{
+ if(!e.target.closest('#menu-toggle')&&(!e.target.closest('#sidebar')||e.target.closest('a')))closeMenu();
+ if(e.target.closest('#chapters a')){chapters.open=false;toggle(false)}
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();toggle(false);chapters.open=false}});
+ const box=$('lesson-content');
+ const observer=new MutationObserver(()=>{observer.disconnect();try{
+ chapters.open=false;toggle(false);
+ chapters.querySelectorAll('.local-index').forEach(el=>el.remove());
+ if(!box.classList.contains('lesson-content'))return;
+ const local=document.createElement('div');local.className='local-index';
+ const nav=box.querySelector('nav');
+ if(nav&&nav.querySelector('a[href^="#aula-"]'))local.append(nav);
+ const heading=[...box.querySelectorAll('h2,h3,h4,p,strong')].find(el=>/^(índice|sumário)( local| da aula)?[.:]?$/i.test(el.textContent.trim()));
+ if(heading){const h=heading.closest('p,h2,h3,h4')||heading,list=h.nextElementSibling;
+ if(list&&list.matches('ol,ul')&&list.querySelector('a'))local.append(h,list)}
+ if(!local.childElementCount){
+ const links=[...box.querySelectorAll('p')].slice(0,6).find(p=>p.querySelectorAll('a[href^="#aula-"]').length>=4);
+ if(links){for(const node of [...links.childNodes])if(node.nodeType===3&&node.textContent.trim()==='·')node.textContent=' ';local.append(links)}
+ }
+ const title=box.querySelector('h1');
+ if(title){const intro=document.createElement('details');intro.className='local-index';intro.innerHTML='<summary>Identificação original</summary>';
+ const near=[...new Set([title.parentElement.firstElementChild,title.previousElementSibling,title,title.nextElementSibling])];
+ near.forEach(el=>{if(el&&(el===title||(el.matches('p')&&/^(mathematica per|livro |aula \d)/i.test(el.textContent.trim())&&!el.querySelector('math'))))intro.append(el)});
+ const subtitle=box.querySelector('h2');if(subtitle&&(/^aula \d/i.test(subtitle.textContent.trim())||subtitle.textContent.trim()===$('lesson-title').textContent.trim()))intro.append(subtitle);chapters.append(intro)}
+ if(local.childElementCount){chapters.querySelector('summary').after(local);const all=document.createElement('details');all.className='all-sections';all.innerHTML='<summary>Todas as seções</summary>';if(!$('chapter-links').closest('.all-sections')){all.append($('chapter-links'));chapters.append(all)}}
+ const group=chapters.querySelector('.all-sections');if(group){group.open=false;if(!local.childElementCount){chapters.prepend($('chapter-links'));group.remove()}}
+ }finally{observer.observe(box,{childList:true})}});observer.observe(box,{childList:true});
+}
+ const html=new TextDecoder().decode(bytes)
+ .replace('<style>','<style media="print">')
+ .replace('</head>',()=>`<style id="atlas-reader">/* Leitor Mathematica • Atlas de Bolso */
+@media screen {
+*{box-sizing:border-box;scroll-margin-top:78px}
+[hidden],[data-original-ui=true]{display:none!important}
+:root{color-scheme:dark;--bg:#101d20;--ink:#e2eee7;--accent:#86dfc5;--line:#354747;--panel:#203638;--paper:#162729;--muted:#b2c9c4}
+:root[data-theme=light]{color-scheme:light;--bg:#f9f7ef;--ink:#172e2b;--accent:#006c5d;--line:#cddbd2;--panel:#e4efe7;--paper:white;--muted:#47625d}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+button,input,summary,.action{font:600 15px/1.4 system-ui,sans-serif;background:var(--paper);color:var(--ink);border:1px solid var(--line);padding:11px 13px;border-radius:13px;min-height:46px;cursor:pointer}
+a{color:var(--accent);text-underline-offset:.17em}
+button:hover,summary:hover,button:active,.action:hover{background:var(--panel)}
+button:disabled{opacity:.45}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.skip{position:fixed;top:-120px;z-index:20;background:var(--paper);padding:12px}
+.skip:focus{top:0}
+.topbar,.top-actions,.cover-actions,.reader-end,.lesson-tools,.tool-list{display:flex;align-items:center;gap:6px}
+.topbar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(12px,calc((100% - 730px)/2))}
+.wordmark{font:bold 20px Georgia,serif;letter-spacing:-.7px;text-decoration:none;margin-right:auto;color:var(--ink)}
+.topbar button{padding:9px 11px}
+#theme-toggle{width:46px;font-size:21px;line-height:1}
+body:has(#cover:not([hidden])) #menu-toggle{display:none}
+.cover,.paper,.book-footer{max-width:730px;margin:auto;padding:22px 18px}
+.cover{padding-top:6vh}
+.edition-line,.cover-bottom,.running-head{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:14px/1.5 system-ui;color:var(--muted)}
+.cover-grid{display:grid;grid-template-columns:1fr 24%;align-items:center;margin:7vh 0}
+.seal{width:100%;color:var(--accent)}
+.eyebrow,.lesson-label{color:var(--accent);font:bold 12px/1.6 system-ui;letter-spacing:1.3px;text-transform:uppercase}
+.cover h1{font:bold clamp(2rem,10vw,4.1rem)/1.13 Georgia,serif;letter-spacing:-.04em;margin:.2em 0}
+.latin{font:italic 1.5rem Georgia,serif;color:var(--accent);margin:0}
+.cover-intro{font:19px/1.6 Georgia,serif;max-width:42ch}
+.cover-actions,.tool-list{flex-wrap:wrap}
+.cover-bottom{border-top:1px solid var(--line);padding-top:20px}
+.cover-bottom strong{display:block;font:bold 24px Georgia;color:var(--accent)}
+.primary,#next{background:var(--accent);color:var(--bg);border-color:transparent}
+.primary:hover,#next:hover{background:var(--ink)}
+.sidebar{display:none;position:fixed;inset:63px auto 0 0;width:min(420px,95vw);z-index:5;background:var(--bg);padding:16px;overflow:auto;overscroll-behavior:contain;box-shadow:0 0 0 100vw #06192088}
+.menu-open .sidebar{display:block}
+.sidebar h2{margin:0}.sidebar .sub{display:none}
+.search-wrap input{width:100%;margin:6px 0;font-size:16px;font-weight:400}
+.search-full{display:flex;align-items:center;gap:8px;font-size:14px}
+#fulltext{accent-color:var(--accent);width:20px}
+#search-status,.fine,.sidebar-foot,.book-footer{font-size:14px;color:var(--muted)}
+.roman,.lesson-number{color:var(--accent);margin-right:8px}
+.lesson-list{padding:0;list-style:none}
+.lesson-list a{display:flex;padding:12px;border-radius:12px;color:var(--ink);text-decoration:none}
+.lesson-list a:hover,[aria-current=page]{background:var(--panel)}
+.running-head{font-size:13px}
+.lesson-label{margin:10px 0 0}
+.lesson-title{font:600 clamp(27px,5vw,39px)/1.13 Georgia,serif;margin:10px 0 16px}
+.lesson-tools{flex-wrap:wrap;margin-bottom:10px}
+#chapters{flex:1;min-width:145px;margin:0}
+#chapters[open]{flex-basis:100%}
+#chapters a{display:block;padding:8px 0}
+#chapters .local-index{border-top:1px solid var(--line)}
+#chapters summary,.tool-list,.action{font-size:15px}
+.action{display:inline-flex;align-items:center;text-decoration:none}
+.tool-list{padding:12px;background:var(--panel);border-radius:16px;margin-bottom:16px}
+.lesson-content,.audit-page{font:var(--type,1.1875rem)/1.65 Georgia,'Noto Serif',serif}
+h1,h2,h3,h4{line-height:1.24;text-wrap:pretty}
+h2{font-size:1.29em;margin-top:1.55em;color:var(--accent)}
+h3{font-size:1.1em}
+p{margin:.85em 0}
+.lesson-content header,.lesson-content footer,figcaption,.source-record{font: .88em/1.6 system-ui;color:var(--muted)}
+.lesson-content article,.lesson-content hr{border:0;border-top:1px solid var(--line)}
+figure,blockquote{margin:18px 0}
+blockquote{border-left:3px solid var(--accent);padding-left:15px}
+aside:not(.sidebar),.callout,.editor-note,.note,.theorem,.definition,pre{padding:16px;background:var(--panel);border-radius:16px;margin:18px 0}
+svg:not(.seal),img{max-width:100%;height:auto;background:white;color:black;border-radius:8px}
+mjx-container svg,.edition-math svg{background:transparent;color:inherit}
+table,pre,figure,.math-scroll,.math-wrap,.equation,.formula,.edition-math.display,math[display=block],mjx-container[display=true]{display:block;overflow:auto;max-width:100%}
+math[display=block],.edition-math.display{padding:.5em 0;margin:.6em 0}
+math:not([display=block]),.edition-math.inline,mjx-container:not([display=true]){display:inline-block;max-width:100%;overflow-x:auto;vertical-align:middle}
+table{font-size:.92em;border-collapse:collapse}
+td,th{padding:8px;border:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:var(--panel)}
+ul,ol{padding-left:24px}
+details{margin:14px 0}
+summary{line-height:1.5}
+details[open]>summary{background:var(--panel);color:var(--accent)}
+.reader-end{margin-top:32px;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+#page-number{font-size:14px;text-align:center}
+.reading-progress{position:fixed;top:62px;left:0;right:0;z-index:6;pointer-events:none}
+#reading-fill{height:3px;background:var(--accent)}
+.book-footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}
+@media(max-width:560px){
+.cover-grid{display:block;margin:5vh 0}.seal{display:none}
+.paper{padding:16px}.running-head{display:none}
+.lesson-label{margin:0}.lesson-tools button{padding-inline:10px}
+#page-number{display:none}.reader-end button{flex:1}
+}
+@media(max-width:365px){.paper{padding:14px}.wordmark{font-size:17px}#chapters summary{padding-inline:8px}.lesson-tools button{padding-inline:7px}}
+}
+
+@media screen{
+#chapters .local-index :is(ol,ul){padding:0;list-style:none;margin:6px 0}
+#chapters .local-index li{border-bottom:1px solid var(--line)}
+#chapters .local-index :is(h2,h3,h4){font-size:1rem;margin:12px 0 0}
+#chapters .local-index a{min-height:44px;padding:10px 0}
+#lesson-content>:first-child{margin-top:0}
+@media(max-width:345px){#chapters{flex-basis:100%}.lesson-tools button{flex:1}}
+}
+@media print{.tool-list{display:none!important}}
+</style></head>`)
+ .replace("saved('mathematica-type','1.08')","saved('mathematica-type','1.1875')")
+ .replace("theme==='dark'?'Modo claro':'Modo escuro'","'◐'")
+ .replace('route();\n</scr'+'ipt>',()=>atlasReader.toString()+'\natlasReader();route();\n</scr'+'ipt>');
+ document.open();document.write(html);document.close();
  }catch(e){document.getElementById('msg').textContent='Não foi possível abrir o curso. Recarregue a página em uma versão recente do Chrome ou Firefox.'}
 })();
 </script></body></html>
