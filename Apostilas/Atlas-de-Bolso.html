@@ -93,5 +93,13 @@ async function syncLight(){
 }
 light.onclick=()=>{if(requesting)return;state.wake=!(lock&&!lock.released);save();syncLight()}
 document.addEventListener('visibilitychange',syncLight)
-prefs();go(state.pos);syncLight()
+function initialPosition(){
+ const params=new URLSearchParams(location.search)
+ const read=key=>/^\d+$/.test(params.get(key))?Number(params.get(key)):0
+ const aula=read('aula'),mod=read('mod')
+ if(aula>=1&&aula<=A.length)return S.findIndex(s=>s.a===aula-1)
+ if(mod>=1&&mod<=M.length)return S.findIndex(s=>s.m===mod)
+ return state.pos
+}
+prefs();go(initialPosition());syncLight()
 </script></html>
